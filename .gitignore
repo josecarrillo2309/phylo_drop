@@ -58,4 +58,8 @@ conversacion.txt
 Thumbs.db
 *~
 *.tmp
+
+# Local-only extended locus scripts (kept locally, not pushed to GitHub)
+bin/locus_popgen_analysis.py
+bin/plot_locus_graphics.R
 *.swp
