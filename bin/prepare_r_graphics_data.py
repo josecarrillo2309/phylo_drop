@@ -444,8 +444,13 @@ def build_ploidy_and_metadata(
         w = csv.DictWriter(fh, fieldnames=ploidy_fields)
         w.writeheader()
         for r in phy_rows:
-            lon_raw = float(r["longitude"])
-            lat_raw = float(r["latitude"])
+            try:
+                lon_raw = float(r["longitude"])
+                lat_raw = float(r["latitude"])
+            except (ValueError, TypeError):
+                continue
+            if math.isnan(lon_raw) or math.isnan(lat_raw):
+                continue
             ckey = (round(lon_raw, 2), round(lat_raw, 2))
             k = coord_seen[ckey]
             coord_seen[ckey] += 1

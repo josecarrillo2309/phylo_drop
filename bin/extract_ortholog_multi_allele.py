@@ -132,7 +132,8 @@ def main():
         h for h in hits
         if h["pident"] >= args.min_pident and h["qcov"] >= args.min_qcov and h["bitscore"] >= min_bitscore
     ]
-    non_ortholog_hits = [h for h in hits if h["bitscore"] < min_bitscore]
+    passing_ids = {id(h) for h in passing}
+    non_ortholog_hits = [h for h in hits if id(h) not in passing_ids]
     paralog_bs = non_ortholog_hits[0]["bitscore"] if non_ortholog_hits else 0.0
 
     # Deduplicate overlapping genomic coordinates or transcript isoforms of the same locus

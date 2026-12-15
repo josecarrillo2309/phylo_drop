@@ -482,6 +482,9 @@ wild_extras <- meta_all %>%
 
 keep_tips <- unique(c(rep_ids, wild_extras, opts$outgroup_id))
 keep_tips <- keep_tips[keep_tips %in% tree_full$tip.label]
+if (length(keep_tips) < 3) {
+  keep_tips <- tree_full$tip.label
+}
 
 tree_rep <- ladderize(keep.tip(tree_full, keep_tips), right = TRUE)
 
@@ -503,7 +506,7 @@ tip_meta <- data.frame(label = tree_rep$tip.label, stringsAsFactors = FALSE) %>%
     ),
     tip_pretty = case_when(
       label == opts$outgroup_id ~ opts$outgroup_label,
-      label == opts$ref_id ~ paste0(hap_use, " (n=", n_genomes, ") — DM1-3 Ref [Perú]"),
+      label == opts$ref_id ~ paste0(hap_use, " (n=", n_genomes, ") — ", str_trunc(cultivar_or_line, 18), " [", country, "] (Ref)"),
       !is.na(n_genomes) & n_genomes >= 2 ~ paste0(hap_use, " (n=", n_genomes, ") — ", str_trunc(cultivar_or_line, 20), " [", country, "]"),
       TRUE ~ paste0(hap_use, " (n=1) — ", sub("^Solanum ", "S. ", species))
     )
@@ -522,11 +525,12 @@ tree_ultra <- suppressWarnings(tryCatch(
 class(tree_ultra) <- "phylo"
 max_x <- max(node.depth.edgelength(tree_ultra))
 
+scale_w <- signif(max(0.01, max_x * 0.2), 1)
 p_arbol <- ggtree(tree_ultra, ladderize = FALSE, linewidth = 0.48, color = "grey20") %<+% tip_meta +
   geom_tippoint(aes(subset = !is.na(clado), fill = clado), shape = 21, size = 2.7, color = "black", stroke = 0.4) +
   geom_tiplab(aes(label = tip_pretty), size = 2.65, offset = max_x * 0.022, color = "grey10") +
   geom_text2(aes(subset = !isTip & label != "", label = label), hjust = 1.25, vjust = -0.35, size = 2.2, color = "grey30") +
-  geom_treescale(x = max_x * 0.04, y = 2.0, width = 0.2, fontsize = 2.8, offset = 0.55) +
+  geom_treescale(x = max_x * 0.04, y = max(1.2, min(2.0, length(tree_ultra$tip.label) * 0.25)), width = scale_w, fontsize = 2.8, offset = 0.55) +
   scale_fill_manual(values = paleta_regiones, na.translate = FALSE, name = "Macro-Región") +
   scale_x_continuous(limits = c(0, max_x * 1.56), expand = c(0.01, 0)) +
   labs(title = sprintf("B. Filogenia ML ultramétrica representativa de %s (IQ-TREE2, UFBoot)", gene)) +
@@ -822,6 +826,7 @@ p_dom <- ggplot(subdominios) +
 
 df_barras <- resumen_dom %>%
   mutate(total = cat1 + cat2) %>%
+  filter(total > 0) %>%
   pivot_longer(cols = c(cat1, cat2), names_to = "grupo", values_to = "n") %>%
   mutate(grupo = factor(grupo, levels = c("cat1", "cat2"), labels = c("No sinónimo / Indel", "Sinónimo")))
 

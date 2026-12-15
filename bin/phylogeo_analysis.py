@@ -194,7 +194,7 @@ def analyze_haplotypes_and_snps(
     return var_stats, hap_groups, polymorphic_positions
 
 
-def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap_groups: dict, outgroup_id: str, out_png: Path, out_svg: Path):
+def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap_groups: dict, outgroup_id: str, out_png: Path, out_svg: Path, ref_id: str = "StGAME9_Ref_DM_PER", gene_name: str = "GAME9"):
     tree = Phylo.read(str(tree_file), "newick")
     if any(t.name == outgroup_id for t in tree.get_terminals()):
         tree.root_with_outgroup(outgroup_id)
@@ -224,7 +224,7 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
         for clade in terminals:
             sid = clade.name
             if sid == outgroup_id:
-                label_map[sid] = "S. lycopersicum JRE4 (Outgroup)"
+                label_map[sid] = f"{outgroup_id} (Outgroup)"
             elif sid in meta:
                 m = meta[sid]
                 hap = var_stats[sid]["haplotype"]
@@ -265,7 +265,7 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
             if sid == outgroup_id:
                 outgroup_y = y_idx
                 ax_tree.scatter(tx, y_idx, s=42, marker="D", color="black", zorder=6)
-                ax_tree.text(tx + xmax * 0.025, y_idx, "S. lycopersicum JRE4 (Outgroup)",
+                ax_tree.text(tx + xmax * 0.025, y_idx, f"{outgroup_id} (Outgroup)",
                              fontsize=8.2, fontweight="bold", va="center", ha="left", color="black")
                 continue
             m = meta.get(sid)
@@ -278,7 +278,7 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
                 h = var_stats[sid]["haplotype"]
                 hap_y_positions[h].append(y_idx)
                 ax_tree.plot([xmax * 1.04, xmax * 1.08], [y_idx, y_idx], color=hap_color[h], lw=2.2, solid_capstyle="butt")
-            if sid == "StGAME9_Ref_DM_PER":
+            if sid == ref_id:
                 ref_y = y_idx
 
         # Add clean non-overlapping right-margin callouts for Top haplotypes & Ref
@@ -318,7 +318,7 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
                        facecolor="white", framealpha=0.92, title="Macro-Región (puntas)", title_fontsize=8.3)
         ax_tree.set_xlim(-xmax * 0.03, xmax * 1.44)
 
-    ax_tree.set_title(f"A. Filogenia ML de la CDS de GAME9 (n={n_tips - 1} secuencias Petota + outgroup)", fontsize=12.0, fontweight="bold", pad=10)
+    ax_tree.set_title(f"A. Filogenia ML de la CDS de {gene_name} (n={n_tips - (1 if outgroup_id and any(t.name == outgroup_id for t in terminals) else 0)} secuencias Petota)", fontsize=12.0, fontweight="bold", pad=10)
     ax_tree.set_xlabel("Sustituciones por sitio nucleotídico (IQ-TREE2, MFP + 1000 UFBoot)", fontsize=9.8)
     ax_tree.set_ylabel("")
     ax_tree.set_yticks([])
@@ -401,7 +401,7 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
     ax_geo.set_ylim(-48, 70)
     ax_geo.set_xlabel("Longitud (°)   [▲ Silvestre | ■ Andina | ● Cultivar Global]", fontsize=9.2)
     ax_geo.set_ylabel("Latitud (°)", fontsize=9.5)
-    ax_geo.set_title("B. Distribución Geográfica de Haplotipos Genómicos de GAME9", fontsize=11.5, fontweight="bold")
+    ax_geo.set_title(f"B. Distribución Geográfica de Haplotipos Genómicos de {gene_name}", fontsize=11.5, fontweight="bold")
     ax_geo.grid(True, linestyle=":", alpha=0.5)
 
     # =========================================================================
@@ -462,14 +462,14 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
     ax_bar.set_xticklabels(macro_order, rotation=16, ha="right", fontsize=8.6)
     ax_bar.set_ylim(0, max_h * 1.15)
     ax_bar.set_ylabel("Número de secuencias genómicas", fontsize=9.5)
-    ax_bar.set_title("C. Composición de Haplotipos GAME9 por Macro-Región", fontsize=11.5, fontweight="bold")
+    ax_bar.set_title(f"C. Composición de Haplotipos {gene_name} por Macro-Región", fontsize=11.5, fontweight="bold")
     ax_bar.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=4, fontsize=7.4, frameon=True, facecolor="white", framealpha=0.95)
     ax_bar.grid(axis="y", linestyle=":", alpha=0.5)
     ax_bar.spines["top"].set_visible(False)
     ax_bar.spines["right"].set_visible(False)
 
     fig.suptitle(
-        f"Filogenia y Distribución Geográfica Global de Haplotipos Codificantes de GAME9 (n={len(var_stats)} Secuencias Genómicas de Solanum sect. Petota)",
+        f"Filogenia y Distribución Geográfica Global de Haplotipos Codificantes de {gene_name} (n={len(var_stats)} Secuencias Genómicas de Solanum sect. Petota)",
         fontsize=13.8, fontweight="bold", y=0.985
     )
     fig.savefig(out_png, bbox_inches="tight")
@@ -477,17 +477,17 @@ def plot_phylo_and_world_panel(tree_file: Path, meta: dict, var_stats: dict, hap
     plt.close(fig)
 
 
-def build_interactive_map(meta: dict, var_stats: dict, metrics: dict, out_html: Path):
+def build_interactive_map(meta: dict, var_stats: dict, metrics: dict, out_html: Path, ref_id: str = "StGAME9_Ref_DM_PER", gene_name: str = "GAME9"):
     unique_haps = sorted({v["haplotype"] for v in var_stats.values()}, key=hap_sort_key)
     hap_color = {h: PALETTE[i % len(PALETTE)] for i, h in enumerate(unique_haps)}
     symbol_map = {"Wild": "triangle-up", "Cultivated_Andean": "square", "Cultivated_Global": "circle"}
 
     fig = go.Figure()
 
-    origin = meta["StGAME9_Ref_DM_PER"]
+    origin = meta.get(ref_id) or next(iter(meta.values()), None)
     drawn_lines = set()
     for sid in var_stats:
-        if sid not in meta or sid == "StGAME9_Ref_DM_PER":
+        if origin is None or sid not in meta or sid == ref_id:
             continue
         m = meta[sid]
         if m["broad_class"] == "Wild":
@@ -550,7 +550,7 @@ def build_interactive_map(meta: dict, var_stats: dict, metrics: dict, out_html: 
 
     fig.update_layout(
         title=dict(
-            text=f"<b>Distribución Geográfica Global de Haplotipos Codificantes de GAME9 (n={len(var_stats)} Secuencias Genómicas Petota)</b>",
+            text=f"<b>Distribución Geográfica Global de Haplotipos Codificantes de {gene_name} (n={len(var_stats)} Secuencias Genómicas Petota)</b>",
             x=0.5,
         ),
         geo=dict(
@@ -564,7 +564,7 @@ def build_interactive_map(meta: dict, var_stats: dict, metrics: dict, out_html: 
             showcoastlines=True,
             coastlinecolor="rgb(140, 140, 140)",
         ),
-        legend=dict(title="Haplotipos CDS GAME9", x=0.01, y=0.98),
+        legend=dict(title=f"Haplotipos CDS {gene_name}", x=0.01, y=0.98),
         margin=dict(l=10, r=10, t=55, b=10),
         height=700,
     )
@@ -631,6 +631,8 @@ def main():
             args.outgroup_id,
             Path(f"{args.out_prefix}_tree_and_map.png"),
             Path(f"{args.out_prefix}_tree_and_map.svg"),
+            ref_id=args.ref_id,
+            gene_name=args.gene_name,
         )
 
         build_interactive_map(
@@ -638,6 +640,8 @@ def main():
             var_stats,
             metrics,
             Path(f"{args.out_prefix}_interactive_map.html"),
+            ref_id=args.ref_id,
+            gene_name=args.gene_name,
         )
 
     print(f"[OK] Identified {len(hap_groups)} haplotypes and {len(poly_sites)} polymorphic nt sites across {len(var_stats)} potato genomes.")

@@ -596,7 +596,7 @@ def main():
     subsets = [
         ("Todos (Papa + Tomate)", all_ids),
         ("Sección Petota (Todas Papas)", potato_ids),
-        ("Papas Silvestres + Ref", wild_ids + [args.ref_id]),
+        ("Papas Silvestres + Ref", list(dict.fromkeys(wild_ids + [args.ref_id]))),
         ("Papas Cultivadas (Todas)", cult_ids),
         ("Cultivares Globales (EU/NA/AS)", global_ids),
     ]

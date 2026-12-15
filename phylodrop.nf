@@ -622,16 +622,20 @@ workflow {
     )
 
     if (params.analyze_locus) {
-        LOCUS_ALIGNMENT(all_locus_fa_ch, all_locus_reg_ch)
-        LOCUS_POPGEN(
-            LOCUS_ALIGNMENT.out.locus_aln,
-            LOCUS_ALIGNMENT.out.merged_regions,
-            cohort_combined_ch
-        )
-        GENERATE_LOCUS_GRAPHICS(
-            LOCUS_POPGEN.out.summary_tsv,
-            LOCUS_POPGEN.out.window_tsv,
-            LOCUS_POPGEN.out.regions_ref
-        )
+        if (file("${projectDir}/bin/locus_popgen_analysis.py").exists() && file("${projectDir}/bin/plot_locus_graphics.R").exists()) {
+            LOCUS_ALIGNMENT(all_locus_fa_ch, all_locus_reg_ch)
+            LOCUS_POPGEN(
+                LOCUS_ALIGNMENT.out.locus_aln,
+                LOCUS_ALIGNMENT.out.merged_regions,
+                cohort_combined_ch
+            )
+            GENERATE_LOCUS_GRAPHICS(
+                LOCUS_POPGEN.out.summary_tsv,
+                LOCUS_POPGEN.out.window_tsv,
+                LOCUS_POPGEN.out.regions_ref
+            )
+        } else {
+            log.warn "Extended locus scripts not found in bin/; skipping LOCUS_* processes."
+        }
     }
 }

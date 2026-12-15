@@ -213,7 +213,18 @@ def find_best_hit(blastn_tsv: Path, min_pident: float, min_qcov: float):
 
     hits.sort(key=lambda x: (x["bitscore"], x["qcov"], x["pident"]), reverse=True)
     passing = [h for h in hits if h["pident"] >= min_pident and h["qcov"] >= min_qcov]
-    second_bitscore = hits[1]["bitscore"] if len(hits) > 1 else 0.0
+    second_bitscore = 0.0
+    if passing:
+        best = passing[0]
+        blo, bhi = min(best["sstart"], best["send"]), max(best["sstart"], best["send"])
+        for h in hits:
+            if h is best:
+                continue
+            hlo, hhi = min(h["sstart"], h["send"]), max(h["sstart"], h["send"])
+            same_locus = (h["sseqid"] == best["sseqid"]) and not (hhi < blo - 500 or hlo > bhi + 500)
+            if not same_locus:
+                second_bitscore = h["bitscore"]
+                break
     return (passing[0] if passing else None), second_bitscore, len(hits)
 
 
@@ -359,7 +370,14 @@ def main():
             w = csv.writer(f_st, delimiter="\t")
             w.writerow(["sample_id", "qc_status", "reason"])
             w.writerow([args.sample_id, "FAILED_NO_ORTHOLOG", f"No hit >= {args.min_pident}% pident & {args.min_qcov}% qcov"])
-        print(f"[WARN] {args.sample_id}: No true GAME9 ortholog meeting strict thresholds. Skipping cleanly.", file=sys.stderr)
+        print(f"[WARN] {args.sample_id}: No ortholog meeting strict thresholds. Skipping cleanly.", file=sys.stderr)
+        return
+    if second_bitscore > 0 and best["pident"] < 88.0 and (best["bitscore"] / second_bitscore) < args.min_paralog_ratio:
+        with open(f"{args.out_prefix}_qc_status.tsv", "w", newline="") as f_st:
+            w = csv.writer(f_st, delimiter="\t")
+            w.writerow(["sample_id", "qc_status", "reason"])
+            w.writerow([args.sample_id, "FAILED_PARALOG_AMBIGUITY", f"pident={best['pident']:.1f} ratio={best['bitscore']/second_bitscore:.2f}"])
+        print(f"[WARN] {args.sample_id}: Ambiguous paralog bitscore ratio. Skipping cleanly.", file=sys.stderr)
         return
 
     # Extract target scaffold/chromosome sequence
