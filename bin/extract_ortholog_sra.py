@@ -77,10 +77,6 @@ def main():
     ap.add_argument("--mask-depth", type=int, default=2, help="Mask bases with depth < mask-depth as N (prevents ref bias)")
     ap.add_argument("--min-len-ratio", type=float, default=0.80)
     ap.add_argument("--max-len-ratio", type=float, default=1.20)
-    ap.add_argument("--save-locus", action="store_true",
-                    help="Also build 5'->3' extended locus consensus (promoter + gene body + 3' downstream)")
-    ap.add_argument("--locus-upstream-bp", type=int, default=2000)
-    ap.add_argument("--locus-downstream-bp", type=int, default=1000)
     ap.add_argument("--out-prefix", required=True)
     args = ap.parse_args()
 
@@ -89,24 +85,6 @@ def main():
     chrom = exons[0][0]
     span_start, span_end = exons[0][1], exons[-1][2]
     span_region = f"{chrom}:{span_start}-{span_end}"
-    loc_g_start, loc_g_end = span_start, span_end
-    if args.save_locus:
-        fai_path = Path(f"{args.ref_cluster}.fai")
-        if not fai_path.exists():
-            subprocess.run(["samtools", "faidx", args.ref_cluster], check=True)
-        chrom_len = span_end + args.locus_upstream_bp + args.locus_downstream_bp
-        for line in fai_path.read_text().splitlines():
-            p = line.split("\t")
-            if p and p[0] == chrom:
-                chrom_len = int(p[1])
-                break
-        if args.strand == "+":
-            loc_g_start = max(1, span_start - args.locus_upstream_bp)
-            loc_g_end = min(chrom_len, span_end + args.locus_downstream_bp)
-        else:
-            loc_g_start = max(1, span_start - args.locus_downstream_bp)
-            loc_g_end = min(chrom_len, span_end + args.locus_upstream_bp)
-    call_region = f"{chrom}:{loc_g_start}-{loc_g_end}" if args.save_locus else span_region
     expected_nt_len = sum(e - s + 1 for _, s, e in exons)
     expected_aa_len = max(1, (expected_nt_len // 3) - 1)
     min_aa = max(20, int(expected_aa_len * args.min_len_ratio))
@@ -150,19 +128,12 @@ def main():
 
         subprocess.run(["samtools", "index", str(bam_file)], check=True, capture_output=True)
 
-        # 3. Compute exact coverage over all coding exons + optionally full locus flanks
+        # 3. Compute exact coverage over all coding exons + build low-coverage N-mask BED
         depths = []
         lowcov_intervals = []
-        exon_mask = set()
-        if args.save_locus:
-            for _, ex_s, ex_e in exons:
-                exon_mask.update(range(ex_s, ex_e + 1))
-            depth_regions = [call_region]
-        else:
-            depth_regions = [f"{ex_chrom}:{ex_s}-{ex_e}" for ex_chrom, ex_s, ex_e in exons]
-        for reg in depth_regions:
+        for ex_chrom, ex_s, ex_e in exons:
             depth_out = subprocess.run(
-                ["samtools", "depth", "-a", "-r", reg, str(bam_file)],
+                ["samtools", "depth", "-a", "-r", f"{ex_chrom}:{ex_s}-{ex_e}", str(bam_file)],
                 check=True, capture_output=True, text=True
             ).stdout.splitlines()
             for line in depth_out:
@@ -171,10 +142,9 @@ def main():
                 parts = line.split("\t")
                 pos_1 = int(parts[1])
                 dp = int(parts[2])
-                if (not args.save_locus) or (pos_1 in exon_mask):
-                    depths.append(dp)
+                depths.append(dp)
                 if dp < args.mask_depth:
-                    lowcov_intervals.append((chrom, pos_1 - 1, pos_1))
+                    lowcov_intervals.append((ex_chrom, pos_1 - 1, pos_1))
 
         if len(depths) < int(expected_nt_len * 0.95):
             write_status(args.out_prefix, args.sample_id, "FAILED_DEPTH", f"depth_len={len(depths)}/{expected_nt_len}")
@@ -197,7 +167,7 @@ def main():
 
         # 4. Call consensus variants across the locus span (majority allele, ploidy=1)
         call_cmd = (
-            f'bcftools mpileup -Ou -f "{args.ref_cluster}" -r "{call_region}" -q 20 -Q 20 -d 500 "{bam_file}" 2>/dev/null '
+            f'bcftools mpileup -Ou -f "{args.ref_cluster}" -r "{span_region}" -q 20 -Q 20 -d 500 "{bam_file}" 2>/dev/null '
             f'| bcftools call -mv --ploidy 1 -Oz -o "{vcf_gz}" 2>/dev/null '
             f'&& bcftools index "{vcf_gz}"'
         )
@@ -271,58 +241,6 @@ def main():
             args.out_prefix, args.sample_id, "PASS",
             f"SRA_consensus_{len(pep_aa)}aa_cov2x={cov2*100:.1f}%_depth={mean_dp:.1f}x"
         )
-
-        if args.save_locus:
-            loc_ref = Path(f"{args.out_prefix}_ref_locus.fa")
-            subprocess.run(f'samtools faidx "{args.ref_cluster}" "{call_region}" > "{loc_ref}"', shell=True, check=True)
-            loc_cons_raw = subprocess.run(
-                f'bcftools consensus {mask_flag} -f "{loc_ref}" "{vcf_gz}" 2>/dev/null',
-                shell=True, check=True, capture_output=True, text=True
-            ).stdout
-            loc_seq = "".join(line.strip() for line in loc_cons_raw.splitlines() if not line.startswith(">")).upper()
-            loc_ref.unlink(missing_ok=True)
-            ex_sorted = sorted((s, e) for _, s, e in exons)
-            if args.strand == "+":
-                ex_loc = [(gs - loc_g_start + 1, ge - loc_g_start + 1) for gs, ge in ex_sorted]
-                actual_up = span_start - loc_g_start
-                actual_down = loc_g_end - span_end
-            else:
-                loc_seq = str(Seq(loc_seq).reverse_complement()).upper()
-                ex_loc = [(loc_g_end - ge + 1, loc_g_end - gs + 1) for gs, ge in reversed(ex_sorted)]
-                actual_up = loc_g_end - span_end
-                actual_down = span_start - loc_g_start
-            # Scale exon boundaries proportionally only if indels shifted locus length cleanly
-            # Note: reference locus coords are mapped via MAFFT in locus_popgen_analysis.py,
-            # while exact per-sample coordinates apply when no indels occurred or as reference guide.
-            if loc_seq:
-                loc_hdr = (
-                    f"contig=SRA:{args.sra_acc} coords={loc_g_start}-{loc_g_end}({args.strand}) "
-                    f"up_bp={actual_up} down_bp={actual_down} locus_len={len(loc_seq)} exons={len(ex_loc)}"
-                )
-                with open(f"{args.out_prefix}_locus.fasta", "w") as f_loc:
-                    f_loc.write(f">{args.sample_id} {loc_hdr}\n{loc_seq}\n")
-                atg_pos = ex_loc[0][0]
-                regs = []
-                if atg_pos > 1:
-                    regs.append(("Promoter", "Promoter_5p", 1, atg_pos - 1))
-                prev_end = atg_pos - 1
-                for i, (es, ee) in enumerate(ex_loc, 1):
-                    if i > 1 and es > prev_end + 1:
-                        regs.append(("Intron", f"Intron_{i - 1}", prev_end + 1, es - 1))
-                    regs.append(("Exon", f"Exon_{i}", es, ee))
-                    prev_end = ee
-                if prev_end < len(loc_seq):
-                    regs.append(("Downstream_3p", "Downstream_3p", prev_end + 1, len(loc_seq)))
-                with open(f"{args.out_prefix}_locus_regions.tsv", "w", newline="") as f_reg:
-                    w_reg = csv.writer(f_reg, delimiter="\t")
-                    w_reg.writerow([
-                        "sample_id", "region_type", "feature_name",
-                        "locus_start", "locus_end", "length_bp", "rel_start_atg", "rel_end_atg"
-                    ])
-                    for rtype, fname, ls, le in regs:
-                        w_reg.writerow([
-                            args.sample_id, rtype, fname, ls, le, le - ls + 1, ls - atg_pos, le - atg_pos
-                        ])
 
     finally:
         for p in [sra_file, bam_file, Path(f"{bam_file}.bai"), vcf_gz, Path(f"{vcf_gz}.csi"), mask_bed]:
