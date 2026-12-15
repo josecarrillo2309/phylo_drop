@@ -14,6 +14,7 @@ nextflow.enable.dsl = 2
  *  5. Phylogeographic Summary Table (reusing canonical haplotype IDs)
  *  6. Population Genetics Summary (pi, thetaW, Tajima's D, Fst, MK test) & R Data
  *  7. Publication-Ready R Figures (dynamic length, optional domains & synteny)
+ *  8. (Optional) Extended Locus Analysis (-2 kb promoter + gene body + +1 kb 3')
  * =============================================================================
  */
 
@@ -26,13 +27,16 @@ process EXTRACT_ORTHOLOG_ASSEMBLY {
     path query_cds
 
     output:
-    path "${sample_id}_CDS.fasta",     optional: true, emit: cds
-    path "${sample_id}_PEP.fasta",     optional: true, emit: pep
-    path "${sample_id}_metrics.tsv",   optional: true, emit: metrics
-    path "${sample_id}_qc_status.tsv", emit: qc_status
+    path "${sample_id}_CDS.fasta",           optional: true, emit: cds
+    path "${sample_id}_PEP.fasta",           optional: true, emit: pep
+    path "${sample_id}_metrics.tsv",         optional: true, emit: metrics
+    path "${sample_id}_locus.fasta",         optional: true, emit: locus_fasta
+    path "${sample_id}_locus_regions.tsv",   optional: true, emit: locus_regions
+    path "${sample_id}_qc_status.tsv",       emit: qc_status
 
     script:
     def motifs_arg = params.motifs ? "--motifs \"${params.motifs}\"" : ""
+    def locus_arg  = params.analyze_locus ? "--save-locus --locus-upstream-bp ${params.locus_upstream_bp} --locus-downstream-bp ${params.locus_downstream_bp}" : ""
     """
     extract_ortholog.py \
         --sample-id "${sample_id}" \
@@ -40,6 +44,7 @@ process EXTRACT_ORTHOLOG_ASSEMBLY {
         --query-cds "${query_cds}" \
         --mode "${params.extraction_mode}" \
         ${motifs_arg} \
+        ${locus_arg} \
         --out-prefix "${sample_id}"
     """
 }
@@ -79,16 +84,19 @@ process EXTRACT_ORTHOLOG_SRA {
     path exons_bed
 
     output:
-    path "${sample_id}_CDS.fasta",     optional: true, emit: cds
-    path "${sample_id}_PEP.fasta",     optional: true, emit: pep
-    path "${sample_id}_metrics.tsv",   optional: true, emit: metrics
-    path "${sample_id}_qc_status.tsv", emit: qc_status
+    path "${sample_id}_CDS.fasta",           optional: true, emit: cds
+    path "${sample_id}_PEP.fasta",           optional: true, emit: pep
+    path "${sample_id}_metrics.tsv",         optional: true, emit: metrics
+    path "${sample_id}_locus.fasta",         optional: true, emit: locus_fasta
+    path "${sample_id}_locus_regions.tsv",   optional: true, emit: locus_regions
+    path "${sample_id}_qc_status.tsv",       emit: qc_status
 
     script:
     def ref_fa     = ref_cluster_files.find { it.name.endsWith('.fasta') || it.name.endsWith('.fa') || it.name.endsWith('.fna') }
     def bed_arg    = exons_bed.name.startsWith('NO_') ? '' : "--exons-bed \"${exons_bed}\""
     def region_arg = params.target_region ? "--target-region \"${params.target_region}\"" : ""
     def motifs_arg = params.motifs ? "--motifs \"${params.motifs}\"" : ""
+    def locus_arg  = params.analyze_locus ? "--save-locus --locus-upstream-bp ${params.locus_upstream_bp} --locus-downstream-bp ${params.locus_downstream_bp}" : ""
     """
     extract_ortholog_sra.py \
         --sample-id "${sample_id}" \
@@ -99,6 +107,7 @@ process EXTRACT_ORTHOLOG_SRA {
         ${bed_arg} \
         --strand "${params.gene_strand}" \
         ${motifs_arg} \
+        ${locus_arg} \
         --threads ${task.cpus} \
         --out-prefix "${sample_id}"
     """
@@ -378,6 +387,106 @@ process GENERATE_R_GRAPHICS {
     """
 }
 
+process LOCUS_ALIGNMENT {
+    tag "${params.gene_name}_MAFFT_Locus"
+    publishDir "${params.outdir}/09_locus_extendido", mode: 'copy'
+
+    input:
+    path locus_fastas
+    path locus_regions_tsvs
+
+    output:
+    path "${params.gene_name}_all_unaligned_locus.fasta", emit: locus_unaligned
+    path "${params.gene_name}_all_aligned_locus.fasta",   emit: locus_aln
+    path "${params.gene_name}_all_locus_regions.tsv",     emit: merged_regions
+
+    script:
+    """
+    python3 -c '
+import glob
+from Bio import SeqIO
+
+seen = set()
+with open("${params.gene_name}_all_unaligned_locus.fasta", "w") as out_f:
+    for fa in sorted(glob.glob("*_locus.fasta")):
+        for rec in SeqIO.parse(fa, "fasta"):
+            if rec.id in seen:
+                continue
+            seen.add(rec.id)
+            out_f.write(f">{rec.id}\\n{str(rec.seq).upper()}\\n")
+
+hdr = None
+with open("${params.gene_name}_all_locus_regions.tsv", "w") as out_r:
+    for tsv in sorted(glob.glob("*_locus_regions.tsv")):
+        lines = open(tsv).read().splitlines()
+        if not lines:
+            continue
+        if hdr is None:
+            hdr = lines[0]
+            out_r.write(hdr + "\\n")
+        for ln in lines[1:]:
+            if ln.strip():
+                out_r.write(ln + "\\n")
+'
+    mafft --auto --thread ${task.cpus} \
+        "${params.gene_name}_all_unaligned_locus.fasta" > "${params.gene_name}_all_aligned_locus.fasta"
+    """
+}
+
+process LOCUS_POPGEN {
+    tag "${params.gene_name}_Locus_PopGen"
+    publishDir "${params.outdir}/09_locus_extendido", mode: 'copy'
+
+    input:
+    path locus_aln
+    path merged_regions
+    path cohort_csv
+
+    output:
+    path "${params.gene_name}_locus_regions_ref.tsv",    emit: regions_ref
+    path "${params.gene_name}_locus_popgen_summary.tsv", emit: summary_tsv
+    path "${params.gene_name}_locus_sliding_window.tsv", emit: window_tsv
+
+    script:
+    def outgroup_arg = (params.outgroup_cds && params.outgroup_id) ? "--outgroup-id \"${params.outgroup_id}\"" : "--outgroup-id \"\""
+    """
+    locus_popgen_analysis.py \
+        --gene "${params.gene_name}" \
+        --locus-aln "${locus_aln}" \
+        --regions-tsv "${merged_regions}" \
+        --metadata "${cohort_csv}" \
+        --ref-id "${params.ref_id}" \
+        ${outgroup_arg} \
+        --window-bp ${params.locus_window_bp} \
+        --step-bp ${params.locus_step_bp} \
+        --outdir "."
+    """
+}
+
+process GENERATE_LOCUS_GRAPHICS {
+    tag "${params.gene_name}_Locus_R"
+    publishDir "${params.outdir}/08_graphics_R", mode: 'copy'
+
+    input:
+    path summary_tsv
+    path window_tsv
+    path regions_ref
+
+    output:
+    path "Fig6_Locus_Extendido_${params.gene_name}.{pdf,png}", emit: fig6
+
+    script:
+    """
+    plot_locus_graphics.R \
+        --gene-name "${params.gene_name}" \
+        --locus-label "${params.gene_locus_label}" \
+        --summary-tsv "${summary_tsv}" \
+        --window-tsv "${window_tsv}" \
+        --regions-tsv "${regions_ref}" \
+        --outdir "."
+    """
+}
+
 workflow {
     query_cds_ch       = Channel.value(file(params.query_cds, checkIfExists: true))
     outgroup_cds_ch    = params.outgroup_cds ? Channel.value(file(params.outgroup_cds, checkIfExists: true)) : Channel.value(file("${projectDir}/NO_OUTGROUP"))
@@ -442,9 +551,24 @@ workflow {
             .mix(EXTRACT_ORTHOLOG_SRA.out.metrics.flatten())
             .collect()
             .ifEmpty([])
+
+        all_locus_fa_ch = Channel.empty()
+            .mix(EXTRACT_ORTHOLOG_ASSEMBLY.out.locus_fasta.flatten())
+            .mix(EXTRACT_ORTHOLOG_SRA.out.locus_fasta.flatten())
+            .collect()
+            .filter { it.size() >= 2 }
+
+        all_locus_reg_ch = Channel.empty()
+            .mix(EXTRACT_ORTHOLOG_ASSEMBLY.out.locus_regions.flatten())
+            .mix(EXTRACT_ORTHOLOG_SRA.out.locus_regions.flatten())
+            .collect()
+            .ifEmpty([])
     } else {
+        def locus_src  = params.preextracted_locus_dir ?: params.preextracted_dir
         all_cds_ch     = Channel.fromPath("${params.preextracted_dir}/*_CDS.fasta").collect()
         all_metrics_ch = Channel.fromPath("${params.preextracted_dir}/*_metrics.tsv").collect().ifEmpty([])
+        all_locus_fa_ch  = Channel.fromPath("${locus_src}/*_locus.fasta").collect().filter { it.size() >= 2 }
+        all_locus_reg_ch = Channel.fromPath("${locus_src}/*_locus_regions.tsv").collect().ifEmpty([])
     }
 
     CODON_ALIGNMENT(
@@ -496,4 +620,18 @@ workflow {
         PREPARE_R_GRAPHICS_DATA.out.domain_variants_csv,
         SELECTION_PRESSURE.out.domain_tsv
     )
+
+    if (params.analyze_locus) {
+        LOCUS_ALIGNMENT(all_locus_fa_ch, all_locus_reg_ch)
+        LOCUS_POPGEN(
+            LOCUS_ALIGNMENT.out.locus_aln,
+            LOCUS_ALIGNMENT.out.merged_regions,
+            cohort_combined_ch
+        )
+        GENERATE_LOCUS_GRAPHICS(
+            LOCUS_POPGEN.out.summary_tsv,
+            LOCUS_POPGEN.out.window_tsv,
+            LOCUS_POPGEN.out.regions_ref
+        )
+    }
 }

@@ -7,7 +7,8 @@ Pipeline en **Nextflow (DSL2)** para análisis de genética de poblaciones, filo
 - **Alineamiento y filogenia:** `MAFFT` guiado por codones + árbol ML en `IQ-TREE2` (`ModelFinder` + `UFBoot2`).
 - **Presión selectiva:** $\omega$ ML (`GY+F3X4`), $dN/dS$ pareado (`NG86-JC`) y perfil por dominios.
 - **Genética de poblaciones y red MSN:** haplotipos canónicos, ventanas deslizantes ($\pi$, $\theta_W$, $F_{ST}$, Tajima's $D$), $H_d$ y test de McDonald-Kreitman.
-- **Microsintenia y gráficos en R:** extracción automática desde GFF3 (`--auto_synteny`) y figuras `Fig1`–`Fig5` (paleta `viridis`).
+- **Locus extendido (opcional):** promotor 5' (`-2 kb`), exones, intrones y flanco 3' (`+1 kb`) vía `--analyze_locus true`.
+- **Microsintenia y gráficos en R:** extracción automática desde GFF3 (`--auto_synteny`) y figuras `Fig1`–`Fig6` (paleta `viridis`).
 
 ## Inputs
 
@@ -23,6 +24,8 @@ Pipeline en **Nextflow (DSL2)** para análisis de genética de poblaciones, filo
 | `--domains_tsv` | No | TSV con dominios/motivos del gen (ver [`configs/example_domains.tsv`](configs/example_domains.tsv)). |
 | `--synteny_tsv` | No | TSV de microsintenia (`species,gene_id,start_kb,end_kb,forward,is_target`). |
 | `--auto_synteny` | No | `true` extrae la microsintenia `±70 kb` automáticamente desde GFF3 (`configs/synteny_references.tsv`) cuando `--synteny_tsv` es `null`. |
+| `--analyze_locus` | No | `true` activa el análisis del locus extendido (`--locus_upstream_bp 2000`, `--locus_downstream_bp 1000`) y genera `Fig6_Locus_Extendido_<GEN>`. |
+| `--preextracted_locus_dir` | No | Carpeta alternativa con `*_locus.fasta` y `*_locus_regions.tsv` si ya se extrajeron previamente. |
 | `--ref_cluster_fasta` / `--target_region` / `--exons_bed` | Solo `sra` | Referencia indexada con `bwa` y coordenadas del gen para consenso WGS. |
 
 *\*Indica `--extraction_samplesheet` (desde genomas/WGS crudos) **o** `--preextracted_dir` (desde CDS ya extraídas).*

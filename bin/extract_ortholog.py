@@ -37,6 +37,63 @@ def run_cmd(cmd):
     return res.stdout
 
 
+def write_extended_locus(
+    out_prefix: str, sample_id: str, contig: str, contig_seq, exons_1based: list[tuple[int, int]],
+    strand: str, up_bp: int, down_bp: int
+):
+    """Extract 5'->3' extended locus (Promoter + Exons + Introns + 3' Downstream) and region table."""
+    seq_len = len(contig_seq)
+    exons_sorted = sorted(exons_1based, key=lambda x: x[0])
+    gene_start = exons_sorted[0][0]
+    gene_end = exons_sorted[-1][1]
+
+    if strand == "+":
+        loc_g_start = max(1, gene_start - up_bp)
+        loc_g_end = min(seq_len, gene_end + down_bp)
+        locus_seq = str(contig_seq[loc_g_start - 1 : loc_g_end]).upper()
+        ex_loc = [(gs - loc_g_start + 1, ge - loc_g_start + 1) for gs, ge in exons_sorted]
+        actual_up = gene_start - loc_g_start
+        actual_down = loc_g_end - gene_end
+    else:
+        loc_g_start = max(1, gene_start - down_bp)
+        loc_g_end = min(seq_len, gene_end + up_bp)
+        locus_seq = str(contig_seq[loc_g_start - 1 : loc_g_end].reverse_complement()).upper()
+        ex_loc = [(loc_g_end - ge + 1, loc_g_end - gs + 1) for gs, ge in reversed(exons_sorted)]
+        actual_up = loc_g_end - gene_end
+        actual_down = gene_start - loc_g_start
+
+    atg_pos = ex_loc[0][0]  # 1-based position of A in ATG (relative coord = 0)
+    regions = []
+    if atg_pos > 1:
+        regions.append(("Promoter", "Promoter_5p", 1, atg_pos - 1))
+    prev_end = atg_pos - 1
+    for i, (es, ee) in enumerate(ex_loc, 1):
+        if i > 1 and es > prev_end + 1:
+            regions.append(("Intron", f"Intron_{i - 1}", prev_end + 1, es - 1))
+        regions.append(("Exon", f"Exon_{i}", es, ee))
+        prev_end = ee
+    if prev_end < len(locus_seq):
+        regions.append(("Downstream_3p", "Downstream_3p", prev_end + 1, len(locus_seq)))
+
+    hdr = (
+        f"contig={contig} coords={loc_g_start}-{loc_g_end}({strand}) "
+        f"up_bp={actual_up} down_bp={actual_down} locus_len={len(locus_seq)} exons={len(ex_loc)}"
+    )
+    with open(f"{out_prefix}_locus.fasta", "w") as f_loc:
+        f_loc.write(f">{sample_id} {hdr}\n{locus_seq}\n")
+
+    with open(f"{out_prefix}_locus_regions.tsv", "w", newline="") as f_reg:
+        w = csv.writer(f_reg, delimiter="\t")
+        w.writerow([
+            "sample_id", "region_type", "feature_name",
+            "locus_start", "locus_end", "length_bp", "rel_start_atg", "rel_end_atg"
+        ])
+        for rtype, fname, ls, le in regions:
+            w.writerow([
+                sample_id, rtype, fname, ls, le, le - ls + 1, ls - atg_pos, le - atg_pos
+            ])
+
+
 def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_pident: float, min_ratio: float, max_ratio: float, min_paralog_ratio: float, motifs: list[str], out_prefix: str):
     """Extract best spliced (multi-exon or single-exon) CDS ortholog using miniprot."""
     pep_tmp = Path(f"{out_prefix}_query_pep.fa")
@@ -100,10 +157,14 @@ def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_
         if len(cds_nt) % 3 == 0 and cds_nt[-3:] not in {"TAA", "TAG", "TGA"}:
             if m["strand"] == "+":
                 tail = str(seq_obj[exons[-1][1] : exons[-1][1] + 3]).upper()
+                if tail in {"TAA", "TAG", "TGA"}:
+                    cds_nt += tail
+                    exons[-1] = (exons[-1][0], exons[-1][1] + 3)
             else:
                 tail = str(seq_obj[max(0, exons[0][0] - 4) : exons[0][0] - 1].reverse_complement()).upper()
-            if tail in {"TAA", "TAG", "TGA"}:
-                cds_nt += tail
+                if tail in {"TAA", "TAG", "TGA"}:
+                    cds_nt += tail
+                    exons[0] = (max(1, exons[0][0] - 3), exons[0][1])
         if len(cds_nt) % 3 != 0 or "N" in cds_nt:
             continue
         pep_aa = str(Seq(cds_nt).translate(to_stop=True))
@@ -114,6 +175,8 @@ def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_
             continue
         if motifs and motif_hits < len(motifs):
             continue
+        m["cds"] = exons
+        m["contig_seq"] = seq_obj
         m["cds_nt"] = cds_nt
         m["pep_aa"] = pep_aa
         m["motif_hits"] = motif_hits
@@ -216,6 +279,10 @@ def main():
     ap.add_argument("--min-len-ratio", type=float, default=0.75)
     ap.add_argument("--max-len-ratio", type=float, default=1.25)
     ap.add_argument("--flank-bp", type=int, default=1500)
+    ap.add_argument("--save-locus", action="store_true",
+                    help="Also extract 5'->3' extended locus (promoter + exons/introns + 3' downstream) and regions TSV")
+    ap.add_argument("--locus-upstream-bp", type=int, default=2000)
+    ap.add_argument("--locus-downstream-bp", type=int, default=1000)
     ap.add_argument("--out-prefix", required=True)
     args = ap.parse_args()
 
@@ -265,6 +332,11 @@ def main():
             w = csv.writer(f_st, delimiter="\t")
             w.writerow(["sample_id", "qc_status", "reason"])
             w.writerow([args.sample_id, "PASS", f"miniprot_spliced_{len(mp_hit['pep_aa'])}aa_exons_{len(mp_hit['cds'])}"])
+        if args.save_locus:
+            write_extended_locus(
+                args.out_prefix, args.sample_id, mp_hit["contig"], mp_hit["contig_seq"],
+                mp_hit["cds"], mp_hit["strand"], args.locus_upstream_bp, args.locus_downstream_bp
+            )
         return
 
     db_prefix = f"{args.out_prefix}_blastdb"
@@ -370,6 +442,12 @@ def main():
             f"{second_bitscore:.1f}", paralog_margin_ratio,
             len(cds_nt), len(pep_aa), motif_str, status
         ])
+    if args.save_locus:
+        write_extended_locus(
+            args.out_prefix, args.sample_id, best["sseqid"], target_seq,
+            [(genomic_start, genomic_end)], best["strand"],
+            args.locus_upstream_bp, args.locus_downstream_bp
+        )
 
 
 if __name__ == "__main__":
