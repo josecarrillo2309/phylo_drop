@@ -65,5 +65,5 @@ Genomas / CDS multialélicas / WGS SRA (o CDS pre-extraídas)
 - [x] Extracción ortóloga desde ensamblajes, archivos CDS multihaplotipo y WGS SRA
 - [x] Alineamiento por codones, filogenia ML, presión selectiva y red MSN
 - [x] Genética de poblaciones, filogeografía por ploidía y microsintenia automática desde GFF3
-- [x] Visualización unificada en R (`Fig1`–`Fig5`, sin títulos externos)
+- [x] Visualización unificada en R (`Fig1`–`Fig5`)
 - [x] Validado en `GAME9`, `StSP6A` y `StCBF1`
