@@ -18,7 +18,7 @@ Caracterizar la evolución molecular, filogenia, estructura haplotípica, presi�
 
 ### Objetivos específicos
 
-1. Extraer ortólogos codificantes (uni-exón o multi-exón) y regiones extendidas (`Promoter`, `Exons_CDS`, `Introns`, `Downstream_3p`) desde ensamblajes, CDS fásicos o lecturas WGS SRA.
+1. Extraer ortólogos codificantes (uni-exón o multi-exón) y regiones extendidas (`Promoter`, `Exons_CDS`, `Introns`, `Downstream_3p`) desde ensamblajes, CDS multialélicas o lecturas WGS SRA.
 2. Reconstruir alineamientos guiados por codones (`MAFFT`) y árboles filogenéticos de máxima verosimilitud (`IQ-TREE2` + `UFBoot2`), con *outgroup* opcional (*Solanum lycopersicum*).
 3. Evaluar presión selectiva ($\omega$ ML `GY+F3X4`, $d_N/d_S$ pareado `NG86-JC` y contraste por dominios funcionales) y pruebas de neutralidad/selección ($\pi$, $\theta_W$, $D$ de Tajima, $F_{ST}$ de Hudson y test de McDonald-Kreitman).
 4. Construir redes de haplotipos (MSN), perfiles filogeográficos por ploidía (`2x`–`6x`) y bloques de microsintenia (`±70 kb` desde archivos GFF3).
@@ -29,7 +29,7 @@ Caracterizar la evolución molecular, filogenia, estructura haplotípica, presi�
 ## Flujo de trabajo
 
 ```
-Genomas / CDS fásicos / WGS SRA  (o CDS pre-extraídas)
+Genomas / CDS multialélicas / WGS SRA  (o CDS pre-extraídas)
         │
         ▼
 [0] Extracción ortóloga (miniprot / dc-megablast / bwa + bcftools)
@@ -108,7 +108,7 @@ Genomas / CDS fásicos / WGS SRA  (o CDS pre-extraídas)
 | :--- | :--- |
 | `phylodrop.nf` | Pipeline maestro en Nextflow DSL2 (extracción, alineamiento, filogenia, selección, redes, locus extendido y gráficos). |
 | `bin/extract_ortholog.py` | Extrae ortólogos CDS (`miniprot` multi-exón / `dc-megablast` uni-exón), filtros anti-parálogo y locus extendido 5'→3'. |
-| `bin/extract_ortholog_multi_allele.py` | Recupera alelos ortólogos desde ensamblajes/CDS fásicos multihaplotipo. |
+| `bin/extract_ortholog_multi_allele.py` | Recupera alelos ortólogos desde ensamblajes o archivos CDS multihaplotipo. |
 | `bin/extract_ortholog_sra.py` | Transmite `fasterq-dump → bwa mem → bcftools consensus` con enmascaramiento de baja cobertura (CDS y locus extendido). |
 | `bin/extract_synteny.py` | Extrae bloques de microsintenia (`±70 kb`) desde GFF3 + CDS de referencia. |
 | `bin/codon_backtranslate.py` | Retro-traduce alineamientos proteicos de `MAFFT` a alineamientos estrictos por codones. |
@@ -126,7 +126,7 @@ Genomas / CDS fásicos / WGS SRA  (o CDS pre-extraídas)
 
 ## Estado del proyecto
 
-- [x] Extracción ortóloga desde ensamblajes genómicos (`blast` uni-exón y `miniprot` multi-exón) y CDS fásicos
+- [x] Extracción ortóloga desde ensamblajes genómicos (`blast` uni-exón y `miniprot` multi-exón) y archivos CDS multihaplotipo
 - [x] Extracción de locus extendido (`-2 kb` promotor + exones/intrones + `+1 kb` flanco 3') en ensamblajes
 - [x] Alineamiento por codones (`MAFFT`), filogenia ML (`IQ-TREE2`), presión selectiva ($\omega$, $d_N/d_S$) y red MSN
 - [x] Genética de poblaciones en CDS y locus extendido ($\pi$, $\theta_W$, $D$ de Tajima, $F_{ST}$, MK e indels)
