@@ -1,0 +1,4 @@
+sample_id,input_type,source_path,sra_url
+Sacaule_AA9_PER,assembly,/ruta/a/genomes/GCA_046563305.1_genomic.fna,
+Spud_C88_CHN,cds_phased,/ruta/a/spuddb/C88_CDS.fasta,
+Stub_WGS_BAN_SRR17804010,sra,SRR17804010,https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR17804010/SRR17804010

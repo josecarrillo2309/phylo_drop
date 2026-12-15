@@ -1,0 +1,60 @@
+# =============================================================================
+#  phylodrop — Code-only repository (.gitignore)
+#  Excludes all pipeline outputs, images, PDFs, local datasets & caches.
+# =============================================================================
+
+# Pipeline results, figures, reports and legacy graphics folders
+results/
+results_*/
+graphics_R/
+graphics_v1.Rmd
+
+# All generated images, PDFs and interactive HTML outputs
+*.pdf
+*.png
+*.svg
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.html
+
+# Local genomic datasets, pre-extracted sequences & downloads
+data/
+downloads/
+*.sra
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bam.bai
+*.sam
+*.cram
+*.vcf.gz
+*.vcf.gz.csi
+*.vcf.gz.tbi
+*_blastdb.*
+
+# Nextflow cache, work directory and logs
+work/
+.nextflow/
+.nextflow.log*
+
+# Python & R caches / temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Personal notes & OS metadata
+conversacion.txt
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.swp

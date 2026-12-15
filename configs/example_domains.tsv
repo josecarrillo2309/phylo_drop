@@ -1,0 +1,12 @@
+name	aa_start	aa_end	level	highlight	color
+N-terminal Acidic/Activation	1	82	domain	false	#440154
+AP2/ERF DNA-Binding Domain	83	147	domain	true	#21918C
+Poly-Ser / C-terminal Tail	148	222	domain	false	#5EC962
+N-terminal Acidic (1-82)	1	82	subdomain	false	#440154
+AP2/ERF DBD (83-147)	83	147	subdomain	true	#3B528B
+Linker / NLS (148-167)	148	167	subdomain	false	#21918C
+Poly-Ser region (168-198)	168	198	subdomain	false	#5EC962
+C-terminal tail (199-222)	199	222	subdomain	false	#FDE725
+WGTFSAEIR	89	97	motif	false	#21918C
+RLWLGTY	115	121	motif	false	#21918C
+AAYKIRG	131	137	motif	false	#21918C
