@@ -79,9 +79,11 @@ def main():
     ap.add_argument("--query-cds", required=True)
     ap.add_argument("--motifs", default="", help="Optional comma-separated conserved AA motifs required")
     ap.add_argument("--max-alleles", type=int, default=4)
-    ap.add_argument("--min-pident", type=float, default=75.0)
+    ap.add_argument("--min-pident", type=float, default=82.0)
     ap.add_argument("--min-qcov", type=float, default=80.0)
-    ap.add_argument("--min-bitscore", type=float, default=0.0, help="Min BLAST bitscore (0=auto ~0.75 * query_bp)")
+    ap.add_argument("--min-bitscore", type=float, default=0.0, help="Min BLAST bitscore (0=auto ~0.80 * query_bp)")
+    ap.add_argument("--min-paralog-ratio", type=float, default=1.20,
+                    help="Min bitscore ratio vs non-ortholog hit when pident < 90%%")
     ap.add_argument("--min-len-ratio", type=float, default=0.75)
     ap.add_argument("--max-len-ratio", type=float, default=1.25)
     ap.add_argument("--flank-bp", type=int, default=2000)
@@ -89,7 +91,7 @@ def main():
 
     motifs = [m.strip() for m in args.motifs.split(",") if m.strip()]
     query_nt_len, expected_aa_len = get_query_info(Path(args.query_cds))
-    min_bitscore = args.min_bitscore if args.min_bitscore > 0 else max(150.0, query_nt_len * 0.75)
+    min_bitscore = args.min_bitscore if args.min_bitscore > 0 else max(150.0, query_nt_len * 0.80)
     min_aa = max(20, int(expected_aa_len * args.min_len_ratio))
     max_aa = int(expected_aa_len * args.max_len_ratio)
 
@@ -203,6 +205,8 @@ def main():
 
         allele_sid = args.sample_id if len(unique_loci) == 1 else f"{args.sample_id}_H{idx}"
         ratio = round(h["bitscore"] / paralog_bs, 2) if paralog_bs > 0 else 99.9
+        if h["pident"] < 90.0 and ratio < args.min_paralog_ratio:
+            continue
         hdr = f"contig={h['sseqid']} coords={g_start}-{g_end}({h['strand']}) pident={h['pident']:.2f} qcov={h['qcov']:.1f} status={status}"
 
         with open(f"{allele_sid}_CDS.fasta", "w") as f_cds:

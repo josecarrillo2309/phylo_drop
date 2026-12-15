@@ -37,7 +37,7 @@ def run_cmd(cmd):
     return res.stdout
 
 
-def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_ratio: float, max_ratio: float, motifs: list[str], out_prefix: str):
+def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_pident: float, min_ratio: float, max_ratio: float, min_paralog_ratio: float, motifs: list[str], out_prefix: str):
     """Extract best spliced (multi-exon or single-exon) CDS ortholog using miniprot."""
     pep_tmp = Path(f"{out_prefix}_query_pep.fa")
     pep_tmp.write_text(f">query\n{query_aa}\n")
@@ -74,6 +74,10 @@ def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_
         return None, 0.0
     models.sort(key=lambda m: (m["score"], m["identity"]), reverse=True)
     second_score = models[1]["score"] if len(models) > 1 else 0.0
+    if models and second_score > 0:
+        top_ratio = models[0]["score"] / second_score
+        if models[0]["identity"] < 88.0 and top_ratio < min_paralog_ratio:
+            return None, second_score
 
     needed = {m["contig"] for m in models}
     seq_map = {}
@@ -105,6 +109,8 @@ def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_
         pep_aa = str(Seq(cds_nt).translate(to_stop=True))
         motif_hits = sum(1 for mt in motifs if mt in pep_aa)
         if not cds_nt.startswith("ATG") or len(pep_aa) < min_aa or len(pep_aa) > max_aa:
+            continue
+        if m["identity"] < min_pident:
             continue
         if motifs and motif_hits < len(motifs):
             continue
@@ -203,8 +209,10 @@ def main():
     ap.add_argument("--mode", choices=["auto", "blast", "miniprot"], default="auto",
                     help="auto: use miniprot if installed, else dc-megablast single-exon ORF")
     ap.add_argument("--motifs", default="", help="Optional comma-separated conserved AA motifs required")
-    ap.add_argument("--min-pident", type=float, default=75.0)
+    ap.add_argument("--min-pident", type=float, default=82.0)
     ap.add_argument("--min-qcov", type=float, default=80.0)
+    ap.add_argument("--min-paralog-ratio", type=float, default=1.20,
+                    help="Min top/second score ratio required when identity < 88%% (guards against paralogs)")
     ap.add_argument("--min-len-ratio", type=float, default=0.75)
     ap.add_argument("--max-len-ratio", type=float, default=1.25)
     ap.add_argument("--flank-bp", type=int, default=1500)
@@ -221,7 +229,8 @@ def main():
         if shutil.which("miniprot") is None:
             sys.exit("[ERROR] --mode miniprot requested but 'miniprot' is not installed in PATH.")
         mp_hit, second_score = extract_via_miniprot(
-            Path(args.genome), query_aa, expected_aa_len, args.min_len_ratio, args.max_len_ratio, motifs, args.out_prefix
+            Path(args.genome), query_aa, expected_aa_len, args.min_pident,
+            args.min_len_ratio, args.max_len_ratio, args.min_paralog_ratio, motifs, args.out_prefix
         )
         if mp_hit is None:
             with open(f"{args.out_prefix}_qc_status.tsv", "w", newline="") as f_st:

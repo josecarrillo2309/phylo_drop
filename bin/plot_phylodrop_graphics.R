@@ -69,7 +69,7 @@ opts <- parse_args(commandArgs(trailingOnly = TRUE))
 dir.create(opts$outdir, showWarnings = FALSE, recursive = TRUE)
 
 gene <- opts$gene_name
-gene_tag <- paste0("St", gene)
+gene_tag <- if (grepl("^St", gene, ignore.case = TRUE)) gene else paste0("St", gene)
 
 # Shared metadata and sample counts
 meta_all <- read.csv(opts$metadata, stringsAsFactors = FALSE)
