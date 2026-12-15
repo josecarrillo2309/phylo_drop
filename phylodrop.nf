@@ -305,6 +305,28 @@ process PREPARE_R_GRAPHICS_DATA {
     """
 }
 
+process EXTRACT_SYNTENY {
+    tag "${params.gene_name}_Synteny"
+    publishDir "${params.outdir}/02_synteny", mode: 'copy'
+
+    input:
+    path synteny_manifest
+    path query_cds
+
+    output:
+    path "${params.gene_name}_synteny.tsv", emit: synteny_tsv
+
+    script:
+    """
+    extract_synteny.py \
+        --manifest "${synteny_manifest}" \
+        --query-cds "${query_cds}" \
+        --window-kb ${params.synteny_window_kb} \
+        --cache-dir "${projectDir}/data/synteny_cache" \
+        --out-tsv "${params.gene_name}_synteny.tsv"
+    """
+}
+
 process GENERATE_R_GRAPHICS {
     tag "${params.gene_name}_R_Figures"
     publishDir "${params.outdir}/08_graphics_R", mode: 'copy'
@@ -361,7 +383,15 @@ workflow {
     outgroup_cds_ch    = params.outgroup_cds ? Channel.value(file(params.outgroup_cds, checkIfExists: true)) : Channel.value(file("${projectDir}/NO_OUTGROUP"))
     cohort_combined_ch = Channel.value(file(params.cohort_combined_csv, checkIfExists: true))
     domains_tsv_ch     = params.domains_tsv  ? Channel.value(file(params.domains_tsv, checkIfExists: true))  : Channel.value(file("${projectDir}/NO_DOMAINS"))
-    synteny_tsv_ch     = params.synteny_tsv  ? Channel.value(file(params.synteny_tsv, checkIfExists: true))  : Channel.value(file("${projectDir}/NO_SYNTENY"))
+    if (params.synteny_tsv) {
+        synteny_tsv_ch = Channel.value(file(params.synteny_tsv, checkIfExists: true))
+    } else if (params.auto_synteny && params.synteny_manifest) {
+        synteny_manifest_ch = Channel.value(file(params.synteny_manifest, checkIfExists: true))
+        EXTRACT_SYNTENY(synteny_manifest_ch, query_cds_ch)
+        synteny_tsv_ch = EXTRACT_SYNTENY.out.synteny_tsv
+    } else {
+        synteny_tsv_ch = Channel.value(file("${projectDir}/NO_SYNTENY"))
+    }
 
     if (params.extraction_samplesheet) {
         samples_ch = Channel

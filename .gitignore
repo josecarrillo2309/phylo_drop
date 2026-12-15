@@ -22,6 +22,7 @@ graphics_v1.Rmd
 # Local genomic datasets, pre-extracted sequences & downloads
 data/
 downloads/
+synteny_cache/
 *.sra
 *.fastq
 *.fastq.gz

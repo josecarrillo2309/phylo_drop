@@ -27,6 +27,7 @@ Una vez reunidas las CDS ortólogas, ejecuta: alineamiento por codones (`MAFFT` 
 | `--outgroup_cds` / `--outgroup_id` | No | CDS *outgroup* (*S. lycopersicum*) y su ID FASTA (`null` si no aplica). |
 | `--domains_tsv` | No | TSV con dominios/motivos del gen (ver [`configs/example_domains.tsv`](configs/example_domains.tsv)). |
 | `--synteny_tsv` | No | TSV de microsintenia (`species,gene_id,start_kb,end_kb,forward,is_target`). |
+| `--auto_synteny` | No | `true` extrae la microsintenia `±70 kb` automáticamente desde GFF3 (`configs/synteny_references.tsv`) cuando `--synteny_tsv` es `null`. |
 | `--ref_cluster_fasta` / `--target_region` / `--exons_bed` | Solo `sra` | Referencia indexada con `bwa` y coordenadas del gen para consenso WGS. |
 
 *\*Indica `--extraction_samplesheet` (desde genomas/WGS crudos) **o** `--preextracted_dir` (desde CDS ya extraídas).*

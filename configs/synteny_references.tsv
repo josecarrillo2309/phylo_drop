@@ -1,0 +1,6 @@
+species	gff3_path	cds_path
+S. lycopersicum (Outgroup)	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/188/115/GCF_000188115.5_SL3.1/GCF_000188115.5_SL3.1_genomic.gff.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/188/115/GCF_000188115.5_SL3.1/GCF_000188115.5_SL3.1_cds_from_genomic.fna.gz
+S. chacoense (Wild M6)	https://spuddb.uga.edu/data/M6_v5_0/M6_v5.0.gene_models.hc.gff3.gz	https://spuddb.uga.edu/data/M6_v5_0/M6_v5.0.gene_models.hc.repr.cds.fa.gz
+S. candolleanum (Wild)	https://spuddb.uga.edu/data/S_candolleanum_v1_0/S_candolleanum_v1.0.gene_models.hc.gff3.gz	https://spuddb.uga.edu/data/S_candolleanum_v1_0/S_candolleanum_v1.0.gene_models.hc.repr.cds.fa.gz
+S. tuberosum (Atlantic)	https://spuddb.uga.edu/data/ATL_v3/ATL_v3.hc_gene_models.gff3.gz	https://spuddb.uga.edu/data/ATL_v3/ATL_v3.hc_gene_models.repr.cds.fa.gz
+S. tuberosum (DM1-3)	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/226/075/GCF_000226075.1_SolTub_3.0/GCF_000226075.1_SolTub_3.0_genomic.gff.gz	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/226/075/GCF_000226075.1_SolTub_3.0/GCF_000226075.1_SolTub_3.0_cds_from_genomic.fna.gz
