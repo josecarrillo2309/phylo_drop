@@ -2,17 +2,12 @@
 
 Pipeline en **Nextflow (DSL2)** para análisis de genética de poblaciones, filogenia, selección molecular y filogeografía de cualquier gen de interés en papa (*Solanum* sect. *Petota*).
 
-## Obtención del gen
-
-Según el tipo de dato disponible por accesión, `phylodrop` extrae el ortólogo evitando parálogos antes del análisis evolutivo:
-
-1. **Ensamblajes genómicos (`assembly`):**
-   - Genes de **1 exón:** `dc-megablast` contra el genoma (`pident ≥ 75%`, `qcov ≥ 80%`) + extracción del ORF intacto (`ATG...STOP`).
-   - Genes **multi-exón:** alineamiento *spliced* proteína→genoma con `miniprot` (concatena exones en fase).
-2. **CDS anotados o ensamblajes fásicos poliploides (`cds_phased`):** `dc-megablast` + colapso de isoformas del mismo locus, reteniendo hasta 4 alelos por muestra (`_H1.._H4`).
-3. **Lecturas crudas WGS de SRA (`sra`):** *no* usa BLAST; hace **mapeo competitivo** (`fasterq-dump | bwa mem`) contra un FASTA del locus de referencia con parálogos vecinos como *decoys* (`MAPQ ≥ 20`), enmascara con `N` posiciones de baja cobertura y reconstruye el consenso con `bcftools` (1 exón o `--exons_bed`).
-
-Una vez reunidas las CDS ortólogas, ejecuta: alineamiento por codones (`MAFFT` + retrotraducción), filogenia ML (`IQ-TREE2`), presión selectiva (`GY+F3X4`, `NG86-JC` por dominio), red MSN de haplotipos canónicos, genética de poblaciones ($\pi$, $\theta_W$, Tajima's $D$, $H_d$, $F_{ST}$, McDonald-Kreitman) y 6 figuras en R (`Fig1`–`Fig5`, paleta `viridis`).
+## Qué hace
+- **Extracción ortóloga (opcional):** recupera las CDS desde ensamblajes (`dc-megablast` / `miniprot`), CDS fásicos o WGS SRA (`bwa mem` + `bcftools`) vía `--extraction_samplesheet`.
+- **Alineamiento y filogenia:** `MAFFT` guiado por codones + árbol ML en `IQ-TREE2` (`ModelFinder` + `UFBoot2`).
+- **Presión selectiva:** $\omega$ ML (`GY+F3X4`), $dN/dS$ pareado (`NG86-JC`) y perfil por dominios.
+- **Genética de poblaciones y red MSN:** haplotipos canónicos, ventanas deslizantes ($\pi$, $\theta_W$, $F_{ST}$, Tajima's $D$), $H_d$ y test de McDonald-Kreitman.
+- **Microsintenia y gráficos en R:** extracción automática desde GFF3 (`--auto_synteny`) y figuras `Fig1`–`Fig5` (paleta `viridis`).
 
 ## Inputs
 
