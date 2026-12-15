@@ -296,22 +296,8 @@ p_bar <- ggplot(df_bar, aes(x = region_lbl, y = pi_per_kb, fill = subset)) +
   ) +
   theme_locus
 
-sub_txt <- if (nzchar(opts$locus_label)) {
-  sprintf("Locus %s (%s) — Paleta viridis | Ventana deslizante 5'→3'", gene_tag, opts$locus_label)
-} else {
-  sprintf("Locus %s — Paleta viridis | Ventana deslizante 5'→3'", gene_tag)
-}
-
 fig6 <- (p_arch / p_pi / p_fst / p_td / p_bar) +
-  plot_layout(heights = c(0.95, 1.35, 1.15, 1.15, 1.45)) +
-  plot_annotation(
-    title = sprintf("Análisis Poblacional del Locus Extendido — %s", gene_tag),
-    subtitle = sub_txt,
-    theme = theme(
-      plot.title = element_text(face = "bold", size = 14),
-      plot.subtitle = element_text(size = 10.5, color = "#475569")
-    )
-  )
+  plot_layout(heights = c(0.95, 1.35, 1.15, 1.15, 1.45))
 
 save_fig(opts$outdir, paste0("Fig6_Locus_Extendido_", gene), fig6, width = 12, height = 14.5)
 cat(sprintf("[LOCUS_PLOT] Saved Fig6_Locus_Extendido_%s.{pdf,png} in %s\n", gene, opts$outdir))

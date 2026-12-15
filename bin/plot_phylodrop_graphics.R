@@ -223,20 +223,13 @@ p_genes <- ggplot(genes_track) %>%
   scale_x_continuous(limits = xlim_cds, expand = c(0, 0), position = "top",
                      breaks = seq(0, L_nt, by = nt_step), labels = function(x) paste0(x, " pb")) +
   scale_y_continuous(limits = c(if (nrow(motif_doms) > 0) 0.25 else 1.25, 3.15)) +
-  labs(
-    title = sprintf("Locus %s (%s | CDS %d pb / %d aa) — Domesticadas (n=%d) vs. Silvestres (n=%d)",
-                    gene_tag, opts$locus_label, L_nt, L_prot, n_dom, n_wild),
-    subtitle = sub_fig1,
-    y = NULL
-  ) +
+  labs(y = NULL) +
   theme_classic(base_size = 10) +
   theme(
     axis.title    = element_blank(),
     axis.text.y   = element_blank(),
     axis.ticks.y  = element_blank(),
     axis.line.y   = element_blank(),
-    plot.title    = element_text(size = 10.5, face = "bold"),
-    plot.subtitle = element_text(size = 8.5, face = "italic", color = "grey30"),
     plot.margin   = margin(5, 12, 2, 10)
   )
 
@@ -376,7 +369,6 @@ p_red_ggraph <- ggraph(g_haps, layout = "fr") +
   scale_edge_linetype_manual(values = c("MST_primary" = "solid", "MSN_reticulate" = "dashed"), guide = "none") +
   scale_color_manual(values = paleta_regiones, name = "Macro-Región dominante") +
   scale_size_continuous(range = c(2.0, 9.5), breaks = size_breaks, name = "Genomas (n)") +
-  labs(title = sprintf("Red de comunidades haplotípicas de %s (%d haplotipos, n = %d secuencias Petota)", gene, n_haps, n_total)) +
   theme_void(base_size = 10) +
   theme(
     plot.title      = element_text(hjust = 0.5, face = "bold", size = 11, margin = margin(b = 6)),
@@ -620,11 +612,7 @@ p_caja <- ggplot() +
 
 col_izq <- p_inset_red / p_caja + plot_layout(heights = c(1.65, 0.85))
 fig3 <- (col_izq | p_arbol) +
-  plot_layout(widths = c(0.95, 1.48)) +
-  plot_annotation(
-    title = sprintf("Filogenia ML y Red de Haplotipos Codificantes de %s en Solanum sect. Petota (n = %d + Outgroup)", gene, n_total),
-    theme = theme(plot.title = element_text(size = 13, face = "bold", hjust = 0.5, margin = margin(b = 6)))
-  )
+  plot_layout(widths = c(0.95, 1.48))
 
 save_fig(opts$outdir, sprintf("Fig3_Filogenia_y_Red_%s", gene), fig3, 15.0, 10.8)
 
@@ -667,13 +655,9 @@ p_mapa <- ggplot() +
   scale_x_continuous(breaks = seq(-150, 150, by = 50), expand = c(0, 0)) +
   scale_y_continuous(breaks = seq(-50, 80, by = 50), expand = c(0, 0)) +
   coord_quickmap(xlim = c(-170, 180), ylim = c(-58, 82)) +
-  labs(
-    title = sprintf("Distribución Geográfica Global por Nivel de Ploidía en Solanum sect. Petota (n = %d secuencias %s)", nrow(datos_pl), gene),
-    x = "Longitud (°)", y = "Latitud (°)"
-  ) +
+  labs(x = "Longitud (°)", y = "Latitud (°)") +
   theme_classic(base_size = 11) +
   theme(
-    plot.title             = element_text(face = "bold", size = 11.5, hjust = 0.5, margin = margin(b = 6)),
     axis.text              = element_text(color = "black"),
     axis.line              = element_line(linewidth = 0.5),
     legend.position        = "inside",
@@ -694,13 +678,9 @@ p_mapa_facet <- ggplot() +
   scale_x_continuous(breaks = seq(-150, 150, by = 100), expand = c(0, 0)) +
   scale_y_continuous(breaks = seq(-40, 80, by = 40), expand = c(0, 0)) +
   coord_quickmap(xlim = c(-165, 175), ylim = c(-55, 78)) +
-  labs(
-    title = sprintf("Distribución Geográfica Separada por Nivel de Ploidía (Solanum sect. Petota — %s, n = %d)", gene, nrow(datos_pl)),
-    x = "Longitud (°)", y = "Latitud (°)"
-  ) +
+  labs(x = "Longitud (°)", y = "Latitud (°)") +
   theme_classic(base_size = 10) +
   theme(
-    plot.title       = element_text(face = "bold", size = 12, hjust = 0.5, margin = margin(b = 8)),
     strip.background = element_rect(fill = "#F4F6F7", color = "grey75", linewidth = 0.4),
     strip.text       = element_text(face = "bold", size = 9.2),
     axis.text        = element_text(color = "black", size = 7.8)
@@ -909,11 +889,7 @@ if (n_rows_dom > 1) {
 
 panel_bc <- (p_b | p_c) + plot_layout(widths = c(1.05, 1.15))
 fig5 <- (p_top / p_mid / p_dom / panel_bc) +
-  plot_layout(heights = c(1.12, 1.05, 0.34, 1.48)) +
-  plot_annotation(
-    title = sprintf("Perfil de Variantes Aminoacídicas y Conservación de %s (n = %d Petota vs. DM1-3)", gene_tag, n_total),
-    theme = theme(plot.title = element_text(size = 12.2, face = "bold", hjust = 0.5, margin = margin(b = 6)))
-  )
+  plot_layout(heights = c(1.12, 1.05, 0.34, 1.48))
 
 save_fig(opts$outdir, sprintf("Fig5_Lollipop_y_Dominios_%s", gene), fig5, 12.2, 10.6)
 
