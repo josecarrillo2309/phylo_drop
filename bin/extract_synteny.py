@@ -137,7 +137,8 @@ def parse_gff3_loci(gff3_path: Path):
 
 
 def find_target_keys_via_blast(query_cds: Path, cds_fa: Path, work_dir: Path, tag: str):
-    """Blast query_cds against species CDS FASTA and return candidate gene lookup keys."""
+    """Blast query_cds against species CDS FASTA, chain non-overlapping query HSPs per subject
+    (preventing large internal indels from losing to tandem paralogs), and return candidate keys."""
     plain_fa = decompress_fasta_if_gz(cds_fa, work_dir, f"{tag}_cds")
     db_prefix = work_dir / f"{tag}_db"
     blast_tsv = work_dir / f"{tag}_blast.tsv"
@@ -148,8 +149,8 @@ def find_target_keys_via_blast(query_cds: Path, cds_fa: Path, work_dir: Path, ta
         subprocess.run([
             "blastn", "-task", task,
             "-query", str(query_cds), "-db", str(db_prefix),
-            "-evalue", "1e-10", "-max_target_seqs", "5",
-            "-outfmt", "6 qseqid sseqid pident length qcovs bitscore",
+            "-evalue", "1e-10", "-max_target_seqs", "25",
+            "-outfmt", "6 qseqid sseqid pident length qstart qend sstart send bitscore",
             "-out", str(blast_tsv),
         ], check=True, capture_output=True)
         if blast_tsv.exists() and blast_tsv.stat().st_size > 0:
@@ -158,14 +159,49 @@ def find_target_keys_via_blast(query_cds: Path, cds_fa: Path, work_dir: Path, ta
     if not blast_tsv.exists() or blast_tsv.stat().st_size == 0:
         return []
 
-    hits = []
+    hsps_by_subj = defaultdict(list)
     for line in blast_tsv.read_text().splitlines():
         if not line.strip():
             continue
         p = line.split("\t")
-        hits.append((float(p[5]), float(p[2]), p[1]))
-    hits.sort(reverse=True)
-    top_sseqid = hits[0][2]
+        sseqid = p[1]
+        pident = float(p[2])
+        qs, qe = min(int(p[4]), int(p[5])), max(int(p[4]), int(p[5]))
+        ss_raw, se_raw = int(p[6]), int(p[7])
+        strand = "+" if ss_raw <= se_raw else "-"
+        ss, se = min(ss_raw, se_raw), max(ss_raw, se_raw)
+        bs = float(p[8])
+        hsps_by_subj[(sseqid, strand)].append((bs, pident, qs, qe, ss, se))
+
+    scored_subjects = []
+    for (sseqid, _), hsps in hsps_by_subj.items():
+        hsps.sort(key=lambda x: x[0], reverse=True)
+        q_covered = set()
+        s_covered = set()
+        chained_bs = 0.0
+        weighted_pid = 0.0
+        weighted_len = 0
+        for bs, pid, qs, qe, ss, se in hsps:
+            q_span = set(range(qs, qe + 1))
+            s_span = set(range(ss, se + 1))
+            # Skip HSPs that re-use the exact same subject region
+            s_new = len(s_span - s_covered) / max(1, len(s_span))
+            if s_new < 0.25:
+                continue
+            q_new = len(q_span - q_covered) / max(1, len(q_span))
+            if q_new <= 0.05:
+                continue
+            chained_bs += bs * q_new
+            q_covered.update(q_span)
+            s_covered.update(s_span)
+            nbp = int(round(len(q_span) * q_new))
+            weighted_pid += pid * nbp
+            weighted_len += nbp
+        mean_pid = weighted_pid / max(1, weighted_len)
+        scored_subjects.append((chained_bs, mean_pid, sseqid))
+
+    scored_subjects.sort(reverse=True)
+    top_sseqid = scored_subjects[0][2]
 
     # Inspect full FASTA header of top hit for [gene=...] / [db_xref=...]
     keys = [top_sseqid, locus_root(top_sseqid)]

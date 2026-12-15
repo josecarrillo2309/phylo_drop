@@ -70,6 +70,7 @@ process EXTRACT_ORTHOLOG_PHASED {
         --sample-id "${sample_id}" \
         --fasta "${cds_or_asm_fasta}" \
         --query-cds "${query_cds}" \
+        --mode "${params.extraction_mode}" \
         ${motifs_arg}
     """
 }
@@ -488,6 +489,15 @@ process GENERATE_LOCUS_GRAPHICS {
 }
 
 workflow {
+    if (!file(params.query_cds).exists() || !file(params.cohort_combined_csv).exists()) {
+        error """
+        [phylodrop] No se encontraron los archivos de entrada requeridos:
+          query_cds           : ${params.query_cds}
+          cohort_combined_csv : ${params.cohort_combined_csv}
+        Configura tu gen copiando 'configs/template_potato_gene.config' (-c configs/MI_GEN.config)
+        o verifica la instalación ejecutando: nextflow run phylodrop.nf -profile test
+        """.stripIndent().trim()
+    }
     query_cds_ch       = Channel.value(file(params.query_cds, checkIfExists: true))
     outgroup_cds_ch    = params.outgroup_cds ? Channel.value(file(params.outgroup_cds, checkIfExists: true)) : Channel.value(file("${projectDir}/NO_OUTGROUP"))
     cohort_combined_ch = Channel.value(file(params.cohort_combined_csv, checkIfExists: true))

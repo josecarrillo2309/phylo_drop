@@ -164,7 +164,7 @@ def analyze_haplotypes_and_snps(
     var_stats = {}
     polymorphic_positions = []
     for pos in range(len(ref_nt)):
-        col_bases = {codon_seqs[sid][pos] for sid in potato_ids if codon_seqs[sid][pos] != "-"}
+        col_bases = {codon_seqs[sid][pos] for sid in potato_ids if codon_seqs[sid][pos] in ("A", "C", "G", "T")}
         col_gaps = any(codon_seqs[sid][pos] == "-" for sid in potato_ids)
         if len(col_bases) > 1 or col_gaps:
             polymorphic_positions.append(pos + 1)
@@ -174,12 +174,12 @@ def analyze_haplotypes_and_snps(
         s_aa = pep_seqs[sid]
         ungapped_nt_len = len(s_nt.replace("-", ""))
         ungapped_aa_len = len(s_aa.replace("-", ""))
-        snps = sum(1 for a, b in zip(ref_nt, s_nt) if a != b and a != "-" and b != "-")
+        snps = sum(1 for a, b in zip(ref_nt, s_nt) if a != b and a not in ("-", "N") and b not in ("-", "N"))
         gap_cols = sum(1 for a, b in zip(ref_nt, s_nt) if (a == "-") != (b == "-"))
-        aa_subs = sum(1 for a, b in zip(ref_aa, s_aa) if a != b and a != "-" and b != "-")
+        aa_subs = sum(1 for a, b in zip(ref_aa, s_aa) if a != b and a not in ("-", "X") and b not in ("-", "X"))
         aa_indels = sum(1 for a, b in zip(ref_aa, s_aa) if (a == "-") != (b == "-"))
-        denom = max(1, sum(1 for a, b in zip(ref_nt, s_nt) if a != "-" and b != "-"))
-        pident_vs_ref = 100.0 * sum(1 for a, b in zip(ref_nt, s_nt) if a == b and a != "-") / denom
+        denom = max(1, sum(1 for a, b in zip(ref_nt, s_nt) if a not in ("-", "N") and b not in ("-", "N")))
+        pident_vs_ref = 100.0 * sum(1 for a, b in zip(ref_nt, s_nt) if a == b and a not in ("-", "N")) / denom
         var_stats[sid] = {
             "haplotype": sample_hap[sid],
             "snps_vs_DM": snps,

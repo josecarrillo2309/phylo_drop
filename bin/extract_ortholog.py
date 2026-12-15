@@ -99,7 +99,7 @@ def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_
     pep_tmp = Path(f"{out_prefix}_query_pep.fa")
     pep_tmp.write_text(f">query\n{query_aa}\n")
     try:
-        gff_txt = run_cmd(["miniprot", "--gff", "-N", "5", str(genome), str(pep_tmp)])
+        gff_txt = run_cmd(["miniprot", "--gff", "-p", "0.5", "--outs=0.5", "-N", "8", str(genome), str(pep_tmp)])
     finally:
         pep_tmp.unlink(missing_ok=True)
 
@@ -130,7 +130,14 @@ def extract_via_miniprot(genome: Path, query_aa: str, expected_aa_len: int, min_
     if not models:
         return None, 0.0
     models.sort(key=lambda m: (m["score"], m["identity"]), reverse=True)
-    second_score = models[1]["score"] if len(models) > 1 else 0.0
+    second_score = 0.0
+    if models:
+        m0 = models[0]
+        for cand in models[1:]:
+            same_loc = (cand["contig"] == m0["contig"]) and not (cand["end"] < m0["start"] - 500 or cand["start"] > m0["end"] + 500)
+            if not same_loc:
+                second_score = cand["score"]
+                break
     if models and second_score > 0:
         top_ratio = models[0]["score"] / second_score
         if models[0]["identity"] < 88.0 and top_ratio < min_paralog_ratio:

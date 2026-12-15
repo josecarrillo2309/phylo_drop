@@ -24,6 +24,11 @@ Genomas / CDS multialélicas / WGS SRA (o CDS pre-extraídas)
 
 ## Cómo usar el pipeline
 
+0. *(Opcional)* Crea el entorno reproducible y valida la instalación con el perfil de prueba:
+   ```bash
+   conda env create -f environment.yml && conda activate phylodrop
+   nextflow run phylodrop.nf -profile test
+   ```
 1. Copia y edita la plantilla de configuración para tu gen:
    ```bash
    cp configs/template_potato_gene.config configs/MI_GEN.config

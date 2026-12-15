@@ -1,0 +1,8 @@
+sample_id,species,cultivar_or_line,group,broad_class,assembly_accession,assembly_level,region,country,latitude,longitude
+StSP6A_Ref_LC011886,Solanum tuberosum,Sayaka (LC011886.1 Ref),Reference Cultivar,Cultivated_Global,LC011886.1,mRNA_CDS,Asia (East),Japan,34.6851,135.8048
+Sahanhuiri_ASM984980v1_PER,Solanum ahanhuiri,ASM984980v1,Andean Landrace,Cultivated_Andean,GCA_009849805.1,Contig,South America (Andes),Peru,-16.3572,-70.1539
+Sboliviense_CIP761353_009_BOL,Solanum boliviense,CIP761353.009,Wild Andean,Wild,GCA_029582625.1,Contig,South America (Andes),Bolivia,-19.1406,-65.2179
+Sbulbocastanu_11H21_MEX,Solanum bulbocastanum,11H21,Wild Mesoamerican,Wild,GCA_037074985.1,Chromosome,Mesoamerica,Mexico,19.5775,-102.2018
+Spud_Atlantic_USA,Solanum tuberosum,Atlantic,North American Tetraploid Phased,Cultivated_Global,SpudDB_ATL_v3,Phased_CDS_Assembly,North America,United States,38.9,-77.04
+Spud_Colomba_NLD,Solanum tuberosum,Colomba,European Tetraploid Phased,Cultivated_Global,SpudDB_Colomba_v1,Phased_CDS_Assembly,Europe,Netherlands,51.92,4.48
+Sstenotomum_s_ASM984978v1_PER,Solanum stenotomum subsp. stenotomum,ASM984978v1,Andean Landrace,Cultivated_Andean,GCA_009849785.1,Contig,South America (Andes),Peru,-13.6749,-71.8245

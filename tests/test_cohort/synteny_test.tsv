@@ -1,0 +1,96 @@
+species	gene_id	start_kb	end_kb	forward	is_target
+S. lycopersicum (Outgroup)	LOC101260233	2.35	6.20	True	False
+S. lycopersicum (Outgroup)	LOC101260819	6.50	12.63	False	False
+S. lycopersicum (Outgroup)	IPI	17.10	19.98	True	False
+S. lycopersicum (Outgroup)	LOC101260537	22.28	25.99	True	False
+S. lycopersicum (Outgroup)	LOC101261120	26.32	29.02	False	False
+S. lycopersicum (Outgroup)	LOC101261413	30.34	35.79	True	False
+S. lycopersicum (Outgroup)	LOC101262011	40.05	43.86	True	False
+S. lycopersicum (Outgroup)	LOC101260822	45.63	62.01	True	False
+S. lycopersicum (Outgroup)	SP6A	69.03	70.97	True	True
+S. lycopersicum (Outgroup)	LOC112941585	66.09	73.26	False	False
+S. lycopersicum (Outgroup)	LOC101262917	77.71	79.53	True	False
+S. lycopersicum (Outgroup)	rpl38	79.44	81.66	False	False
+S. lycopersicum (Outgroup)	LOC101263211	82.25	86.04	False	False
+S. lycopersicum (Outgroup)	LOC101263515	110.71	117.58	True	False
+S. lycopersicum (Outgroup)	LOC101263813	117.66	125.02	False	False
+S. lycopersicum (Outgroup)	LOC104647556	137.73	139.25	False	False
+S. lycopersicum (Outgroup)	LOC101264329	139.32	140.00	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028580	0.00	3.19	False	False
+S. chacoense (Wild M6)	Solch.M6.05G028570	7.96	17.98	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028560	14.18	21.99	False	False
+S. chacoense (Wild M6)	Solch.M6.05G028550	23.19	29.25	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028540	30.43	33.41	False	False
+S. chacoense (Wild M6)	Solch.M6.05G028530	34.54	38.57	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028520	43.15	60.35	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028510	61.26	62.27	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028500	68.90	71.10	True	True
+S. chacoense (Wild M6)	Solch.M6.05G028490	75.93	79.86	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028480	83.95	88.02	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028470	87.84	89.31	False	False
+S. chacoense (Wild M6)	Solch.M6.05G028460	93.18	94.94	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028450	95.03	96.59	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028440	102.13	105.58	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028430	105.91	108.71	False	False
+S. chacoense (Wild M6)	Solch.M6.05G028420	108.94	110.82	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028410	116.39	118.13	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028400	118.16	119.68	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028390	119.89	121.88	False	False
+S. chacoense (Wild M6)	Solch.M6.05G028380	122.51	124.99	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028370	136.73	138.45	True	False
+S. chacoense (Wild M6)	Solch.M6.05G028350	139.99	140.00	False	False
+S. candolleanum (Wild)	Solca.05G027580	0.00	4.43	False	False
+S. candolleanum (Wild)	Solca.05G027570	9.01	12.49	True	False
+S. candolleanum (Wild)	Solca.05G027560	16.06	19.83	True	False
+S. candolleanum (Wild)	Solca.05G027550	17.67	23.09	False	False
+S. candolleanum (Wild)	Solca.05G027540	24.30	30.45	True	False
+S. candolleanum (Wild)	Solca.05G027530	31.65	34.56	False	False
+S. candolleanum (Wild)	Solca.05G027520	35.73	39.89	True	False
+S. candolleanum (Wild)	Solca.05G027510	44.85	61.91	True	False
+S. candolleanum (Wild)	Solca.05G027500	62.95	64.01	True	False
+S. candolleanum (Wild)	Solca.05G027490	68.89	71.11	True	True
+S. candolleanum (Wild)	Solca.05G027480	74.92	75.75	False	False
+S. candolleanum (Wild)	Solca.05G027470	77.33	85.17	True	False
+S. candolleanum (Wild)	Solca.05G027460	84.57	87.56	False	False
+S. candolleanum (Wild)	Solca.05G027450	88.19	92.37	False	False
+S. candolleanum (Wild)	Solca.05G027440	120.26	127.52	True	False
+S. candolleanum (Wild)	Solca.05G027430	127.64	135.07	False	False
+S. candolleanum (Wild)	Solca.05G027410	136.22	140.00	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024940	7.02	8.23	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024930	11.87	13.81	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024920	17.39	21.10	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024910	18.97	24.41	False	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024900	25.58	31.75	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024890	32.93	35.93	False	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024880	37.07	41.18	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024870	46.26	62.55	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024860	63.44	64.38	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024850	68.94	71.06	True	True
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024840	76.14	78.88	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024830	79.80	83.00	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024820	82.47	85.50	False	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024810	86.04	95.77	False	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024800	102.27	105.06	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024790	104.53	107.74	False	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024780	111.94	115.38	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024770	115.49	121.63	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024760	124.53	126.56	True	False
+S. tuberosum (Atlantic)	Soltu.Atl_v3.05_2G024750	125.73	133.42	False	False
+S. tuberosum (DM1-3)	LOC102594760	0.00	4.11	False	False
+S. tuberosum (DM1-3)	LOC102595093	8.68	12.00	True	False
+S. tuberosum (DM1-3)	LOC102591436	17.67	20.42	True	False
+S. tuberosum (DM1-3)	LOC102595422	18.61	20.42	True	False
+S. tuberosum (DM1-3)	LOC102595747	18.88	23.14	False	False
+S. tuberosum (DM1-3)	LOC102596086	24.50	30.52	True	False
+S. tuberosum (DM1-3)	LOC102596414	31.68	34.96	False	False
+S. tuberosum (DM1-3)	LOC102596746	36.33	40.31	True	False
+S. tuberosum (DM1-3)	LOC102597069	44.86	61.95	True	False
+S. tuberosum (DM1-3)	LOC102597399	63.76	64.58	True	False
+S. tuberosum (DM1-3)	FT	69.32	70.68	True	True
+S. tuberosum (DM1-3)	LOC107060318	76.67	80.16	True	False
+S. tuberosum (DM1-3)	LOC102598039	80.97	84.15	True	False
+S. tuberosum (DM1-3)	LOC102598365	84.36	86.61	False	False
+S. tuberosum (DM1-3)	LOC102598706	87.44	91.42	False	False
+S. tuberosum (DM1-3)	MIR172B	99.84	99.93	False	False
+S. tuberosum (DM1-3)	LOC102599033	121.64	128.67	True	False
+S. tuberosum (DM1-3)	LOC102599355	128.81	136.21	False	False

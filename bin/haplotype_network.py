@@ -86,11 +86,14 @@ def load_metadata(cohort_csv: Path, ref_id: str):
 
 
 def seq_distance(s1: str, s2: str) -> int:
-    """Count exact nucleotide substitutions + contiguous indel events (each gap run = 1 event)."""
+    """Count exact nucleotide substitutions + contiguous indel events, ignoring ambiguous N sites."""
     subs = 0
     in_gap = False
     indels = 0
     for a, b in zip(s1, s2):
+        if a == "N" or b == "N":
+            in_gap = False
+            continue
         if a == "-" and b == "-":
             continue
         if a == "-" or b == "-":
@@ -102,6 +105,42 @@ def seq_distance(s1: str, s2: str) -> int:
             if a != b:
                 subs += 1
     return subs + indels
+
+
+def collapse_haplotypes_n_aware(seqs: dict[str, str]) -> list[tuple[str, list[str]]]:
+    """Collapse identical sequences into haplotypes while absorbing N-masked sequences into their
+    highest-frequency compatible haplotype (0 differences at all non-N positions)."""
+    clean_groups = defaultdict(list)
+    ambig_items = []
+    for sid, s in sorted(seqs.items()):
+        if "N" not in s:
+            clean_groups[s].append(sid)
+        else:
+            ambig_items.append((s.count("N"), sid, s))
+
+    groups = [
+        [rep_s, list(members)]
+        for rep_s, members in sorted(clean_groups.items(), key=lambda kv: (-len(kv[1]), kv[1][0]))
+    ]
+
+    ambig_items.sort()
+    for _, sid, s in ambig_items:
+        matched = False
+        for grp in groups:
+            rep_s = grp[0]
+            if seq_distance(rep_s, s) == 0:
+                grp[1].append(sid)
+                if "N" in rep_s:
+                    grp[0] = "".join(b if a == "N" and b != "N" else a for a, b in zip(rep_s, s))
+                matched = True
+                break
+        if not matched:
+            groups.append([s, [sid]])
+
+    for grp in groups:
+        grp[1].sort()
+    groups.sort(key=lambda g: (-len(g[1]), g[1][0]))
+    return [(g[0], g[1]) for g in groups]
 
 
 def build_msn(hap_ids, dist_mat):
@@ -321,11 +360,7 @@ def main():
         if rec.id != args.outgroup_id
     }
 
-    seq_to_samples = defaultdict(list)
-    for sid, s in sorted(seqs.items()):
-        seq_to_samples[s].append(sid)
-
-    ordered = sorted(seq_to_samples.items(), key=lambda kv: (-len(kv[1]), kv[1][0]))
+    ordered = collapse_haplotypes_n_aware(seqs)
     hap_ids = []
     hap_seqs = {}
     hap_members = {}

@@ -1,0 +1,35 @@
+name: phylodrop
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - nextflow >=22.10
+  - python >=3.10
+  - biopython >=1.81
+  - numpy >=1.24
+  - scipy >=1.10
+  - matplotlib >=3.7
+  - plotly >=5.15
+  - mafft >=7.505
+  - iqtree >=2.2
+  - miniprot >=0.12
+  - blast >=2.14
+  - bwa >=0.7.17
+  - samtools >=1.17
+  - bcftools >=1.17
+  - sra-tools >=3.0
+  - r-base >=4.2
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-stringr
+  - r-patchwork
+  - r-gggenes
+  - r-igraph
+  - r-ggraph
+  - r-ggrepel
+  - r-ape
+  - bioconductor-ggtree
+  - r-maps
+  - r-viridislite
+  - r-scales
