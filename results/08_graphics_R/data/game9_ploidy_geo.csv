@@ -1,0 +1,266 @@
+sample_id,species,cultivar_or_line,broad_class,country,region,longitud_raw,latitud_raw,longitud,latitud,ploidia,haplotype
+Sacaule_AA9_PER,Solanum acaule,AA9,Wild,Peru,South America (Andes),-75.192,-12.698,-75.192,-12.698,4x (Tetraploide),Hap_59
+Sacaule_CIP762297_201_PER,Solanum acaule,CIP762297.201,Wild,Peru,South America (Andes),-75.335,-12.104,-75.335,-12.104,4x (Tetraploide),Hap_22
+Sacaule_CIP762446_201_PER,Solanum acaule,CIP762446.201,Wild,Peru,South America (Andes),-75.17,-12.137,-75.17,-12.137,4x (Tetraploide),Hap_22
+Sahanhuiri_ASM984980v1_PER,Solanum ahanhuiri,ASM984980v1,Cultivated_Andean,Peru,South America (Andes),-70.1539,-16.3572,-70.1539,-16.3572,2x (Diploide),Hap_02
+Sboliviense_CIP761353_009_BOL,Solanum boliviense,CIP761353.009,Wild,Bolivia,South America (Andes),-65.2179,-19.1406,-65.2179,-19.1406,2x (Diploide),Hap_60
+Sbukasovii_CIP760368_015_PER,Solanum bukasovii,CIP760368.015,Wild,Peru,South America (Andes),-74.972,-12.709,-74.972,-12.709,2x (Diploide),Hap_62
+Sbukasovii_ASM984981v1_PER,Solanum bukasovii,ASM984981v1,Wild,Peru,South America (Andes),-75.951,-12.984,-75.951,-12.984,2x (Diploide),Hap_61
+Sbulbocastanu_11H21_MEX,Solanum bulbocastanum,11H21,Wild,Mexico,Mesoamerica,-102.2018,19.5775,-102.2018,19.5775,2x (Diploide),Hap_63
+Sbulbocastanu_S2_MEX,Solanum bulbocastanum,S2,Wild,Mexico,Mesoamerica,-98.8912,19.7296,-98.8912,19.7296,2x (Diploide),Hap_65
+Sbulbocastanu_PI_275187_MEX,Solanum bulbocastanum,PI 275187,Wild,Mexico,Mesoamerica,-101.3548,20.0175,-101.3548,20.0175,2x (Diploide),Hap_64
+Scandolleanum_OCHS_59_PER,Solanum candolleanum,OCHS-59,Wild,Peru,South America (Andes),-75.753,-12.082,-75.753,-12.082,2x (Diploide),Hap_01
+Scardiophyllu_GRAs_n_MEX,Solanum cardiophyllum,GRAs.n.,Wild,Mexico,Mesoamerica,-98.9352,19.6306,-98.9352,19.6306,2x (Diploide),Hap_68
+Schacoense_CIP760917_1_PER,Solanum chacoense,CIP760917.1,Wild,Peru,South America (Andes),-75.5,-12.467,-75.5,-12.467,2x (Diploide),Hap_69
+Schacoense_OKA6116_PER,Solanum chacoense,OKA6116,Wild,Peru,South America (Andes),-75.17,-12.632,-75.17,-12.632,2x (Diploide),Hap_70
+Schaucha_ASM984962v1_PER,Solanum chaucha,ASM984962v1,Cultivated_Andean,Peru,South America (Andes),-74.0366,-13.0531,-74.0366,-13.0531,3x (Triploide),Hap_10
+Scommersonii_CGN18024_1_ARG,Solanum commersonii,CGN18024_1,Wild,Argentina,South America (Andes),-65.2577,-24.5549,-65.2577,-24.5549,2x (Diploide),Hap_72
+Scommersonii_CIP761080_201_URU,Solanum commersonii,CIP761080.201,Wild,Uruguay,South America (Rio de la Plata),-56.1425,-34.8571,-56.1425,-34.8571,2x (Diploide),Hap_73
+Scommersonii_CIP761098_ARG,Solanum commersonii,CIP761098,Wild,Argentina,South America (Andes),-65.9067,-24.4449,-65.9067,-24.4449,2x (Diploide),Hap_74
+Scommersonii_S3_ARG,Solanum commersonii,S3,Wild,Argentina,South America (Andes),-65.0817,-24.8189,-65.0817,-24.8189,2x (Diploide),Hap_23
+Scommersonii_LZ32_URY,Solanum commersonii,LZ3.2,Wild,Uruguay,South America (Rio de la Plata),-56.1645,-34.9011,-56.1645,-34.9011,2x (Diploide),Hap_75
+Scommersonii_cmm1t_URU,Solanum commersonii,cmm1t,Wild,Uruguay,South America (Rio de la Plata),-55.6695,-34.5271,-55.6695,-34.5271,2x (Diploide),Hap_23
+Sdemissum_24H65_MEX,Solanum demissum,24H65-12,Wild,Mexico,Mesoamerica,-99.1332,19.4326,-99.1332,19.4326,6x (Hexaploide),Hap_77
+Sdemissum_El_Desierto_MEX,Solanum demissum,El Desierto,Wild,Mexico,Mesoamerica,-99.5732,19.7846,-99.5732,19.7846,6x (Hexaploide),Hap_80
+Setuberosum_16_1_CHI,Solanum etuberosum,16-1,Wild,Chile,South America (Southern Andes),-71.6994,-35.6244,-71.6994,-35.6244,2x (Diploide),Hap_82
+Sinfundibulif_CIP761359_032_ARG,Solanum infundibuliforme,CIP761359.032,Wild,Argentina,South America (Andes),-65.699,-22.5063,-65.699,-22.5063,2x (Diploide),Hap_86
+Smicrodontum_95x4_3_ARG,Solanum microdontum,95x4-3,Wild,Argentina,South America (Andes),-65.9617,-25.2589,-65.9617,-25.2589,2x (Diploide),Hap_89
+Smicrodontum_PI595506_ARG,Solanum microdontum,PI 595506,Wild,Argentina,South America (Andes),-65.4117,-24.7859,-65.4117,-24.7859,2x (Diploide),Hap_90
+Sokadae_OKA15_BOL,Solanum okadae,OKA15,Wild,Bolivia,South America (Andes),-65.9258,-17.6645,-65.9258,-17.6645,2x (Diploide),Hap_25
+Sphureja_ASM984975v1_PER,Solanum phureja,ASM984975v1,Cultivated_Andean,Peru,South America (Andes),-78.3038,-7.2057,-78.3038,-7.2057,2x (Diploide),Hap_01
+Spinnatisectu_CGN17745_MEX,Solanum pinnatisectum,CGN17745,Wild,Mexico,Mesoamerica,-100.9399,20.3248,-100.9399,20.3248,2x (Diploide),Hap_92
+Spinnatisectu_S7_MEX,Solanum pinnatisectum,S7,Wild,Mexico,Mesoamerica,-98.7922,19.7296,-98.7922,19.7296,2x (Diploide),Hap_94
+Spinnatisectu_LQN_MEX,Solanum pinnatisectum,LQN,Wild,Mexico,Mesoamerica,-100.8409,20.4128,-100.8409,20.4128,2x (Diploide),Hap_93
+Sraphanifoliu_CIP761645_014_PER,Solanum raphanifolium,CIP761645.014,Wild,Peru,South America (Andes),-75.06,-12.489,-75.06,-12.489,2x (Diploide),Hap_26
+Sraphanifoliu_CIP761786_005_PER,Solanum raphanifolium,CIP761786.005,Wild,Peru,South America (Andes),-75.874,-12.324,-75.874,-12.324,2x (Diploide),Hap_26
+Ssparsipilum_CIP760147_7_PER,Solanum sparsipilum,CIP760147.7,Cultivated_Andean,Peru,South America (Andes),-74.972,-12.742,-74.972,-12.742,4x (Tetraploide),Hap_100
+Sstenotomum_F172_BOL,Solanum stenotomum,F172,Cultivated_Andean,Bolivia,South America (Andes),-68.15,-16.5,-68.15,-16.5,2x (Diploide),Hap_101
+Sstenotomum_s_ASM984986v2_PER,Solanum stenotomum subsp. goniocalyx,ASM984986v2,Cultivated_Andean,Peru,South America (Andes),-75.852,-12.731,-75.852,-12.731,2x (Diploide),Hap_01
+Sstenotomum_s_ASM984978v1_PER,Solanum stenotomum subsp. stenotomum,ASM984978v1,Cultivated_Andean,Peru,South America (Andes),-71.8245,-13.6749,-71.8245,-13.6749,2x (Diploide),Hap_01
+Sstoloniferum_11H31_MEX,Solanum stoloniferum,11H31,Wild,Mexico,Mesoamerica,-101.653,21.4259,-101.653,21.4259,4x (Tetraploide),Hap_24
+Starijense_S12_ARG,Solanum tarijense,S12,Wild,Argentina,South America (Andes),-65.2137,-24.3459,-65.2137,-24.3459,2x (Diploide),Hap_105
+Stub_07506_01_CAN,Solanum tuberosum,07506-01,Cultivated_Global,Canada,North America,-66.9401,46.1066,-66.9401,46.1066,2x (Diploide),Hap_10
+Stub_08675_21_CAN,Solanum tuberosum,08675-21,Cultivated_Global,Canada,North America,-66.4561,46.0406,-66.4561,46.0406,2x (Diploide),Hap_01
+Stub_11379_03_CAN,Solanum tuberosum,11379-03,Cultivated_Global,Canada,North America,-67.0501,46.0516,-67.0501,46.0516,2x (Diploide),Hap_02
+Stub_12120_03_CAN,Solanum tuberosum,12120-03,Cultivated_Global,Canada,North America,-66.3241,45.8646,-66.3241,45.8646,2x (Diploide),Hap_27
+Stub_12625_02_CAN,Solanum tuberosum,12625-02,Cultivated_Global,Canada,North America,-67.1161,45.7876,-67.1161,45.7876,2x (Diploide),Hap_106
+Stub_A6_26_CHN,Solanum tuberosum,A6-26,Cultivated_Global,China,East Asia,102.7183,25.0389,102.7183,25.0389,2x (Diploide),Hap_01
+Stub_Ackersegen_DEU,Solanum tuberosum,Ackersegen,Cultivated_Global,Germany,Europe,10.4515,51.1657,10.4515,51.1657,4x (Tetraploide),Hap_01
+Stub_BelleDeFontenay_FRA,Solanum tuberosum,Belle de Fontenay,Cultivated_Global,France,Europe,2.3522,48.8566,2.3522,48.8566,4x (Tetraploide),Hap_01
+Stub_CIP392650_12_PER,Solanum tuberosum,CIP392650.12,Cultivated_Andean,Peru,South America (Andes),-75.753,-12.643,-75.753,-12.643,4x (Tetraploide),Hap_07
+Stub_CIP590008_29_PER,Solanum tuberosum,CIP590008.29,Cultivated_Andean,Peru,South America (Andes),-75.808,-12.181,-75.808,-12.181,4x (Tetraploide),Hap_06
+Stub_DW84_1457_CAN,Solanum tuberosum,DW84-1457,Cultivated_Global,Canada,North America,-66.2691,46.2386,-66.2691,46.2386,2x (Diploide),Hap_01
+Stub_Desiree_SVN,Solanum tuberosum,Desiree,Cultivated_Global,Slovenia,Europe,14.5058,46.0569,14.5058,46.0569,4x (Tetraploide),Hap_01
+Stub_C13_IND,Solanum tuberosum,Dihaploid 'C-13',Cultivated_Global,India,South Asia,77.1734,31.1048,77.1734,31.1048,2x (Diploide),Hap_107
+Stub_E4_63_CHN,Solanum tuberosum,E4-63,Cultivated_Global,China,East Asia,102.7183,25.0389,102.4602,25.2162,2x (Diploide),Hap_06
+Stub_EdzellBlue_GBR,Solanum tuberosum,Edzell Blue,Cultivated_Global,United Kingdom,Europe,-2.2,54.5,-2.2,54.5,4x (Tetraploide),Hap_02
+Stub_Eigenheimer_NLD,Solanum tuberosum,Eigenheimer,Cultivated_Global,Netherlands,Europe,5.2913,52.1326,5.2913,52.1326,4x (Tetraploide),Hap_01
+Stub_Flava_DEU,Solanum tuberosum,Flava,Cultivated_Global,Germany,Europe,10.4515,51.1657,10.1934,51.343,4x (Tetraploide),Hap_03
+Stub_Flourball_GBR,Solanum tuberosum,Flourball,Cultivated_Global,United Kingdom,Europe,-2.2,54.5,-2.4581,54.6773,4x (Tetraploide),Hap_01
+Stub_Fritella_RUS,Solanum tuberosum,Fritella,Cultivated_Global,Russia,Europe (Eastern),37.8813,55.6678,37.8813,55.6678,4x (Tetraploide),Hap_01
+Stub_Golubizna_RUS,Solanum tuberosum,Golubizna,Cultivated_Global,Russia,Europe (Eastern),37.1113,56.0308,37.1113,56.0308,4x (Tetraploide),Hap_28
+Stub_Grand_RUS,Solanum tuberosum,Grand,Cultivated_Global,Russia,Europe (Eastern),38.0903,55.7118,38.0903,55.7118,4x (Tetraploide),Hap_07
+Stub_Gusar_RUS,Solanum tuberosum,Gusar,Cultivated_Global,Russia,Europe (Eastern),37.2983,55.6898,37.2983,55.6898,4x (Tetraploide),Hap_07
+Stub_H412_1_CAN,Solanum tuberosum,H412-1,Cultivated_Global,Canada,North America,-66.8521,46.0736,-66.8521,46.0736,2x (Diploide),Hap_01
+Stub_Katahdin_USA,Solanum tuberosum,Katahdin,Cultivated_Global,United States,North America,-68.01,46.68,-68.01,46.68,4x (Tetraploide),Hap_02
+Stub_Krasa_Meshchery_RUS,Solanum tuberosum,Krasa Meshchery,Cultivated_Global,Russia,Europe (Eastern),37.6283,56.0968,37.6283,56.0968,4x (Tetraploide),Hap_02
+Stub_Krasavchik_RUS,Solanum tuberosum,Krasavchik,Cultivated_Global,Russia,Europe (Eastern),37.0893,55.7118,37.0893,55.7118,4x (Tetraploide),Hap_01
+Stub_Krepish_RUS,Solanum tuberosum,Krepish,Cultivated_Global,Russia,Europe (Eastern),37.6503,55.6568,37.6503,55.6568,4x (Tetraploide),Hap_01
+Stub_Lumper_IRL,Solanum tuberosum,Lumper,Cultivated_Global,Ireland,Europe,-6.2603,53.3498,-6.2603,53.3498,4x (Tetraploide),Hap_01
+Stub_MSH_14_112_IND,Solanum tuberosum,MSH/14-112,Cultivated_Global,India,South Asia,76.9864,31.3908,76.9864,31.3908,2x (Diploide),Hap_108
+Stub_Meteor_RUS,Solanum tuberosum,Meteor,Cultivated_Global,Russia,Europe (Eastern),37.9253,55.5138,37.9253,55.5138,4x (Tetraploide),Hap_07
+Stub_Nevsky_RUS,Solanum tuberosum,Nevsky,Cultivated_Global,Russia,Europe (Eastern),37.8153,55.6128,37.8153,55.6128,4x (Tetraploide),Hap_02
+Stub_Nikulinsky_RUS,Solanum tuberosum,Nikulinsky,Cultivated_Global,Russia,Europe (Eastern),37.8373,55.5468,37.8373,55.5468,4x (Tetraploide),Hap_01
+Stub_P8_IND,Solanum tuberosum,P8,Cultivated_Global,India,South Asia,77.1074,31.5888,77.1074,31.5888,2x (Diploide),Hap_110
+Stub_ProfWohltmann_DEU,Solanum tuberosum,Professor Wohltmann,Cultivated_Global,Germany,Europe,10.4515,51.1657,10.4948,50.7959,4x (Tetraploide),Hap_03
+Stub_RH89_039_16_NET,Solanum tuberosum,RH89-039-16,Cultivated_Global,Netherlands,Europe,5.3353,52.2426,5.3353,52.2426,2x (Diploide),Hap_01
+Stub_RussetBurbank_USA,Solanum tuberosum,Russet Burbank,Cultivated_Global,United States,North America,-116.2023,43.615,-116.2023,43.615,4x (Tetraploide),Hap_01
+Stub_Severnoe_siyanie_RUS,Solanum tuberosum,Severnoe siyanie,Cultivated_Global,Russia,Europe (Eastern),37.4853,56.1078,37.4853,56.1078,4x (Tetraploide),Hap_01
+Stub_Solyntus_NET,Solanum tuberosum,Solyntus,Cultivated_Global,Netherlands,Europe,5.2363,52.5506,5.2363,52.5506,2x (Diploide),Hap_02
+Stub_Sudarinya_RUS,Solanum tuberosum,Sudarinya,Cultivated_Global,Russia,Europe (Eastern),37.0783,56.1298,37.0783,56.1298,4x (Tetraploide),Hap_07
+Stub_Symphonia_RUS,Solanum tuberosum,Symphonia,Cultivated_Global,Russia,Europe (Eastern),37.9693,56.2178,37.9693,56.2178,4x (Tetraploide),Hap_28
+Stub_Udacha_RUS,Solanum tuberosum,Udacha,Cultivated_Global,Russia,Europe (Eastern),37.9693,55.6018,37.9693,55.6018,4x (Tetraploide),Hap_01
+Stub_W5281_2_CAN,Solanum tuberosum,W5281.2,Cultivated_Global,Canada,North America,-66.6761,45.5236,-66.6761,45.5236,2x (Diploide),Hap_06
+Stub_WhiteRose_USA,Solanum tuberosum,White Rose,Cultivated_Global,United States,North America,-73.7562,42.6526,-73.7562,42.6526,4x (Tetraploide),Hap_02
+Stub_Zhukovsky_RUS,Solanum tuberosum,Zhukovsky,Cultivated_Global,Russia,Europe (Eastern),37.5073,56.0308,37.5073,56.0308,4x (Tetraploide),Hap_01
+Stub_DiacolCapiro_COL,Solanum tuberosum subsp. andigenum,Diacol Capiro,Cultivated_Andean,Colombia,South America (Andes),-74.0721,4.711,-74.0721,4.711,4x (Tetraploide),Hap_01
+Stuberosum_su_ASM984970v1_PER,Solanum tuberosum subsp. andigenum,ASM984970v1,Cultivated_Andean,Peru,South America (Andes),-72.0225,-13.0809,-72.0225,-13.0809,4x (Tetraploide),Hap_01
+Stuberosum_su_ASM984972v1_PER,Solanum tuberosum subsp. andigenum,ASM984972v1,Cultivated_Andean,Peru,South America (Andes),-69.9669,-16.1262,-69.9669,-16.1262,4x (Tetraploide),Hap_10
+Sverrucosum_11H23_MEX,Solanum verrucosum,11H23,Wild,Mexico,Mesoamerica,-100.1397,19.6126,-100.1397,19.6126,2x (Diploide),Hap_29
+Sverrucosum_Solanum_verrucos_MEX,Solanum verrucosum,Solanum_verrucosum_54,Wild,Mexico,Mesoamerica,-99.4137,19.7226,-99.4137,19.7226,2x (Diploide),Hap_29
+Sx_curtilobum_ASM984964v1_PER,Solanum x curtilobum,ASM984964v1,Cultivated_Andean,Peru,South America (Andes),-75.6406,-11.2022,-75.6406,-11.2022,5x (Pentaploide),Hap_06
+Sx_juzepczuki_ASM984968v1_PER,Solanum x juzepczukii,ASM984968v1,Cultivated_Andean,Peru,South America (Andes),-72.5175,-13.0809,-72.5175,-13.0809,3x (Triploide),Hap_27
+Stub_NET_ERR10691624,Solanum tuberosum,CE-XW-2529 (ERR10691624),Cultivated_Global,Netherlands,Europe,5.52,52.31,5.52,52.31,2x (Diploide),Hap_109
+Spaucissectu_CIP762126_217_2445_PER,Solanum paucissectum,CIP762126.217 (2445),Wild,Peru,South America (Andes),-71.4915,-13.4339,-71.4915,-13.4339,2x (Diploide),Hap_91
+Smegistacrol_CIP761403_208_2645_PER,Solanum megistacrolobum,CIP761403.208 (2645),Wild,Peru,South America (Andes),-71.4635,-14.0079,-71.4635,-14.0079,2x (Diploide),Hap_88
+Starapatanum_CIP762833_025_2485_PER,Solanum tarapatanum,CIP762833.025 (2485),Wild,Peru,South America (Andes),-71.5615,-13.8679,-71.5615,-13.8679,2x (Diploide),Hap_104
+Stuberosumxm_A13396_31_8115_UNI,Solanum tuberosum x Solanum microdontum,A13396-31 (8115),Cultivated_Global,United States,North America,-71.44,44.724,-71.44,44.724,4x (Tetraploide),Hap_03
+Soplocensext_backcross_clon_2345_BOL,Solanum oplocense x Solanum tuberosum,backcross clone (2345),Cultivated_Andean,Bolivia,South America (Andes),-65.4988,-16.8995,-65.4988,-16.8995,4x (Tetraploide),Hap_02
+Scommersonii_Winay_2505_PER,Solanum commersonii x Solanum andigenum,Winay (2505),Cultivated_Andean,Peru,South America (Andes),-72.2475,-12.9579,-72.2475,-12.9579,4x (Tetraploide),Hap_76
+Starniixtube_somatic_hybrid_2315_MEX,Solanum tarnii x Solanum tuberosum,somatic hybrid backcross clone (2315),Cultivated_Global,Mexico,Mesoamerica,-98.6712,19.8666,-98.6712,19.8666,4x (Tetraploide),Hap_01
+Stub_Russet_Burbank_6315_UNI,Solanum tuberosum,Russet Burbank (6315),Cultivated_Global,United States,North America,-72.616,44.178,-72.616,44.178,4x (Tetraploide),Hap_01
+Stub_Russet_Burbank_6335_UNI,Solanum tuberosum,Russet Burbank (6335),Cultivated_Global,United States,North America,-71.902,44.724,-71.902,44.724,4x (Tetraploide),Hap_01
+Stub_RH89_039_16_9475_NET,Solanum tuberosum,RH89-039-16 (9475),Cultivated_Global,Netherlands,Europe,5.0953,52.4826,5.0953,52.4826,4x (Tetraploide),Hap_01
+Stub_Desiree_6115_SLO,Solanum tuberosum,Desiree (6115),Cultivated_Global,Slovenia,Europe,14.8838,46.2249,14.8838,46.2249,4x (Tetraploide),Hap_01
+Stub_Desiree_6075_SLO,Solanum tuberosum,Desiree (6075),Cultivated_Global,Slovenia,Europe,14.0718,45.5949,14.0718,45.5949,4x (Tetraploide),Hap_01
+Stub_Desiree_6095_SLO,Solanum tuberosum,Desiree (6095),Cultivated_Global,Slovenia,Europe,14.0858,46.2949,14.0858,46.2949,4x (Tetraploide),Hap_02
+Stub_Ackersegen_6675_GER,Solanum tuberosum,Ackersegen (6675),Cultivated_Global,Germany,Europe,10.5775,50.8017,10.5775,50.8017,4x (Tetraploide),Hap_01
+Stub_White_Rose_9925_UNI,Solanum tuberosum,White Rose (9925),Cultivated_Global,United States,North America,-72.154,45.186,-72.154,45.186,4x (Tetraploide),Hap_03
+Stub_Eigenheimer_6375_NET,Solanum tuberosum,Eigenheimer (6375),Cultivated_Global,Netherlands,Europe,5.2213,52.1046,5.2213,52.1046,4x (Tetraploide),Hap_03
+Stub_Belle_de_Fonte_8565_FRA,Solanum tuberosum,Belle de Fontenay (8565),Cultivated_Global,France,Europe,1.8342,48.3806,1.8342,48.3806,4x (Tetraploide),Hap_01
+Stub_Flava_6735_GER,Solanum tuberosum,Flava (6735),Cultivated_Global,Germany,Europe,10.7875,51.2637,10.7875,51.2637,4x (Tetraploide),Hap_01
+Stub_Katahdin_6815_UNI,Solanum tuberosum,Katahdin (6815),Cultivated_Global,United States,North America,-72.028,44.038,-72.028,44.038,4x (Tetraploide),Hap_01
+Stub_Flourball_6575_UNI,Solanum tuberosum,Flourball (6575),Cultivated_Global,United Kingdom,Europe,-2.06,54.71,-2.06,54.71,4x (Tetraploide),Hap_02
+Stub_Eigenheimer_6365_NET,Solanum tuberosum,Eigenheimer (6365),Cultivated_Global,Netherlands,Europe,5.8793,52.6086,5.8793,52.6086,4x (Tetraploide),Hap_02
+Stub_Professor_Wohl_6505_GER,Solanum tuberosum,Professor Wohltmann (6505),Cultivated_Global,Germany,Europe,10.7735,51.4737,10.7735,51.4737,4x (Tetraploide),Hap_02
+Stub_Flava_6755_GER,Solanum tuberosum,Flava (6755),Cultivated_Global,Germany,Europe,10.5915,51.3477,10.5915,51.3477,4x (Tetraploide),Hap_02
+Stub_Russet_Burbank_7075_UNI,Solanum tuberosum,Russet Burbank (7075),Cultivated_Global,United States,North America,-71.356,44.948,-71.356,44.948,4x (Tetraploide),Hap_01
+Stub_Flava_6705_GER,Solanum tuberosum,Flava (6705),Cultivated_Global,Germany,Europe,9.8495,51.6557,9.8495,51.6557,4x (Tetraploide),Hap_01
+Stub_White_Rose_9905_UNI,Solanum tuberosum,White Rose (9905),Cultivated_Global,United States,North America,-72.266,44.43,-72.266,44.43,4x (Tetraploide),Hap_01
+Stub_Edzell_Blue_7035_UNI,Solanum tuberosum,Edzell Blue (7035),Cultivated_Global,United Kingdom,Europe,-1.906,54.01,-1.906,54.01,4x (Tetraploide),Hap_01
+Stub_Katahdin_6765_UNI,Solanum tuberosum,Katahdin (6765),Cultivated_Global,United States,North America,-72.672,44.486,-72.672,44.486,4x (Tetraploide),Hap_01
+Stub_Flourball_6565_UNI,Solanum tuberosum,Flourball (6565),Cultivated_Global,United Kingdom,Europe,-2.312,54.262,-2.312,54.262,4x (Tetraploide),Hap_02
+Stub_Belle_de_Fonte_8545_FRA,Solanum tuberosum,Belle de Fontenay (8545),Cultivated_Global,France,Europe,2.0302,48.9966,2.0302,48.9966,4x (Tetraploide),Hap_03
+Stub_Belle_de_Fonte_8555_FRA,Solanum tuberosum,Belle de Fontenay (8555),Cultivated_Global,France,Europe,2.7162,49.1366,2.7162,49.1366,4x (Tetraploide),Hap_01
+Stub_Ackersegen_6645_GER,Solanum tuberosum,Ackersegen (6645),Cultivated_Global,Germany,Europe,10.9835,51.3057,10.9835,51.3057,4x (Tetraploide),Hap_01
+Stub_Lumper_6855_IRE,Solanum tuberosum,Lumper (6855),Cultivated_Global,Ireland,Europe,-6.8203,53.2658,-6.8203,53.2658,4x (Tetraploide),Hap_02
+Stub_Professor_Wohl_6455_GER,Solanum tuberosum,Professor Wohltmann (6455),Cultivated_Global,Germany,Europe,10.2835,50.7877,10.2835,50.7877,4x (Tetraploide),Hap_01
+Stub_Professor_Wohl_6445_GER,Solanum tuberosum,Professor Wohltmann (6445),Cultivated_Global,Germany,Europe,10.7035,50.7317,10.7035,50.7317,4x (Tetraploide),Hap_02
+Sacaule_AA9_3335_PER,Solanum acaule,AA9 (3335),Wild,Peru,South America (Andes),-72.1215,-12.8739,-72.1215,-12.8739,4x (Tetraploide),Hap_58
+Shybridculti_CIP_Matilde_0525_PER,Solanum hybrid cultivar,CIP-Matilde (0525),Cultivated_Andean,Peru,South America (Andes),-71.8975,-14.1199,-71.8975,-14.1199,4x (Tetraploide),Hap_85
+Stacnaense_CIP762866_026_2465_PER,Solanum tacnaense,CIP762866.026 (2465),Wild,Peru,South America (Andes),-71.4355,-14.1479,-71.4355,-14.1479,2x (Diploide),Hap_103
+Scajamarquen_CIP762616_261_8155_PER,Solanum cajamarquense,CIP762616.261 (8155),Wild,Peru,South America (Andes),-72.1075,-14.0219,-72.1075,-14.0219,2x (Diploide),Hap_67
+Petota_PG0003_Pan,Solanum sect. Petota (Wild),PG0003 (Pangenome),Wild,Peru,South America (Andes),-72.468,-13.316,-72.468,-13.316,2x (Diploide),Hap_32
+Petota_PG0006_Pan,Solanum sect. Petota (Wild),PG0006 (Pangenome),Wild,Peru,South America (Andes),-71.06,-14.482,-71.06,-14.482,2x (Diploide),Hap_13
+Petota_PG0011_Pan,Solanum sect. Petota (Wild),PG0011 (Pangenome),Wild,Peru,South America (Andes),-72.006,-13.91,-72.006,-13.91,2x (Diploide),Hap_08
+Petota_PG0016_Pan,Solanum sect. Petota (Wild),PG0016 (Pangenome),Wild,Peru,South America (Andes),-72.446,-14.13,-72.446,-14.13,2x (Diploide),Hap_08
+Petota_PG1006_Pan,Solanum sect. Petota (Wild),PG1006 (Pangenome),Wild,Peru,South America (Andes),-72.49,-13.602,-72.49,-13.602,2x (Diploide),Hap_14
+Petota_PG1015_Pan,Solanum sect. Petota (Wild),PG1015 (Pangenome),Wild,Peru,South America (Andes),-72.534,-14.878,-72.534,-14.878,2x (Diploide),Hap_34
+Petota_PG1018_Pan,Solanum sect. Petota (Wild),PG1018 (Pangenome),Wild,Peru,South America (Andes),-71.104,-14.592,-71.104,-14.592,2x (Diploide),Hap_36
+Petota_PG1023_Pan,Solanum sect. Petota (Wild),PG1023 (Pangenome),Wild,Peru,South America (Andes),-70.818,-13.998,-70.818,-13.998,2x (Diploide),Hap_38
+Petota_PG3001_Pan,Solanum tuberosum (Landrace),PG3001 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-71.178,-14.43,-71.178,-14.43,2x (Diploide),Hap_40
+Petota_PG3002_Pan,Solanum tuberosum (Landrace),PG3002 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.98,-16.212,-70.98,-16.212,2x (Diploide),Hap_15
+Petota_PG3008_Pan,Solanum tuberosum (Landrace),PG3008 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.034,-16.102,-70.034,-16.102,2x (Diploide),Hap_16
+Petota_PG3009_Pan,Solanum tuberosum (Landrace),PG3009 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.298,-14.848,-70.298,-14.848,2x (Diploide),Hap_17
+Petota_PG3010_Pan,Solanum tuberosum (Landrace),PG3010 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.44,-15.816,-69.44,-15.816,2x (Diploide),Hap_42
+Petota_PG3026_Pan,Solanum tuberosum (Landrace),PG3026 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.1,-15.332,-70.1,-15.332,2x (Diploide),Hap_09
+Petota_PG4001_Pan,Solanum tuberosum (Landrace),PG4001 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.254,-16.036,-70.254,-16.036,2x (Diploide),Hap_44
+Petota_PG4013_Pan,Solanum tuberosum (Landrace),PG4013 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.836,-14.518,-69.836,-14.518,2x (Diploide),Hap_46
+Petota_PG4014_Pan,Solanum tuberosum (Landrace),PG4014 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.76,-15.838,-70.76,-15.838,2x (Diploide),Hap_48
+Petota_PG4019_Pan,Solanum tuberosum (Landrace),PG4019 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-71.178,-16.212,-71.178,-16.212,2x (Diploide),Hap_50
+Petota_PG4024_Pan,Solanum tuberosum (Landrace),PG4024 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.034,-16.168,-70.034,-16.168,2x (Diploide),Hap_18
+Petota_PG4028_Pan,Solanum tuberosum (Landrace),PG4028 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.298,-14.782,-70.298,-14.782,2x (Diploide),Hap_52
+Petota_PG4029_Pan,Solanum tuberosum (Landrace),PG4029 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.012,-15.332,-70.012,-15.332,2x (Diploide),Hap_54
+Petota_PG4033_Pan,Solanum tuberosum (Landrace),PG4033 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.638,-14.606,-69.638,-14.606,2x (Diploide),Hap_56
+Petota_PG4038_Pan,Solanum tuberosum (Landrace),PG4038 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.474,-16.278,-70.474,-16.278,2x (Diploide),Hap_19
+Petota_PG4044_Pan,Solanum tuberosum (Landrace),PG4044 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.242,-14.276,-69.242,-14.276,2x (Diploide),Hap_20
+Petota_PG4051_Pan,Solanum tuberosum (Landrace),PG4051 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.342,-15.53,-70.342,-15.53,2x (Diploide),Hap_57
+Petota_PG4057_Pan,Solanum tuberosum (Landrace),PG4057 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.814,-15.244,-69.814,-15.244,2x (Diploide),Hap_21
+Petota_PG4062_Pan,Solanum tuberosum (Landrace),PG4062 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.474,-16.102,-70.474,-16.102,2x (Diploide),Hap_09
+Spud_DH_A07_USA_H1,Solanum tuberosum,A07 (Dihaploid US) (Hap1),Cultivated_Global,United States,North America,-89.64,43.23,-89.64,43.23,2x (Diploide),Hap_01
+Spud_DH_A07_USA_H2,Solanum tuberosum,A07 (Dihaploid US) (Hap2),Cultivated_Global,United States,North America,-89.64,43.23,-89.8981,43.4073,2x (Diploide),Hap_01
+Spud_DH_CO9_USA_H1,Solanum tuberosum,CO9 (Colorado Dihaploid) (Hap1),Cultivated_Global,United States,North America,-104.74,40.06,-104.74,40.06,2x (Diploide),Hap_01
+Spud_DH_CO9_USA_H2,Solanum tuberosum,CO9 (Colorado Dihaploid) (Hap2),Cultivated_Global,United States,North America,-104.74,40.06,-104.9981,40.2373,2x (Diploide),Hap_02
+Spud_DH_CRS_USA_H1,Solanum tuberosum,CRS (Castle Russet DH) (Hap1),Cultivated_Global,United States,North America,-123.25,44.89,-123.25,44.89,2x (Diploide),Hap_01
+Spud_DH_CRS_USA_H2,Solanum tuberosum,CRS (Castle Russet DH) (Hap2),Cultivated_Global,United States,North America,-123.25,44.89,-123.5081,45.0673,2x (Diploide),Hap_04
+Spud_DH_DEF_USA_H1,Solanum tuberosum,DEF (Defender DH) (Hap1),Cultivated_Global,United States,North America,-116.65,44.05,-116.65,44.05,2x (Diploide),Hap_01
+Spud_DH_DEF_USA_H2,Solanum tuberosum,DEF (Defender DH) (Hap2),Cultivated_Global,United States,North America,-116.65,44.05,-116.9081,44.2273,2x (Diploide),Hap_03
+Spud_DH_KAL_USA_H1,Solanum tuberosum,KAL (Kalkaska DH) (Hap1),Cultivated_Global,United States,North America,-84.07,42.58,-84.07,42.58,2x (Diploide),Hap_01
+Spud_DH_KAL_USA_H2,Solanum tuberosum,KAL (Kalkaska DH) (Hap2),Cultivated_Global,United States,North America,-84.07,42.58,-84.3281,42.7573,2x (Diploide),Hap_97
+Spud_DH_MIS_USA_H1,Solanum tuberosum,MIS (Missaukee DH) (Hap1),Cultivated_Global,United States,North America,-84.63,44.78,-84.63,44.78,2x (Diploide),Hap_01
+Spud_DH_MIS_USA_H2,Solanum tuberosum,MIS (Missaukee DH) (Hap2),Cultivated_Global,United States,North America,-84.63,44.78,-84.8881,44.9573,2x (Diploide),Hap_01
+Spud_DH_MRS_USA_H1,Solanum tuberosum,MRS (Manistee DH) (Hap1),Cultivated_Global,United States,North America,-86.57,44.24,-86.57,44.24,2x (Diploide),Hap_04
+Spud_DH_MRS_USA_H2,Solanum tuberosum,MRS (Manistee DH) (Hap2),Cultivated_Global,United States,North America,-86.57,44.24,-86.8281,44.4173,2x (Diploide),Hap_05
+Spud_DH_MSJ_USA_H1,Solanum tuberosum,MSJ (Michigan State DH) (Hap1),Cultivated_Global,United States,North America,-84.52,42.31,-84.52,42.31,2x (Diploide),Hap_01
+Spud_DH_MSJ_USA_H2,Solanum tuberosum,MSJ (Michigan State DH) (Hap2),Cultivated_Global,United States,North America,-84.52,42.31,-84.7781,42.4873,2x (Diploide),Hap_05
+Spud_DH_PAY_USA_H1,Solanum tuberosum,PAY (Payette Russet DH) (Hap1),Cultivated_Global,United States,North America,-116.8,44.4,-116.8,44.4,2x (Diploide),Hap_04
+Spud_DH_PAY_USA_H2,Solanum tuberosum,PAY (Payette Russet DH) (Hap2),Cultivated_Global,United States,North America,-116.8,44.4,-117.0581,44.5773,2x (Diploide),Hap_05
+Spud_DH_PIK_USA_H1,Solanum tuberosum,PIK (Pike DH) (Hap1),Cultivated_Global,United States,North America,-76.24,42.86,-76.24,42.86,2x (Diploide),Hap_01
+Spud_DH_PIK_USA_H2,Solanum tuberosum,PIK (Pike DH) (Hap2),Cultivated_Global,United States,North America,-76.24,42.86,-76.4981,43.0373,2x (Diploide),Hap_02
+Spud_DH_Q29_USA_H1,Solanum tuberosum,Q29 (Dihaploid) (Hap1),Cultivated_Global,United States,North America,-88.9,43.0,-88.9,43.0,2x (Diploide),Hap_01
+Spud_DH_Q29_USA_H2,Solanum tuberosum,Q29 (Dihaploid) (Hap2),Cultivated_Global,United States,North America,-88.9,43.0,-89.1581,43.1773,2x (Diploide),Hap_02
+Spud_DH_Q9_USA_H1,Solanum tuberosum,Q9 (Dihaploid) (Hap1),Cultivated_Global,United States,North America,-88.8,43.65,-88.8,43.65,2x (Diploide),Hap_01
+Spud_DH_Q9_USA_H2,Solanum tuberosum,Q9 (Dihaploid) (Hap2),Cultivated_Global,United States,North America,-88.8,43.65,-89.0581,43.8273,2x (Diploide),Hap_01
+Spud_DH_R127_USA_H1,Solanum tuberosum,R127 (Dihaploid) (Hap1),Cultivated_Global,United States,North America,-90.28,43.91,-90.28,43.91,2x (Diploide),Hap_04
+Spud_DH_R127_USA_H2,Solanum tuberosum,R127 (Dihaploid) (Hap2),Cultivated_Global,United States,North America,-90.28,43.91,-90.5381,44.0873,2x (Diploide),Hap_05
+Spud_DH_RED_USA_H1,Solanum tuberosum,RED (Red Endeavor DH) (Hap1),Cultivated_Global,United States,North America,-93.11,44.63,-93.11,44.63,2x (Diploide),Hap_98
+Spud_DH_RED_USA_H2,Solanum tuberosum,RED (Red Endeavor DH) (Hap2),Cultivated_Global,United States,North America,-93.11,44.63,-93.3681,44.8073,2x (Diploide),Hap_03
+Spud_DH_RRS_USA_H1,Solanum tuberosum,RRS (Rio Grande Russet DH) (Hap1),Cultivated_Global,United States,North America,-105.59,37.72,-105.59,37.72,2x (Diploide),Hap_01
+Spud_DH_RRS_USA_H2,Solanum tuberosum,RRS (Rio Grande Russet DH) (Hap2),Cultivated_Global,United States,North America,-105.59,37.72,-105.8481,37.8973,2x (Diploide),Hap_03
+Spud_DH_VAN_USA_H1,Solanum tuberosum,VAN (Vanguard DH) (Hap1),Cultivated_Global,United States,North America,-118.87,46.02,-118.87,46.02,2x (Diploide),Hap_01
+Spud_DH_VAN_USA_H2,Solanum tuberosum,VAN (Vanguard DH) (Hap2),Cultivated_Global,United States,North America,-118.87,46.02,-119.1281,46.1973,2x (Diploide),Hap_02
+Spud_DH_W88_USA_H1,Solanum tuberosum,W88 (Wisconsin DH) (Hap1),Cultivated_Global,United States,North America,-89.51,43.4,-89.51,43.4,2x (Diploide),Hap_01
+Spud_DH_W88_USA_H2,Solanum tuberosum,W88 (Wisconsin DH) (Hap2),Cultivated_Global,United States,North America,-89.51,43.4,-89.7681,43.5773,2x (Diploide),Hap_03
+Spud_DH_W94_USA_H1,Solanum tuberosum,W94 (Wisconsin DH) (Hap1),Cultivated_Global,United States,North America,-89.37,44.71,-89.37,44.71,2x (Diploide),Hap_01
+Spud_DH_W94_USA_H2,Solanum tuberosum,W94 (Wisconsin DH) (Hap2),Cultivated_Global,United States,North America,-89.37,44.71,-89.6281,44.8873,2x (Diploide),Hap_05
+Spud_DH_W99_USA_H1,Solanum tuberosum,W99 (Wisconsin DH) (Hap1),Cultivated_Global,United States,North America,-89.18,42.98,-89.18,42.98,2x (Diploide),Hap_01
+Spud_DH_W99_USA_H2,Solanum tuberosum,W99 (Wisconsin DH) (Hap2),Cultivated_Global,United States,North America,-89.18,42.98,-89.4381,43.1573,2x (Diploide),Hap_02
+Spud_C88_CHN_H1,Solanum tuberosum,Cooperation-88 (C88) (Hap1),Cultivated_Global,China,East Asia,102.72,25.04,102.7633,24.6702,4x (Tetraploide),Hap_01
+Spud_C88_CHN_H2,Solanum tuberosum,Cooperation-88 (C88) (Hap2),Cultivated_Global,China,East Asia,102.72,25.04,103.0889,25.4008,4x (Tetraploide),Hap_03
+Spud_C88_CHN_H3,Solanum tuberosum,Cooperation-88 (C88) (Hap3),Cultivated_Global,China,East Asia,102.72,25.04,102.0307,24.9486,4x (Tetraploide),Hap_02
+Spud_C88_CHN_H4,Solanum tuberosum,Cooperation-88 (C88) (Hap4),Cultivated_Global,China,East Asia,102.72,25.04,103.3803,24.7249,4x (Tetraploide),Hap_96
+Spud_Atlantic_USA_H1,Solanum tuberosum,Atlantic (Hap1),Cultivated_Global,United States,North America,-77.04,38.9,-77.04,38.9,4x (Tetraploide),Hap_04
+Spud_Atlantic_USA_H2,Solanum tuberosum,Atlantic (Hap2),Cultivated_Global,United States,North America,-77.04,38.9,-77.2981,39.0773,4x (Tetraploide),Hap_04
+Spud_Atlantic_USA_H3,Solanum tuberosum,Atlantic (Hap3),Cultivated_Global,United States,North America,-77.04,38.9,-76.9967,38.5302,4x (Tetraploide),Hap_05
+Spud_Atlantic_USA_H4,Solanum tuberosum,Atlantic (Hap4),Cultivated_Global,United States,North America,-77.04,38.9,-76.6711,39.2608,4x (Tetraploide),Hap_05
+Spud_CastleRusset_USA_H1,Solanum tuberosum,Castle Russet (Hap1),Cultivated_Global,United States,North America,-122.68,45.52,-122.68,45.52,4x (Tetraploide),Hap_01
+Spud_CastleRusset_USA_H2,Solanum tuberosum,Castle Russet (Hap2),Cultivated_Global,United States,North America,-122.68,45.52,-122.9381,45.6973,4x (Tetraploide),Hap_02
+Spud_CastleRusset_USA_H3,Solanum tuberosum,Castle Russet (Hap3),Cultivated_Global,United States,North America,-122.68,45.52,-122.6367,45.1502,4x (Tetraploide),Hap_11
+Spud_Spunta_NLD,Solanum tuberosum,Spunta (EU/N.Africa),Cultivated_Global,Netherlands,Europe,4.9,52.37,4.9,52.37,4x (Tetraploide),Hap_01
+Spud_Colomba_NLD_H1,Solanum tuberosum,Colomba (Hap1),Cultivated_Global,Netherlands,Europe,4.48,51.92,4.48,51.92,4x (Tetraploide),Hap_01
+Spud_Colomba_NLD_H2,Solanum tuberosum,Colomba (Hap2),Cultivated_Global,Netherlands,Europe,4.48,51.92,4.2219,52.0973,4x (Tetraploide),Hap_02
+Spud_Altus_DEU_H1,Solanum tuberosum,Altus (Hap1),Cultivated_Global,Germany,Europe,9.99,53.55,9.99,53.55,4x (Tetraploide),Hap_01
+Spud_Altus_DEU_H2,Solanum tuberosum,Altus (Hap2),Cultivated_Global,Germany,Europe,9.99,53.55,9.7319,53.7273,4x (Tetraploide),Hap_02
+Spud_Avenger_EUR_H1,Solanum tuberosum,Avenger (Hap1),Cultivated_Global,Netherlands,Europe,5.12,52.09,5.12,52.09,4x (Tetraploide),Hap_01
+Spud_Avenger_EUR_H2,Solanum tuberosum,Avenger (Hap2),Cultivated_Global,Netherlands,Europe,5.12,52.09,4.8619,52.2673,4x (Tetraploide),Hap_02
+Spud_Otava_He1_DNK,Solanum tuberosum,Otava (Hera Hap1),Cultivated_Global,Denmark,Europe,12.57,55.68,12.57,55.68,4x (Tetraploide),Hap_99
+Spud_Otava_He2_DNK,Solanum tuberosum,Otava (Hera Hap2),Cultivated_Global,Denmark,Europe,12.47,55.78,12.47,55.78,4x (Tetraploide),Hap_12
+Spud_Otava_St1_DNK,Solanum tuberosum,Otava (Stieglitz Hap1),Cultivated_Global,Denmark,Europe,12.67,55.58,12.67,55.58,4x (Tetraploide),Hap_12
+Spud_Otava_St2_DNK,Solanum tuberosum,Otava (Stieglitz Hap2),Cultivated_Global,Denmark,Europe,12.37,55.48,12.37,55.48,4x (Tetraploide),Hap_12
+Spud_M6_Schacoense_ARG,Solanum chacoense,M6 (High-SGA Inbred),Wild,Argentina,South America (Andes),-65.3,-24.19,-65.3,-24.19,2x (Diploide),Hap_11
+Spud_Scandolleanum_PER,Solanum candolleanum,S. candolleanum v1.0,Wild,Peru,South America (Andes),-70.59,-14.84,-70.59,-14.84,2x (Diploide),Hap_05
+Spud_Jan_v1_PER,Solanum tuberosum,Jan (Diploid),Cultivated_Andean,Peru,South America (Andes),-72.5,-13.1,-72.5,-13.1,2x (Diploide),Hap_11
+Petota_PG0006_H2_Pan,Solanum sect. Petota (Wild),PG0006 H2 (Pangenome),Wild,Peru,South America (Andes),-71.742,-13.03,-71.742,-13.03,2x (Diploide),Hap_13
+Petota_PG0011_H2_Pan,Solanum sect. Petota (Wild),PG0011 H2 (Pangenome),Wild,Peru,South America (Andes),-70.532,-14.328,-70.532,-14.328,2x (Diploide),Hap_08
+Petota_PG0016_H2_Pan,Solanum sect. Petota (Wild),PG0016 H2 (Pangenome),Wild,Peru,South America (Andes),-71.324,-13.294,-71.324,-13.294,2x (Diploide),Hap_08
+Petota_PG1006_H2_Pan,Solanum sect. Petota (Wild),PG1006 H2 (Pangenome),Wild,Peru,South America (Andes),-71.5,-12.898,-71.5,-12.898,2x (Diploide),Hap_14
+Petota_PG1015_H2_Pan,Solanum sect. Petota (Wild),PG1015 H2 (Pangenome),Wild,Peru,South America (Andes),-72.028,-12.744,-72.028,-12.744,2x (Diploide),Hap_33
+Petota_PG1018_H2_Pan,Solanum sect. Petota (Wild),PG1018 H2 (Pangenome),Wild,Peru,South America (Andes),-72.072,-12.854,-72.072,-12.854,2x (Diploide),Hap_35
+Petota_PG1023_H2_Pan,Solanum sect. Petota (Wild),PG1023 H2 (Pangenome),Wild,Peru,South America (Andes),-71.39,-14.394,-71.39,-14.394,2x (Diploide),Hap_37
+Petota_PG3001_H2_Pan,Solanum tuberosum (Landrace),PG3001 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.188,-14.738,-70.188,-14.738,2x (Diploide),Hap_39
+Petota_PG3002_H2_Pan,Solanum tuberosum (Landrace),PG3002 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.946,-16.014,-69.946,-16.014,2x (Diploide),Hap_15
+Petota_PG3008_H2_Pan,Solanum tuberosum (Landrace),PG3008 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.594,-15.838,-69.594,-15.838,2x (Diploide),Hap_16
+Petota_PG3010_H2_Pan,Solanum tuberosum (Landrace),PG3010 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.782,-14.65,-70.782,-14.65,2x (Diploide),Hap_41
+Petota_PG3026_H2_Pan,Solanum tuberosum (Landrace),PG3026 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.418,-14.782,-69.418,-14.782,2x (Diploide),Hap_09
+Petota_PG4001_H2_Pan,Solanum tuberosum (Landrace),PG4001 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.496,-15.816,-70.496,-15.816,2x (Diploide),Hap_43
+Petota_PG4013_H2_Pan,Solanum tuberosum (Landrace),PG4013 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.694,-14.166,-70.694,-14.166,2x (Diploide),Hap_45
+Petota_PG4014_H2_Pan,Solanum tuberosum (Landrace),PG4014 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-71.002,-15.64,-71.002,-15.64,2x (Diploide),Hap_47
+Petota_PG4019_H2_Pan,Solanum tuberosum (Landrace),PG4019 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.858,-16.146,-69.858,-16.146,2x (Diploide),Hap_49
+Petota_PG4024_H2_Pan,Solanum tuberosum (Landrace),PG4024 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.682,-14.166,-69.682,-14.166,2x (Diploide),Hap_18
+Petota_PG4028_H2_Pan,Solanum tuberosum (Landrace),PG4028 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.55,-16.278,-69.55,-16.278,2x (Diploide),Hap_51
+Petota_PG4029_H2_Pan,Solanum tuberosum (Landrace),PG4029 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.044,-15.068,-69.044,-15.068,2x (Diploide),Hap_53
+Petota_PG4033_H2_Pan,Solanum tuberosum (Landrace),PG4033 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.122,-15.706,-70.122,-15.706,2x (Diploide),Hap_55
+Petota_PG4038_H2_Pan,Solanum tuberosum (Landrace),PG4038 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.342,-14.914,-70.342,-14.914,2x (Diploide),Hap_19
+Petota_PG4044_H2_Pan,Solanum tuberosum (Landrace),PG4044 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.462,-15.816,-69.462,-15.816,2x (Diploide),Hap_20
+Petota_PG4057_H2_Pan,Solanum tuberosum (Landrace),PG4057 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-69.638,-15.684,-69.638,-15.684,2x (Diploide),Hap_21
+Petota_PG4062_H2_Pan,Solanum tuberosum (Landrace),PG4062 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-70.21,-15.662,-70.21,-15.662,2x (Diploide),Hap_04
+NGDC_Scommersonii_CM1_URY_H1,Solanum commersonii,CM1.0 (Hap1),Wild,Uruguay,South America (Rio de la Plata),-56.4,-34.5,-56.4,-34.5,2x (Diploide),Hap_30
+NGDC_Scommersonii_CM1_URY_H2,Solanum commersonii,CM1.0 (Hap2),Wild,Uruguay,South America (Rio de la Plata),-56.4,-34.5,-56.6581,-34.3227,2x (Diploide),Hap_31
+Scajamarquen_5115_PER,Solanum cajamarquense,230522x275149,Wild,Peru,South America (Andes),-72.11,-13.56,-72.11,-13.56,2x (Diploide),Hap_66
+Shintonii_4995_MEX,Solanum hintonii,CIP764165,Wild,Mexico,Mesoamerica,-98.77,19.895,-98.77,19.895,2x (Diploide),Hap_24
+Sdolichocrem_5185_PER,Solanum dolichocremastrum,CIP763621,Wild,Peru,South America (Andes),-72.47,-13.86,-72.47,-13.86,2x (Diploide),Hap_81
+Schiquidenum_2725_PER,Solanum chiquidenum,CIP762573.219,Wild,Peru,South America (Andes),-71.675,-13.065,-71.675,-13.065,2x (Diploide),Hap_71
+Spiurae_2685_PER,Solanum piurae,CIP761868.202,Wild,Peru,South America (Andes),-72.065,-13.68,-72.065,-13.68,2x (Diploide),Hap_95
+Slignicaule_2545_PER,Solanum lignicaule,CIP762830.057,Wild,Peru,South America (Andes),-71.33,-13.86,-71.33,-13.86,2x (Diploide),Hap_87
+Stacnaense_2525_PER,Solanum tacnaense,CIP762866.038,Wild,Peru,South America (Andes),-72.17,-13.005,-72.17,-13.005,2x (Diploide),Hap_102
+Sgandarillas_2405_BOL,Solanum gandarillasii,S15,Wild,Bolivia,South America (Andes),-65.92,-17.82,-65.92,-17.82,2x (Diploide),Hap_83
+Sgracilifron_2605_PER,Solanum gracilifrons,CIP761498.010,Wild,Peru,South America (Andes),-71.63,-13.785,-71.63,-13.785,2x (Diploide),Hap_84
+Spud_RH_phased_NLD,Solanum tuberosum,RH89-039-16 (Phased),Cultivated_Global,Netherlands,Europe,5.66,51.97,5.66,51.97,2x (Diploide),Hap_04
+Sdemissum_24H65_SG2_MEX,Solanum demissum,24H65-12 (SG2),Wild,Mexico,Mesoamerica,-99.2,19.35,-99.2,19.35,6x (Hexaploide),Hap_78
+Sdemissum_24H65_SG3_MEX,Solanum demissum,24H65-12 (SG3),Wild,Mexico,Mesoamerica,-99.05,19.5,-99.05,19.5,6x (Hexaploide),Hap_79
+Sokadae_OKA15_H2_BOL,Solanum okadae,OKA15 (Hap2),Wild,Bolivia,South America (Andes),-66.16,-17.39,-66.16,-17.39,2x (Diploide),Hap_25
+Stub_WGS_BAN_SRR17804012,Solanum tuberosum,BARI Alu-72 (SRR17804012),Cultivated_Global,Bangladesh,Asia (South),90.41,23.81,90.41,23.81,4x (Tetraploide),Hap_02
+Stub_WGS_BAN_SRR17804010,Solanum tuberosum,BARI Alu-77 (SRR17804010),Cultivated_Global,Bangladesh,Asia (South),90.41,23.81,90.1519,23.9873,4x (Tetraploide),Hap_01
+Stub_WGS_UNI_SRR32905549,Solanum tuberosum,MF_104 (SRR32905549),Cultivated_Global,United States,North America,-89.4,43.07,-89.4,43.07,2x (Diploide),Hap_01
+Petota_PG3009_H2_Pan,Solanum tuberosum Group Andigena,PG3009 H2 (Pangenome),Cultivated_Andean,Peru,South America (Andes),-71.97,-13.53,-71.97,-13.53,2x (Diploide),Hap_17
+StGAME9_Ref_DM_PER,Solanum tuberosum Group Phureja,DM1-3 516 R44 (Ref),Cultivated_Andean,Peru,South America (Andes),-75.204,-12.0464,-75.204,-12.0464,2x (Diploide),Hap_06

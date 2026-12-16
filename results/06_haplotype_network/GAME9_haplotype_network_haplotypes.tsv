@@ -1,0 +1,111 @@
+haplotype	n_genomes	macro_regions	species_present	sample_ids
+Hap_01	69	North America:30; Europe (West & Central):22; Europe (Eastern / Russia):7; South America (Andes/Chile):5; Asia (East & South):3; Wild (Americas):1; Mesoamerica:1	Solanum tuberosum(62); Solanum tuberosum subsp. andigenum(2); Solanum candolleanum(1); Solanum phureja(1); Solanum stenotomum subsp. stenotomum(1); Solanum stenotomum subsp. goniocalyx(1); Solanum tarnii x Solanum tuberosum(1)	Scandolleanum_OCHS_59_PER,Sphureja_ASM984975v1_PER,Spud_Altus_DEU_H1,Spud_Avenger_EUR_H1,Spud_C88_CHN_H1,Spud_CastleRusset_USA_H1,Spud_Colomba_NLD_H1,Spud_DH_A07_USA_H1,Spud_DH_A07_USA_H2,Spud_DH_CO9_USA_H1,Spud_DH_CRS_USA_H1,Spud_DH_DEF_USA_H1,Spud_DH_KAL_USA_H1,Spud_DH_MIS_USA_H1,Spud_DH_MIS_USA_H2,Spud_DH_MSJ_USA_H1,Spud_DH_PIK_USA_H1,Spud_DH_Q29_USA_H1,Spud_DH_Q9_USA_H1,Spud_DH_Q9_USA_H2,Spud_DH_RRS_USA_H1,Spud_DH_VAN_USA_H1,Spud_DH_W88_USA_H1,Spud_DH_W94_USA_H1,Spud_DH_W99_USA_H1,Spud_Spunta_NLD,Sstenotomum_s_ASM984978v1_PER,Sstenotomum_s_ASM984986v2_PER,Starniixtube_somatic_hybrid_2315_MEX,Stub_08675_21_CAN,Stub_A6_26_CHN,Stub_Ackersegen_6645_GER,Stub_Ackersegen_6675_GER,Stub_Ackersegen_DEU,Stub_BelleDeFontenay_FRA,Stub_Belle_de_Fonte_8555_FRA,Stub_Belle_de_Fonte_8565_FRA,Stub_DW84_1457_CAN,Stub_Desiree_6075_SLO,Stub_Desiree_6115_SLO,Stub_Desiree_SVN,Stub_DiacolCapiro_COL,Stub_Edzell_Blue_7035_UNI,Stub_Eigenheimer_NLD,Stub_Flava_6705_GER,Stub_Flava_6735_GER,Stub_Flourball_GBR,Stub_Fritella_RUS,Stub_H412_1_CAN,Stub_Katahdin_6765_UNI,Stub_Katahdin_6815_UNI,Stub_Krasavchik_RUS,Stub_Krepish_RUS,Stub_Lumper_IRL,Stub_Nikulinsky_RUS,Stub_Professor_Wohl_6455_GER,Stub_RH89_039_16_9475_NET,Stub_RH89_039_16_NET,Stub_RussetBurbank_USA,Stub_Russet_Burbank_6315_UNI,Stub_Russet_Burbank_6335_UNI,Stub_Russet_Burbank_7075_UNI,Stub_Severnoe_siyanie_RUS,Stub_Udacha_RUS,Stub_WGS_BAN_SRR17804010,Stub_WGS_UNI_SRR32905549,Stub_White_Rose_9905_UNI,Stub_Zhukovsky_RUS,Stuberosum_su_ASM984970v1_PER
+Hap_02	28	Europe (West & Central):13; North America:9; South America (Andes/Chile):2; Asia (East & South):2; Europe (Eastern / Russia):2	Solanum tuberosum(26); Solanum ahanhuiri(1); Solanum oplocense x Solanum tuberosum(1)	Sahanhuiri_ASM984980v1_PER,Soplocensext_backcross_clon_2345_BOL,Spud_Altus_DEU_H2,Spud_Avenger_EUR_H2,Spud_C88_CHN_H3,Spud_CastleRusset_USA_H2,Spud_Colomba_NLD_H2,Spud_DH_CO9_USA_H2,Spud_DH_PIK_USA_H2,Spud_DH_Q29_USA_H2,Spud_DH_VAN_USA_H2,Spud_DH_W99_USA_H2,Stub_11379_03_CAN,Stub_Desiree_6095_SLO,Stub_EdzellBlue_GBR,Stub_Eigenheimer_6365_NET,Stub_Flava_6755_GER,Stub_Flourball_6565_UNI,Stub_Flourball_6575_UNI,Stub_Katahdin_USA,Stub_Krasa_Meshchery_RUS,Stub_Lumper_6855_IRE,Stub_Nevsky_RUS,Stub_Professor_Wohl_6445_GER,Stub_Professor_Wohl_6505_GER,Stub_Solyntus_NET,Stub_WGS_BAN_SRR17804012,Stub_WhiteRose_USA
+Hap_03	11	North America:6; Europe (West & Central):4; Asia (East & South):1	Solanum tuberosum(10); Solanum tuberosum x Solanum microdontum(1)	Spud_C88_CHN_H2,Spud_DH_DEF_USA_H2,Spud_DH_RED_USA_H2,Spud_DH_RRS_USA_H2,Spud_DH_W88_USA_H2,Stub_Belle_de_Fonte_8545_FRA,Stub_Eigenheimer_6375_NET,Stub_Flava_DEU,Stub_ProfWohltmann_DEU,Stub_White_Rose_9925_UNI,Stuberosumxm_A13396_31_8115_UNI
+Hap_04	8	North America:6; South America (Andes/Chile):1; Europe (West & Central):1	Solanum tuberosum(7); Solanum tuberosum (Landrace)(1)	Petota_PG4062_H2_Pan,Spud_Atlantic_USA_H1,Spud_Atlantic_USA_H2,Spud_DH_CRS_USA_H2,Spud_DH_MRS_USA_H1,Spud_DH_PAY_USA_H1,Spud_DH_R127_USA_H1,Spud_RH_phased_NLD
+Hap_05	8	North America:7; Wild (Americas):1	Solanum tuberosum(7); Solanum candolleanum(1)	Spud_Atlantic_USA_H3,Spud_Atlantic_USA_H4,Spud_DH_MRS_USA_H2,Spud_DH_MSJ_USA_H2,Spud_DH_PAY_USA_H2,Spud_DH_R127_USA_H2,Spud_DH_W94_USA_H2,Spud_Scandolleanum_PER
+Hap_06	5	South America (Andes/Chile):3; Asia (East & South):1; North America:1	Solanum tuberosum(3); Solanum tuberosum Group Phureja(1); Solanum x curtilobum(1)	StGAME9_Ref_DM_PER,Stub_CIP590008_29_PER,Stub_E4_63_CHN,Stub_W5281_2_CAN,Sx_curtilobum_ASM984964v1_PER
+Hap_07	5	Europe (Eastern / Russia):4; South America (Andes/Chile):1	Solanum tuberosum(5)	Stub_CIP392650_12_PER,Stub_Grand_RUS,Stub_Gusar_RUS,Stub_Meteor_RUS,Stub_Sudarinya_RUS
+Hap_08	4	Wild (Americas):4	Solanum sect. Petota (Wild)(4)	Petota_PG0011_H2_Pan,Petota_PG0011_Pan,Petota_PG0016_H2_Pan,Petota_PG0016_Pan
+Hap_09	3	South America (Andes/Chile):3	Solanum tuberosum (Landrace)(3)	Petota_PG3026_H2_Pan,Petota_PG3026_Pan,Petota_PG4062_Pan
+Hap_10	3	South America (Andes/Chile):2; North America:1	Solanum chaucha(1); Solanum tuberosum(1); Solanum tuberosum subsp. andigenum(1)	Schaucha_ASM984962v1_PER,Stub_07506_01_CAN,Stuberosum_su_ASM984972v1_PER
+Hap_11	3	North America:1; South America (Andes/Chile):1; Wild (Americas):1	Solanum tuberosum(2); Solanum chacoense(1)	Spud_CastleRusset_USA_H3,Spud_Jan_v1_PER,Spud_M6_Schacoense_ARG
+Hap_12	3	Europe (West & Central):3	Solanum tuberosum(3)	Spud_Otava_He2_DNK,Spud_Otava_St1_DNK,Spud_Otava_St2_DNK
+Hap_13	2	Wild (Americas):2	Solanum sect. Petota (Wild)(2)	Petota_PG0006_H2_Pan,Petota_PG0006_Pan
+Hap_14	2	Wild (Americas):2	Solanum sect. Petota (Wild)(2)	Petota_PG1006_H2_Pan,Petota_PG1006_Pan
+Hap_15	2	South America (Andes/Chile):2	Solanum tuberosum (Landrace)(2)	Petota_PG3002_H2_Pan,Petota_PG3002_Pan
+Hap_16	2	South America (Andes/Chile):2	Solanum tuberosum (Landrace)(2)	Petota_PG3008_H2_Pan,Petota_PG3008_Pan
+Hap_17	2	South America (Andes/Chile):2	Solanum tuberosum Group Andigena(1); Solanum tuberosum (Landrace)(1)	Petota_PG3009_H2_Pan,Petota_PG3009_Pan
+Hap_18	2	South America (Andes/Chile):2	Solanum tuberosum (Landrace)(2)	Petota_PG4024_H2_Pan,Petota_PG4024_Pan
+Hap_19	2	South America (Andes/Chile):2	Solanum tuberosum (Landrace)(2)	Petota_PG4038_H2_Pan,Petota_PG4038_Pan
+Hap_20	2	South America (Andes/Chile):2	Solanum tuberosum (Landrace)(2)	Petota_PG4044_H2_Pan,Petota_PG4044_Pan
+Hap_21	2	South America (Andes/Chile):2	Solanum tuberosum (Landrace)(2)	Petota_PG4057_H2_Pan,Petota_PG4057_Pan
+Hap_22	2	Wild (Americas):2	Solanum acaule(2)	Sacaule_CIP762297_201_PER,Sacaule_CIP762446_201_PER
+Hap_23	2	Wild (Americas):2	Solanum commersonii(2)	Scommersonii_S3_ARG,Scommersonii_cmm1t_URU
+Hap_24	2	Wild (Americas):2	Solanum hintonii(1); Solanum stoloniferum(1)	Shintonii_4995_MEX,Sstoloniferum_11H31_MEX
+Hap_25	2	Wild (Americas):2	Solanum okadae(2)	Sokadae_OKA15_BOL,Sokadae_OKA15_H2_BOL
+Hap_26	2	Wild (Americas):2	Solanum raphanifolium(2)	Sraphanifoliu_CIP761645_014_PER,Sraphanifoliu_CIP761786_005_PER
+Hap_27	2	North America:1; South America (Andes/Chile):1	Solanum tuberosum(1); Solanum x juzepczukii(1)	Stub_12120_03_CAN,Sx_juzepczuki_ASM984968v1_PER
+Hap_28	2	Europe (Eastern / Russia):2	Solanum tuberosum(2)	Stub_Golubizna_RUS,Stub_Symphonia_RUS
+Hap_29	2	Wild (Americas):2	Solanum verrucosum(2)	Sverrucosum_11H23_MEX,Sverrucosum_Solanum_verrucos_MEX
+Hap_30	1	Wild (Americas):1	Solanum commersonii(1)	NGDC_Scommersonii_CM1_URY_H1
+Hap_31	1	Wild (Americas):1	Solanum commersonii(1)	NGDC_Scommersonii_CM1_URY_H2
+Hap_32	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG0003_Pan
+Hap_33	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG1015_H2_Pan
+Hap_34	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG1015_Pan
+Hap_35	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG1018_H2_Pan
+Hap_36	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG1018_Pan
+Hap_37	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG1023_H2_Pan
+Hap_38	1	Wild (Americas):1	Solanum sect. Petota (Wild)(1)	Petota_PG1023_Pan
+Hap_39	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG3001_H2_Pan
+Hap_40	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG3001_Pan
+Hap_41	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG3010_H2_Pan
+Hap_42	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG3010_Pan
+Hap_43	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4001_H2_Pan
+Hap_44	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4001_Pan
+Hap_45	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4013_H2_Pan
+Hap_46	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4013_Pan
+Hap_47	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4014_H2_Pan
+Hap_48	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4014_Pan
+Hap_49	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4019_H2_Pan
+Hap_50	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4019_Pan
+Hap_51	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4028_H2_Pan
+Hap_52	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4028_Pan
+Hap_53	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4029_H2_Pan
+Hap_54	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4029_Pan
+Hap_55	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4033_H2_Pan
+Hap_56	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4033_Pan
+Hap_57	1	South America (Andes/Chile):1	Solanum tuberosum (Landrace)(1)	Petota_PG4051_Pan
+Hap_58	1	Wild (Americas):1	Solanum acaule(1)	Sacaule_AA9_3335_PER
+Hap_59	1	Wild (Americas):1	Solanum acaule(1)	Sacaule_AA9_PER
+Hap_60	1	Wild (Americas):1	Solanum boliviense(1)	Sboliviense_CIP761353_009_BOL
+Hap_61	1	Wild (Americas):1	Solanum bukasovii(1)	Sbukasovii_ASM984981v1_PER
+Hap_62	1	Wild (Americas):1	Solanum bukasovii(1)	Sbukasovii_CIP760368_015_PER
+Hap_63	1	Wild (Americas):1	Solanum bulbocastanum(1)	Sbulbocastanu_11H21_MEX
+Hap_64	1	Wild (Americas):1	Solanum bulbocastanum(1)	Sbulbocastanu_PI_275187_MEX
+Hap_65	1	Wild (Americas):1	Solanum bulbocastanum(1)	Sbulbocastanu_S2_MEX
+Hap_66	1	Wild (Americas):1	Solanum cajamarquense(1)	Scajamarquen_5115_PER
+Hap_67	1	Wild (Americas):1	Solanum cajamarquense(1)	Scajamarquen_CIP762616_261_8155_PER
+Hap_68	1	Wild (Americas):1	Solanum cardiophyllum(1)	Scardiophyllu_GRAs_n_MEX
+Hap_69	1	Wild (Americas):1	Solanum chacoense(1)	Schacoense_CIP760917_1_PER
+Hap_70	1	Wild (Americas):1	Solanum chacoense(1)	Schacoense_OKA6116_PER
+Hap_71	1	Wild (Americas):1	Solanum chiquidenum(1)	Schiquidenum_2725_PER
+Hap_72	1	Wild (Americas):1	Solanum commersonii(1)	Scommersonii_CGN18024_1_ARG
+Hap_73	1	Wild (Americas):1	Solanum commersonii(1)	Scommersonii_CIP761080_201_URU
+Hap_74	1	Wild (Americas):1	Solanum commersonii(1)	Scommersonii_CIP761098_ARG
+Hap_75	1	Wild (Americas):1	Solanum commersonii(1)	Scommersonii_LZ32_URY
+Hap_76	1	South America (Andes/Chile):1	Solanum commersonii x Solanum andigenum(1)	Scommersonii_Winay_2505_PER
+Hap_77	1	Wild (Americas):1	Solanum demissum(1)	Sdemissum_24H65_MEX
+Hap_78	1	Wild (Americas):1	Solanum demissum(1)	Sdemissum_24H65_SG2_MEX
+Hap_79	1	Wild (Americas):1	Solanum demissum(1)	Sdemissum_24H65_SG3_MEX
+Hap_80	1	Wild (Americas):1	Solanum demissum(1)	Sdemissum_El_Desierto_MEX
+Hap_81	1	Wild (Americas):1	Solanum dolichocremastrum(1)	Sdolichocrem_5185_PER
+Hap_82	1	Wild (Americas):1	Solanum etuberosum(1)	Setuberosum_16_1_CHI
+Hap_83	1	Wild (Americas):1	Solanum gandarillasii(1)	Sgandarillas_2405_BOL
+Hap_84	1	Wild (Americas):1	Solanum gracilifrons(1)	Sgracilifron_2605_PER
+Hap_85	1	South America (Andes/Chile):1	Solanum hybrid cultivar(1)	Shybridculti_CIP_Matilde_0525_PER
+Hap_86	1	Wild (Americas):1	Solanum infundibuliforme(1)	Sinfundibulif_CIP761359_032_ARG
+Hap_87	1	Wild (Americas):1	Solanum lignicaule(1)	Slignicaule_2545_PER
+Hap_88	1	Wild (Americas):1	Solanum megistacrolobum(1)	Smegistacrol_CIP761403_208_2645_PER
+Hap_89	1	Wild (Americas):1	Solanum microdontum(1)	Smicrodontum_95x4_3_ARG
+Hap_90	1	Wild (Americas):1	Solanum microdontum(1)	Smicrodontum_PI595506_ARG
+Hap_91	1	Wild (Americas):1	Solanum paucissectum(1)	Spaucissectu_CIP762126_217_2445_PER
+Hap_92	1	Wild (Americas):1	Solanum pinnatisectum(1)	Spinnatisectu_CGN17745_MEX
+Hap_93	1	Wild (Americas):1	Solanum pinnatisectum(1)	Spinnatisectu_LQN_MEX
+Hap_94	1	Wild (Americas):1	Solanum pinnatisectum(1)	Spinnatisectu_S7_MEX
+Hap_95	1	Wild (Americas):1	Solanum piurae(1)	Spiurae_2685_PER
+Hap_96	1	Asia (East & South):1	Solanum tuberosum(1)	Spud_C88_CHN_H4
+Hap_97	1	North America:1	Solanum tuberosum(1)	Spud_DH_KAL_USA_H2
+Hap_98	1	North America:1	Solanum tuberosum(1)	Spud_DH_RED_USA_H1
+Hap_99	1	Europe (West & Central):1	Solanum tuberosum(1)	Spud_Otava_He1_DNK
+Hap_100	1	South America (Andes/Chile):1	Solanum sparsipilum(1)	Ssparsipilum_CIP760147_7_PER
+Hap_101	1	South America (Andes/Chile):1	Solanum stenotomum(1)	Sstenotomum_F172_BOL
+Hap_102	1	Wild (Americas):1	Solanum tacnaense(1)	Stacnaense_2525_PER
+Hap_103	1	Wild (Americas):1	Solanum tacnaense(1)	Stacnaense_CIP762866_026_2465_PER
+Hap_104	1	Wild (Americas):1	Solanum tarapatanum(1)	Starapatanum_CIP762833_025_2485_PER
+Hap_105	1	Wild (Americas):1	Solanum tarijense(1)	Starijense_S12_ARG
+Hap_106	1	North America:1	Solanum tuberosum(1)	Stub_12625_02_CAN
+Hap_107	1	Asia (East & South):1	Solanum tuberosum(1)	Stub_C13_IND
+Hap_108	1	Asia (East & South):1	Solanum tuberosum(1)	Stub_MSH_14_112_IND
+Hap_109	1	Europe (West & Central):1	Solanum tuberosum(1)	Stub_NET_ERR10691624
+Hap_110	1	Asia (East & South):1	Solanum tuberosum(1)	Stub_P8_IND

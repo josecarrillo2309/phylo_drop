@@ -1,0 +1,4 @@
+domain	aa_range	petota_mean_dN	petota_mean_dS	petota_omega	vs_tomato_dN	vs_tomato_dS	vs_tomato_omega	vs_tomato_z	vs_tomato_p
+N-terminal Acidic/Activation (aa 1-82)	1-82	0.0257	0.06293	0.4084	0.07695	0.25885	0.2973	-2.136	0.03271
+AP2/ERF DNA-Binding Domain (aa 83-147)	83-147	0.00096	0.1107	0.0087	0.01741	0.27635	0.063	-2.973	0.00295
+Poly-Ser / C-terminal Tail (aa 148-222)	148-222	0.01569	0.15449	0.1016	0.0367	0.57161	0.0642	-3.841	0.0001225

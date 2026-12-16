@@ -1,17 +1,36 @@
 # =============================================================================
-#  phylodrop — Code-only repository (.gitignore)
-#  Excludes all pipeline outputs, images, PDFs, local datasets & caches.
+#  phylodrop — Repository (.gitignore)
+#  Excludes non-tracked pipeline outputs, raw sequences, PDFs & local caches,
+#  while tracking curated GAME9 result tables, genome metadata & PNG figures.
 # =============================================================================
 
 # Pipeline results, figures, reports and legacy graphics folders
-results/
+results/*
+!results/GAME9_genomes_used.csv
+!results/05_selection/
+results/05_selection/*
+!results/05_selection/*.tsv
+!results/06_haplotype_network/
+results/06_haplotype_network/*
+!results/06_haplotype_network/*.tsv
+!results/07_phylogeography/
+results/07_phylogeography/*
+!results/07_phylogeography/*.tsv
+!results/08_graphics_R/
+results/08_graphics_R/*
+!results/08_graphics_R/*.png
+!results/08_graphics_R/data/
+results/08_graphics_R/data/*
+!results/08_graphics_R/data/*.csv
+!results/08_graphics_R/data/*.tsv
 results_*/
 graphics_R/
 graphics_v1.Rmd
 
-# All generated images, PDFs and interactive HTML outputs
+# All other generated images, PDFs and interactive HTML outputs
 *.pdf
 *.png
+!results/08_graphics_R/*.png
 *.svg
 *.jpg
 *.jpeg
@@ -20,8 +39,8 @@ graphics_v1.Rmd
 *.html
 
 # Local genomic datasets, pre-extracted sequences & downloads
-data/
-downloads/
+/data/
+/downloads/
 synteny_cache/
 *.sra
 *.fastq

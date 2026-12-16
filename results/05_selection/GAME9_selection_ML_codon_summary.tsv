@@ -1,0 +1,6 @@
+subset	n_seqs	model	omega_ML	kappa	logL	tree_length	regime
+Todos (Papa + Tomate)	266	GY+F3X4	0.18	2.377	-4845.026	2.9431	Fuerte selección purificadora (ω << 1)
+Sección Petota (Todas Papas)	265	GY+F3X4	0.18	2.488	-4609.208	2.6649	Fuerte selección purificadora (ω << 1)
+Papas Silvestres + Ref	73	GY+F3X4	0.159	2.759	-3103.552	1.6368	Fuerte selección purificadora (ω << 1)
+Papas Cultivadas (Todas)	193	GY+F3X4	0.181	2.073	-2993.774	1.512	Fuerte selección purificadora (ω << 1)
+Cultivares Globales (EU/NA/AS)	137	GY+F3X4	0.261	1.492	-1567.298	0.4649	Fuerte selección purificadora (ω << 1)

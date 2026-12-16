@@ -1,0 +1,7 @@
+subset	n_seqs	usable_nt_sites	segregating_sites_S	haplotypes_h	haplotype_diversity_Hd	pi_per_kb	theta_W_per_kb	tajima_D	fst_vs_wild	MK_Pn	MK_Ps	MK_Dn	MK_Ds	MK_DoS	MK_fisher_p
+All_Petota	265	666	202	110	0.9174	25.0259	49.3379	-1.5286	NA	110	165	2	7	-0.1778	0.4903
+All_Petota_Dedup_Cultivar	204	663	199	106	0.9377	28.8203	50.9771	-1.3734	NA	109	164	2	8	-0.1993	0.3248
+Wild	72	660	140	61	0.9945	32.0481	43.8917	-0.9294	NA	62	112	7	11	0.0326	0.8002
+Cultivated_All	193	666	149	52	0.8489	18.2982	38.3607	-1.6474	0.2327	70	114	5	14	-0.1173	0.4546
+Cultivated_Andean	56	663	126	39	0.9838	35.1839	41.3716	-0.5277	0.0487	46	106	6	15	-0.0169	1
+Cultivated_Global	137	666	64	21	0.7439	7.0188	17.4926	-1.8729	0.3852	33	40	8	24	-0.2021	0.05487

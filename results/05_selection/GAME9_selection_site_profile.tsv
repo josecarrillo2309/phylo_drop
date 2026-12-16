@@ -1,0 +1,250 @@
+codon_pos	msa_codon_pos	is_ref_insertion	domain	ref_codon	ref_aa	unique_codons	unique_aas	is_polymorphic_potato	syn_alleles	nonsyn_alleles	mean_pair_sd	mean_pair_nd	outgroup_sd	outgroup_nd
+1	1	False	N-terminal Acidic/Activation	ATG	M	ATG	M	False	0	0	0.0	0.0	0.0	0.0
+2	2	False	N-terminal Acidic/Activation	AAT	N	AAT	N	False	0	0	0.0	0.0	0.0	1.0
+3	3	False	N-terminal Acidic/Activation	ATT	I	ATT,CTT,GTT	I,L,V	True	0	2	0.0	0.01507	0.0	0.0
+4	4	False	N-terminal Acidic/Activation	GCA	A	GCA,TCA	A,S	True	0	1	0.0	0.50184	0.0	1.0
+5	5	False	N-terminal Acidic/Activation	ATT	I	ATT	I	False	0	0	0.0	0.0	0.0	0.0
+6	6	False	N-terminal Acidic/Activation	GAT	D	GAT,GCT,GGT	A,D,G	True	0	2	0.0	0.02996	0.0	0.0
+7	7	False	N-terminal Acidic/Activation	GAT	D	AAT,GAG,GAT	D,E,N	True	0	2	0.0	0.02258	0.0	0.0
+8	8	False	N-terminal Acidic/Activation	GAT	D	GAC,GAT	D	True	1	0	0.02985	0.0	0.0	0.0
+9	9	False	N-terminal Acidic/Activation	GAA	E	GAA,GGA	E,G	True	0	1	0.0	0.00755	0.0	0.0
+10	10	False	N-terminal Acidic/Activation	ATC	I	ATA,ATC	I	True	1	0	0.00755	0.0	0.0	0.0
+11	11	False	N-terminal Acidic/Activation	TTC	F	TTC,TTT	F	True	1	0	0.01504	0.0	0.0	0.0
+12	12	False	N-terminal Acidic/Activation	TCT	S	TCT,TGT	C,S	True	0	1	0.0	0.1271	0.0	0.0
+13	13	False	N-terminal Acidic/Activation	TTA	L	TTA	L	False	0	0	0.0	0.0	0.0	0.0
+14	14	False	N-terminal Acidic/Activation	CCT	P	CCT	P	False	0	0	0.0	0.0	0.0	0.0
+15	15	False	N-terminal Acidic/Activation	AGC	S	AAC,AGC,AGT	N,S	True	1	1	0.14648	0.00755	0.0	0.0
+16	16	False	N-terminal Acidic/Activation	CTC	L	CTC,CTT	L	True	1	0	0.00755	0.0	1.0	0.0
+17	17	False	N-terminal Acidic/Activation	GAT	D	GAC,GAT	D	True	1	0	0.01504	0.0	0.0	0.0
+18	18	False	N-terminal Acidic/Activation	GAA	E	GAA	E	False	0	0	0.0	0.0	0.0	0.0
+19	19	False	N-terminal Acidic/Activation	CTT	L	CTC,CTT	L	True	1	0	0.00755	0.0	0.0	0.0
+20	20	False	N-terminal Acidic/Activation	GAA	E	GAA	E	False	0	0	0.0	0.0	0.0	0.0
+21	21	False	N-terminal Acidic/Activation	TCT	S	TCT	S	False	0	0	0.0	0.0	1.0	0.0
+22	22	False	N-terminal Acidic/Activation	ATC	I	ATC	I	False	0	0	0.0	0.0	0.0	0.0
+23	23	False	N-terminal Acidic/Activation	ACA	T	ACA,ACT	T	True	1	0	0.01504	0.0	0.0	0.0
+24	24	False	N-terminal Acidic/Activation	CAT	H	CAT	H	False	0	0	0.0	0.0	0.0	0.0
+25	25	False	N-terminal Acidic/Activation	CTT	L	CCT,CTT	L,P	True	0	1	0.0	0.00755	0.0	0.0
+26	26	False	N-terminal Acidic/Activation	CTT	L	CTT	L	False	0	0	0.0	0.0	0.0	0.0
+27	27	False	N-terminal Acidic/Activation	TAT	Y	TAT	Y	False	0	0	0.0	0.0	0.0	0.0
+28	28	False	N-terminal Acidic/Activation	GAT	D	GAC,GAT	D	True	1	0	0.01504	0.0	1.0	0.0
+29	29	False	N-terminal Acidic/Activation	GAT	D	GAC,GAT	D	True	1	0	0.01504	0.0	1.0	0.0
+30	30	False	N-terminal Acidic/Activation	GAT	D	GAT	D	False	0	0	0.0	0.0	0.0	0.0
+31	31	False	N-terminal Acidic/Activation	TCC	S	TCC	S	False	0	0	0.0	0.0	0.0	0.0
+32	32	False	N-terminal Acidic/Activation	GAT	D	GAC,GAT	D	True	1	0	0.01504	0.0	0.0	0.0
+33	33	False	N-terminal Acidic/Activation	TTT	F	TTT	F	False	0	0	0.0	0.0	0.0	0.0
+34	34	False	N-terminal Acidic/Activation	TTT	F	TTC,TTT	F	True	1	0	0.25197	0.0	1.0	0.0
+35	35	False	N-terminal Acidic/Activation	GAA	E	GAA	E	False	0	0	0.0	0.0	0.0	0.0
+36	36	False	N-terminal Acidic/Activation	ACT	T	ACT	T	False	0	0	0.0	0.0	0.0	0.0
+37	37	False	N-terminal Acidic/Activation	CTT	L	ATT,CTG,CTT	I,L	True	1	1	0.05855	0.01527	0.0	0.0
+38	38	False	N-terminal Acidic/Activation	TCA	S	TCA,TCG	S	True	1	0	0.0076	0.0	1.0	0.0
+39	39	False	N-terminal Acidic/Activation	CCA	P	CCA	P	False	0	0	0.0	0.0	0.0	0.0
+40	40	False	N-terminal Acidic/Activation	ATG	M	ATG	M	False	0	0	0.0	0.0	0.0	0.0
+41	41	False	N-terminal Acidic/Activation	AGT	S	AAT,AGT	N,S	True	0	1	0.0	0.00755	0.0	0.0
+42	42	False	N-terminal Acidic/Activation	TTA	L	TTA	L	False	0	0	0.0	0.0	0.0	0.0
+43	43	False	N-terminal Acidic/Activation	GAT	D	GAA,GAT	D,E	True	0	1	0.0	0.13456	0.0	0.0
+44	44	False	N-terminal Acidic/Activation	AGC	S	AGC,AGG,AGT	R,S	True	1	1	0.01498	0.00755	1.0	2.0
+45	45	False	N-terminal Acidic/Activation	ACA	T	ACA,CCA,GCA	A,P,T	True	0	2	0.0	0.05219	0.0	0.0
+46	46	False	N-terminal Acidic/Activation	ACA	T	ACA,ATA,GCA	A,I,T	True	0	2	0.0	0.09594	0.0	0.0
+47	47	False	N-terminal Acidic/Activation	TTA	L	TTA,TTG	L	True	1	0	0.03716	0.0	0.0	0.0
+48	48	False	N-terminal Acidic/Activation	TTG	L	CTG,TTA,TTG	L	True	2	0	0.02258	0.0	0.0	0.0
+49	49	False	N-terminal Acidic/Activation	CCT	P	CCC,CCT,TCT	P,S	True	1	1	0.02996	0.02996	0.0	0.0
+50	50	False	N-terminal Acidic/Activation	AAT	N	AAT	N	False	0	0	0.0	0.0	0.0	0.0
+51	51	False	N-terminal Acidic/Activation	AAT	N	AAC,AAT,ACT	N,T	True	1	1	0.00769	0.27193	0.0	1.0
+51	52	True	N-terminal Acidic/Activation	---	-	ACT	T	False	0	0	0.0	0.0	0.0	0.0
+52	53	False	N-terminal Acidic/Activation	CCT	P	CCT	P	False	0	0	0.0	0.0	0.0	0.0
+53	54	False	N-terminal Acidic/Activation	ACT	T	ACC,ACG,ACT,GCC	A,T	True	2	1	0.4313	0.05878	1.0	0.0
+54	55	False	N-terminal Acidic/Activation	CCA	P	CCA,TCA,TCC	P,S	True	1	1	0.00758	0.47053	1.0	1.0
+55	56	False	N-terminal Acidic/Activation	AAT	N	AAT	N	False	0	0	0.0	0.0	0.0	0.0
+56	57	False	N-terminal Acidic/Activation	TCA	S	CCA,TCA,TCC,TTA	L,P,S	True	1	2	0.05945	0.02314	0.0	0.0
+57	58	False	N-terminal Acidic/Activation	CTT	L	CCA,CCT,CTT	L,P	True	1	1	0.00772	0.37353	0.0	1.0
+58	59	False	N-terminal Acidic/Activation	GAA	E	GAA,GAG,GAT	D,E	True	1	1	0.00766	0.01538	0.0	0.0
+59	60	False	N-terminal Acidic/Activation	TCC	S	TCC,TCG,TTC	F,S	True	1	1	0.01512	0.00763	0.0	0.0
+60	61	False	N-terminal Acidic/Activation	CCC	P	CCA,CCC,CCT,CTC,TCC	L,P,S	True	2	2	0.0455	0.01538	0.0	0.0
+61	62	False	N-terminal Acidic/Activation	GTA	V	ATA,GTA,GTG	I,V	True	1	1	0.03729	0.03048	0.0	0.0
+62	63	False	N-terminal Acidic/Activation	AGA	R	AGA,ATA,GGA	G,I,R	True	0	2	0.0	0.06657	0.0	1.0
+63	64	False	N-terminal Acidic/Activation	CCG	P	CAG,CCA,CCG,GTA	P,Q,V	True	1	2	0.1212	0.04013	0.0	0.0
+64	65	False	N-terminal Acidic/Activation	GAG	E	AAG,GAC,GAG,GAT	D,E,K	True	1	2	0.0001	0.04041	0.0	0.0
+64	66	True	N-terminal Acidic/Activation	---	-	CCC,CCT	P	True	1	0	0.1574	0.0	0.0	0.0
+64	67	True	N-terminal Acidic/Activation	---	-	CAG,CCA,CCG,TCG	P,Q,S	True	1	2	0.0177	0.10398	0.0	0.0
+64	68	True	N-terminal Acidic/Activation	---	-	AAG,GAG	E,K	True	0	1	0.0	0.01852	0.0	0.0
+65	69	False	N-terminal Acidic/Activation	GGA	G	GAA,GGA	E,G	True	0	1	0.0	0.42417	0.0	1.0
+66	70	False	N-terminal Acidic/Activation	ACA	T	AAA,ACA,ACG	K,T	True	1	1	0.06125	0.01569	0.0	0.0
+67	71	False	N-terminal Acidic/Activation	AAG	K	AAA,AAG	K	True	1	0	0.06196	0.0	1.0	0.0
+68	72	False	N-terminal Acidic/Activation	GAA	E	CAA,GAA	E,Q	True	0	1	0.0	0.00781	0.0	0.0
+69	73	False	N-terminal Acidic/Activation	ACA	T	ACA,ATA,GCA	A,I,T	True	0	2	0.0	0.0617	0.0	1.0
+70	74	False	N-terminal Acidic/Activation	TTT	F	AAG,AAT,TAT,TCA,TCT,TTT	F,K,N,S,Y	True	1	4	0.01104	0.51246	0.0	1.0
+71	75	False	N-terminal Acidic/Activation	GTG	V	GTG	V	False	0	0	0.0	0.0	0.0	0.0
+72	76	False	N-terminal Acidic/Activation	GCG	A	GAG,GCC,GCG	A,E	True	1	1	0.02939	0.05923	0.0	0.0
+72	77	True	N-terminal Acidic/Activation	---	-	CGC	R	False	0	0	0.0	0.0	0.0	0.0
+72	78	True	N-terminal Acidic/Activation	---	-	GAG	E	False	0	0	0.0	0.0	0.0	0.0
+73	79	False	N-terminal Acidic/Activation	CGC	R	CGC,CGT,TGC,TGT	C,R	True	2	1	0.08257	0.1038	0.0	0.0
+74	80	False	N-terminal Acidic/Activation	GAA	E	GAA,GAT	D,E	True	0	1	0.0	0.02325	0.0	0.0
+75	81	False	N-terminal Acidic/Activation	CAC	H	CAC,CGC,CGG,CGT,CTC	H,L,R	True	2	2	0.06419	0.48674	0.0	0.0
+76	82	False	N-terminal Acidic/Activation	GAA	E	AAA,GAA,GGA	E,G,K	True	0	2	0.0	0.08045	0.0	0.0
+77	83	False	N-terminal Acidic/Activation	GAA	E	GAA,GAG,GAT	D,E	True	1	1	0.01497	0.03018	1.0	0.0
+78	84	False	N-terminal Acidic/Activation	AGC	S	AGC,AGT	S	True	1	0	0.05163	0.0	0.0	2.0
+79	85	False	N-terminal Acidic/Activation	GCG	A	ACG,GCA,GCG	A,T	True	1	1	0.01504	0.00755	0.0	0.0
+80	86	False	N-terminal Acidic/Activation	CCA	P	CCA	P	False	0	0	0.0	0.0	0.0	0.0
+81	87	False	N-terminal Acidic/Activation	CAA	Q	CAA	Q	False	0	0	0.0	0.0	0.0	0.0
+82	88	False	N-terminal Acidic/Activation	GAT	D	GAT	D	False	0	0	0.0	0.0	0.0	0.0
+83	89	False	AP2/ERF DNA-Binding Domain	TGG	W	TGG	W	False	0	0	0.0	0.0	0.0	0.0
+84	90	False	AP2/ERF DNA-Binding Domain	AGG	R	AGG	R	False	0	0	0.0	0.0	0.0	0.0
+85	91	False	AP2/ERF DNA-Binding Domain	CGG	R	CGG	R	False	0	0	0.0	0.0	0.0	0.0
+86	92	False	AP2/ERF DNA-Binding Domain	TTC	F	TTC	F	False	0	0	0.0	0.0	0.0	0.0
+87	93	False	AP2/ERF DNA-Binding Domain	ATA	I	ATA,ATT	I	True	1	0	0.00755	0.0	0.0	0.0
+88	94	False	AP2/ERF DNA-Binding Domain	GGA	G	GGA,GGT	G	True	1	0	0.00755	0.0	1.0	0.0
+89	95	False	AP2/ERF DNA-Binding Domain	GTG	V	GTA,GTG	V	True	1	0	0.01504	0.0	0.0	0.0
+90	96	False	AP2/ERF DNA-Binding Domain	AGG	R	AGA,AGG	R	True	1	0	0.01504	0.0	0.0	0.0
+91	97	False	AP2/ERF DNA-Binding Domain	CGA	R	AGA,CGA,CGG,CGT	R	True	3	0	0.08848	9e-05	1.0	0.0
+92	98	False	AP2/ERF DNA-Binding Domain	AGG	R	AGA,AGG	R	True	1	0	0.01504	0.0	0.0	0.0
+93	99	False	AP2/ERF DNA-Binding Domain	CAG	Q	CAA,CAG	Q	True	1	0	0.02985	0.0	0.0	0.0
+94	100	False	AP2/ERF DNA-Binding Domain	TGG	W	TGG	W	False	0	0	0.0	0.0	0.0	0.0
+95	101	False	AP2/ERF DNA-Binding Domain	GGC	G	GGA,GGC,GGT	G	True	2	0	0.09468	0.0	0.0	0.0
+96	102	False	AP2/ERF DNA-Binding Domain	ACG	T	ACA,ACG,ACT	T	True	2	0	0.08771	0.0	0.0	0.0
+97	103	False	AP2/ERF DNA-Binding Domain	TTT	F	TTT	F	False	0	0	0.0	0.0	0.0	0.0
+98	104	False	AP2/ERF DNA-Binding Domain	TCA	S	TCA	S	False	0	0	0.0	0.0	0.0	0.0
+99	105	False	AP2/ERF DNA-Binding Domain	GCC	A	GCA,GCC,GCG,GCT	A	True	3	0	0.11703	0.0	0.0	0.0
+100	106	False	AP2/ERF DNA-Binding Domain	GAA	E	GAA	E	False	0	0	0.0	0.0	0.0	0.0
+101	107	False	AP2/ERF DNA-Binding Domain	ATA	I	ATA	I	False	0	0	0.0	0.0	0.0	0.0
+102	108	False	AP2/ERF DNA-Binding Domain	AGA	R	AGA	R	False	0	0	0.0	0.0	0.0	0.0
+103	109	False	AP2/ERF DNA-Binding Domain	GAT	D	GAT	D	False	0	0	0.0	0.0	0.0	0.0
+104	110	False	AP2/ERF DNA-Binding Domain	CCA	P	CCA,CCC,CCG	P	True	2	0	0.02253	0.0	0.0	0.0
+105	111	False	AP2/ERF DNA-Binding Domain	AAT	N	AAT	N	False	0	0	0.0	0.0	0.0	0.0
+106	112	False	AP2/ERF DNA-Binding Domain	AGG	R	AGG	R	False	0	0	0.0	0.0	0.0	0.0
+107	113	False	AP2/ERF DNA-Binding Domain	AGA	R	AGA	R	False	0	0	0.0	0.0	0.0	0.0
+108	114	False	AP2/ERF DNA-Binding Domain	GGC	G	GGA,GGC,GGT	G	True	2	0	0.40322	0.0	1.0	0.0
+109	115	False	AP2/ERF DNA-Binding Domain	GCG	A	GCA,GCG	A	True	1	0	0.00755	0.0	0.0	0.0
+110	116	False	AP2/ERF DNA-Binding Domain	AGG	R	AGA,AGG	R	True	1	0	0.02985	0.0	0.0	0.0
+111	117	False	AP2/ERF DNA-Binding Domain	CTG	L	CTA,CTG,CTT	L	True	2	0	0.10183	0.0	0.0	0.0
+112	118	False	AP2/ERF DNA-Binding Domain	TGG	W	TGG	W	False	0	0	0.0	0.0	0.0	0.0
+113	119	False	AP2/ERF DNA-Binding Domain	CTA	L	CTA,CTC,CTT	L	True	2	0	0.37721	0.0	1.0	0.0
+114	120	False	AP2/ERF DNA-Binding Domain	GGA	G	GGA	G	False	0	0	0.0	0.0	0.0	0.0
+115	121	False	AP2/ERF DNA-Binding Domain	ACT	T	ACC,ACT	T	True	1	0	0.02247	0.0	0.0	0.0
+116	122	False	AP2/ERF DNA-Binding Domain	TAT	Y	TAC,TAT	Y	True	1	0	0.00755	0.0	0.0	0.0
+117	123	False	AP2/ERF DNA-Binding Domain	GAG	E	GAG	E	False	0	0	0.0	0.0	0.0	0.0
+118	124	False	AP2/ERF DNA-Binding Domain	TCC	S	TCC,TCT	S	True	1	0	0.32305	0.0	0.0	0.0
+119	125	False	AP2/ERF DNA-Binding Domain	CCG	P	CCA,CCG,CCT	P	True	2	0	0.02993	0.0	0.0	0.0
+120	126	False	AP2/ERF DNA-Binding Domain	CAG	Q	CAA,CAG,CGG	Q,R	True	1	1	0.01515	0.03007	0.5	1.5
+121	127	False	AP2/ERF DNA-Binding Domain	GAT	D	GAT	D	False	0	0	0.0	0.0	0.0	0.0
+122	128	False	AP2/ERF DNA-Binding Domain	GCA	A	GCA	A	False	0	0	0.0	0.0	0.0	0.0
+123	129	False	AP2/ERF DNA-Binding Domain	GCA	A	GCA	A	False	0	0	0.0	0.0	0.0	0.0
+124	130	False	AP2/ERF DNA-Binding Domain	TTG	L	TTG	L	False	0	0	0.0	0.0	1.0	0.0
+125	131	False	AP2/ERF DNA-Binding Domain	GCT	A	GCT	A	False	0	0	0.0	0.0	0.0	0.0
+126	132	False	AP2/ERF DNA-Binding Domain	TAT	Y	TAT	Y	False	0	0	0.0	0.0	0.0	0.0
+127	133	False	AP2/ERF DNA-Binding Domain	GAC	D	GAC,GAT	D	True	1	0	0.08679	0.0	0.0	0.0
+128	134	False	AP2/ERF DNA-Binding Domain	CAA	Q	CAA	Q	False	0	0	0.0	0.0	0.0	0.0
+129	135	False	AP2/ERF DNA-Binding Domain	GCT	A	GCC,GCT	A	True	1	0	0.05163	0.0	1.0	0.0
+130	136	False	AP2/ERF DNA-Binding Domain	GCT	A	GCT	A	False	0	0	0.0	0.0	0.0	0.0
+131	137	False	AP2/ERF DNA-Binding Domain	TAC	Y	TAC,TAT	Y	True	1	0	0.01504	0.0	0.0	0.0
+132	138	False	AP2/ERF DNA-Binding Domain	AAG	K	AAG	K	False	0	0	0.0	0.0	0.0	0.0
+133	139	False	AP2/ERF DNA-Binding Domain	ATT	I	ATT	I	False	0	0	0.0	0.0	0.0	0.0
+134	140	False	AP2/ERF DNA-Binding Domain	CGG	R	AGG,CGC,CGG	R	True	2	0	0.01507	3e-05	0.0	0.0
+135	141	False	AP2/ERF DNA-Binding Domain	GGT	G	GGA,GGC,GGT	G	True	2	0	0.51882	0.0	1.0	0.0
+136	142	False	AP2/ERF DNA-Binding Domain	ACC	T	AAC,ACA,ACC,ACG,ACT,ATG	M,N,T	True	3	2	0.55137	0.03773	0.0	0.0
+137	143	False	AP2/ERF DNA-Binding Domain	AAA	K	AAA	K	False	0	0	0.0	0.0	0.0	0.0
+138	144	False	AP2/ERF DNA-Binding Domain	GCT	A	GCT	A	False	0	0	0.0	0.0	0.0	1.0
+139	145	False	AP2/ERF DNA-Binding Domain	CGG	R	CGG	R	False	0	0	0.0	0.0	0.0	0.0
+140	146	False	AP2/ERF DNA-Binding Domain	CTC	L	CTC	L	False	0	0	0.0	0.0	1.0	0.0
+141	147	False	AP2/ERF DNA-Binding Domain	AAT	N	AAT	N	False	0	0	0.0	0.0	0.0	0.0
+142	148	False	AP2/ERF DNA-Binding Domain	TTT	F	TTT	F	False	0	0	0.0	0.0	0.0	0.0
+143	149	False	AP2/ERF DNA-Binding Domain	CCG	P	CCA,CCG,CCT	P	True	2	0	0.49476	0.0	1.0	0.0
+144	150	False	AP2/ERF DNA-Binding Domain	GAC	D	GAC,GAT	D	True	1	0	0.01504	0.0	0.0	0.0
+145	151	False	AP2/ERF DNA-Binding Domain	TTA	L	TTA	L	False	0	0	0.0	0.0	2.0	0.0
+146	152	False	AP2/ERF DNA-Binding Domain	ATT	I	ATT	I	False	0	0	0.0	0.0	0.0	0.0
+147	153	False	AP2/ERF DNA-Binding Domain	GGC	G	GGC,GGT	G	True	1	0	0.00755	0.0	0.0	0.0
+148	154	False	Poly-Ser / C-terminal Tail	TCG	S	TCC,TCG	S	True	1	0	0.02247	0.0	0.0	0.0
+149	155	False	Poly-Ser / C-terminal Tail	GAC	D	GAA,GAC,GAT,GGC	D,E,G	True	1	2	0.01448	0.10101	0.0	0.0
+150	156	False	Poly-Ser / C-terminal Tail	GTG	V	GTG	V	False	0	0	0.0	0.0	1.0	0.0
+151	157	False	Poly-Ser / C-terminal Tail	CCT	P	CCA,CCT	P	True	1	0	0.01504	0.0	0.0	0.0
+152	158	False	Poly-Ser / C-terminal Tail	ATG	M	AAG,ATA,ATG	I,K,M	True	0	2	1e-05	0.01508	0.0	0.0
+153	159	False	Poly-Ser / C-terminal Tail	CCA	P	CCA,CCG	P	True	1	0	0.02985	0.0	0.0	0.0
+154	160	False	Poly-Ser / C-terminal Tail	CCA	P	CCA,CCT	P	True	1	0	0.05878	0.0	1.0	0.0
+155	161	False	Poly-Ser / C-terminal Tail	AGA	R	AGA	R	False	0	0	0.0	0.0	0.0	0.0
+156	162	False	Poly-Ser / C-terminal Tail	GTA	V	GTA	V	False	0	0	0.0	0.0	0.0	0.0
+157	163	False	Poly-Ser / C-terminal Tail	ACG	T	ACG	T	False	0	0	0.0	0.0	0.0	0.0
+158	164	False	Poly-Ser / C-terminal Tail	GCT	A	GCT	A	False	0	0	0.0	0.0	0.0	0.0
+159	165	False	Poly-Ser / C-terminal Tail	AGG	R	AGG,CGG	R	True	1	0	0.01504	0.0	0.0	0.0
+160	166	False	Poly-Ser / C-terminal Tail	CGT	R	CGT	R	False	0	0	0.0	0.0	0.0	0.0
+161	167	False	Poly-Ser / C-terminal Tail	CGT	R	CGT	R	False	0	0	0.0	0.0	0.0	0.0
+162	168	False	Poly-Ser / C-terminal Tail	ACT	T	ACA,ACC,ACG,ACT	T	True	3	0	0.52461	0.0	1.0	0.0
+162	169	True	Poly-Ser / C-terminal Tail	---	-	CGC	R	False	0	0	0.0	0.0	0.0	0.0
+162	170	True	Poly-Ser / C-terminal Tail	---	-	TCA	S	False	0	0	0.0	0.0	0.0	0.0
+163	171	False	Poly-Ser / C-terminal Tail	CGC	R	CAC,CGC,TGC	C,H,R	True	0	2	0.0	0.03912	0.0	0.0
+164	172	False	Poly-Ser / C-terminal Tail	TCA	S	TCA,TCC,TCT	S	True	2	0	0.0235	0.0	0.0	0.0
+165	173	False	Poly-Ser / C-terminal Tail	CGC	R	CGC	R	False	0	0	0.0	0.0	0.0	0.0
+166	174	False	Poly-Ser / C-terminal Tail	TCG	S	TCC,TCG	S	True	1	0	0.01521	0.0	1.0	0.0
+167	175	False	Poly-Ser / C-terminal Tail	CGC	R	CGC,CGT	R	True	1	0	0.00755	0.0	0.0	0.0
+168	176	False	Poly-Ser / C-terminal Tail	TCA	S	TCA	S	False	0	0	0.0	0.0	0.0	0.0
+169	177	False	Poly-Ser / C-terminal Tail	CCC	P	CCC	P	False	0	0	0.0	0.0	0.0	0.0
+170	178	False	Poly-Ser / C-terminal Tail	GAG	E	GAG	E	False	0	0	0.0	0.0	0.0	0.0
+171	179	False	Poly-Ser / C-terminal Tail	CCA	P	CCA	P	False	0	0	0.0	0.0	0.0	0.0
+172	180	False	Poly-Ser / C-terminal Tail	TCA	S	ACA,TCA	S,T	True	0	1	0.0	0.01504	0.0	1.0
+173	181	False	Poly-Ser / C-terminal Tail	ACA	T	ACA	T	False	0	0	0.0	0.0	0.0	0.0
+174	182	False	Poly-Ser / C-terminal Tail	ACT	T	ACA,ACC,ACT	T	True	2	0	0.08771	0.0	0.0	0.0
+174	183	True	Poly-Ser / C-terminal Tail	---	-	TCT	S	False	0	0	0.0	0.0	0.0	0.0
+174	184	True	Poly-Ser / C-terminal Tail	---	-	TCG	S	False	0	0	0.0	0.0	0.0	0.0
+174	185	True	Poly-Ser / C-terminal Tail	---	-	TCC,TCT	S	True	1	0	0.55556	0.0	0.0	0.0
+174	186	True	Poly-Ser / C-terminal Tail	---	-	TCA,TCG,TCT	S	True	2	0	0.6	0.0	0.0	0.0
+175	187	False	Poly-Ser / C-terminal Tail	TCT	S	TCC,TCG,TCT	S	True	2	0	0.09197	0.0	1.0	0.0
+176	188	False	Poly-Ser / C-terminal Tail	TCG	S	TCA,TCC,TCG,TCT	S	True	3	0	0.08271	0.0	1.0	0.0
+177	189	False	Poly-Ser / C-terminal Tail	TCC	S	TCA,TCC,TCG,TCT	S	True	3	0	0.27172	0.0	1.0	0.0
+178	190	False	Poly-Ser / C-terminal Tail	TCA	S	CCA,TCA,TCC,TCG	P,S	True	2	1	0.31812	0.0082	0.0	0.0
+179	191	False	Poly-Ser / C-terminal Tail	TCC	S	TCA,TCC,TCT,TGC	C,S	True	2	1	0.35711	0.00791	0.0	0.0
+180	192	False	Poly-Ser / C-terminal Tail	TCG	S	TCA,TCC,TCG,TCT	S	True	3	0	0.27559	0.0	1.0	0.0
+181	193	False	Poly-Ser / C-terminal Tail	TCC	S	TCA,TCC,TCG,TCT,TGT	C,S	True	3	1	0.25936	0.0153	1.0	0.0
+182	194	False	Poly-Ser / C-terminal Tail	TCG	S	TCA,TCC,TCG	S	True	2	0	0.19617	0.0	1.0	0.0
+183	195	False	Poly-Ser / C-terminal Tail	TCC	S	CCC,TCA,TCC,TCG,TCT	P,S	True	3	1	0.07452	0.00763	1.0	0.0
+184	196	False	Poly-Ser / C-terminal Tail	TCA	S	TCA,TCC,TCG	S	True	2	0	0.42146	0.0	1.0	0.0
+185	197	False	Poly-Ser / C-terminal Tail	TCC	S	TCA,TCC,TCG,TCT,TGT	C,S	True	3	1	0.06652	0.00758	1.0	0.0
+186	198	False	Poly-Ser / C-terminal Tail	TCG	S	TCA,TCC,TCG,TCT	S	True	3	0	0.56611	0.0	1.0	0.0
+187	199	False	Poly-Ser / C-terminal Tail	TCC	S	TCA,TCC,TCT,TTC	F,S	True	2	1	0.05176	0.02251	1.0	0.0
+188	200	False	Poly-Ser / C-terminal Tail	TCG	S	TCA,TCC,TCG	S	True	2	0	0.04457	0.0	1.0	0.0
+189	201	False	Poly-Ser / C-terminal Tail	TCC	S	ACC,TCC,TCT	S,T	True	1	1	0.02985	0.00755	1.0	0.0
+190	202	False	Poly-Ser / C-terminal Tail	ATG	M	ATG,TCG,TTA,TTG	L,M,S	True	1	2	0.00747	0.28678	0.0	2.0
+191	203	False	Poly-Ser / C-terminal Tail	GAA	E	AAA,GAA,GAG,GGA,TCA	E,G,K,S	True	1	3	0.01515	0.08998	0.0	0.0
+192	204	False	Poly-Ser / C-terminal Tail	AAT	N	AAT	N	False	0	0	0.0	0.0	0.0	0.0
+193	205	False	Poly-Ser / C-terminal Tail	GGG	G	GGA,GGG	G	True	1	0	0.02985	0.0	1.0	0.0
+194	206	False	Poly-Ser / C-terminal Tail	ACG	T	AAC,ACC,ACG	N,T	True	1	1	0.46527	0.01805	0.0	0.0
+195	207	False	Poly-Ser / C-terminal Tail	AAA	K	AAA,AGA	K,R	True	0	1	0.0	0.00755	1.0	0.0
+196	208	False	Poly-Ser / C-terminal Tail	AAA	K	AAA,AAG	K	True	1	0	0.00755	0.0	0.0	0.0
+197	209	False	Poly-Ser / C-terminal Tail	AGG	R	AAG,AGA,AGG	K,R	True	1	1	0.03716	0.02247	0.0	0.0
+198	210	False	Poly-Ser / C-terminal Tail	AAA	K	AAA	K	False	0	0	0.0	0.0	0.0	0.0
+199	211	False	Poly-Ser / C-terminal Tail	ATA	I	ATA,ATC,ATT	I	True	2	0	0.05192	0.0	0.0	0.0
+200	212	False	Poly-Ser / C-terminal Tail	GAT	D	GAT	D	False	0	0	0.0	0.0	0.0	0.0
+201	213	False	Poly-Ser / C-terminal Tail	TTG	L	TTG	L	False	0	0	0.0	0.0	0.0	0.0
+202	214	False	Poly-Ser / C-terminal Tail	ATA	I	ATA	I	False	0	0	0.0	0.0	0.0	0.0
+203	215	False	Poly-Ser / C-terminal Tail	AAC	N	AAC,AAT	N	True	1	0	0.15283	0.0	0.0	0.0
+204	216	False	Poly-Ser / C-terminal Tail	TCA	S	TCA	S	False	0	0	0.0	0.0	0.0	0.0
+205	217	False	Poly-Ser / C-terminal Tail	ATA	I	ATA,ATT	I	True	1	0	0.02985	0.0	0.0	0.0
+206	218	False	Poly-Ser / C-terminal Tail	GCC	A	GCC	A	False	0	0	0.0	0.0	1.0	0.0
+207	219	False	Poly-Ser / C-terminal Tail	AAA	K	AAA	K	False	0	0	0.0	0.0	0.0	0.0
+208	220	False	Poly-Ser / C-terminal Tail	GCC	A	GCC,TCC	A,S	True	0	1	0.0	0.01504	0.0	1.0
+209	221	False	Poly-Ser / C-terminal Tail	AAA	K	AAA,AAG	K	True	1	0	0.12053	0.0	0.0	0.0
+210	222	False	Poly-Ser / C-terminal Tail	TTA	L	CTA,TTA	L	True	1	0	0.13362	0.0	0.0	0.0
+211	223	False	Poly-Ser / C-terminal Tail	CTC	L	CTA,CTC,CTT	L	True	2	0	0.38682	0.0	1.0	0.0
+212	224	False	Poly-Ser / C-terminal Tail	TGT	C	TGC,TGT	C	True	1	0	0.00755	0.0	0.0	0.0
+213	225	False	Poly-Ser / C-terminal Tail	GGT	G	CGT,GGG,GGT	G,R	True	1	1	0.15283	0.00755	1.0	0.0
+214	226	False	Poly-Ser / C-terminal Tail	GTG	V	ATG,CTG,GGG,GTG	G,L,M,V	True	0	3	0.0	0.06712	0.0	1.0
+215	227	False	Poly-Ser / C-terminal Tail	AAT	N	AAT,AGC,GGA	G,N,S	True	0	2	0.01497	0.06728	0.0	1.0
+216	228	False	Poly-Ser / C-terminal Tail	TTA	L	CAC,GCC,TTA	A,H,L	True	0	2	0.02052	0.06919	0.0	0.0
+217	229	False	Poly-Ser / C-terminal Tail	CAA	Q	AAG,ACA,CAA,CGA	K,Q,R,T	True	0	3	0.008	0.10995	0.0	0.0
+218	230	False	Poly-Ser / C-terminal Tail	ATG	M	AGC,ATG,ATT,CGT	I,M,R,S	True	0	3	0.00519	0.07688	0.0	0.0
+219	231	False	Poly-Ser / C-terminal Tail	TTG	L	GTC,TTA,TTG	L,V	True	1	1	0.0262	0.03383	1.0	0.0
+220	232	False	Poly-Ser / C-terminal Tail	ATA	I	ATA,CTA	I,L	True	0	1	0.0	0.02255	0.0	0.0
+221	233	False	Poly-Ser / C-terminal Tail	CAA	Q	CAA,GAG	E,Q	True	0	1	0.02255	0.02255	0.0	0.0
+222	234	False	Poly-Ser / C-terminal Tail	ATG	M	ATC,ATG,CAA,GTT	I,M,Q,V	True	0	3	0.02133	0.09084	0.0	0.0
+222	235	True	Poly-Ser / C-terminal Tail	---	-	ATG,GCG,GGG	A,G,M	True	0	2	0.0	0.57245	0.0	0.0
+222	236	True	Poly-Ser / C-terminal Tail	---	-	GAG,GAT	D,E	True	0	1	0.0	0.09077	0.0	0.0
+222	237	True	Poly-Ser / C-terminal Tail	---	-	ACA,CCA,CCG,CCT	P,T	True	2	1	0.11875	0.06058	0.0	0.0
+222	238	True	Poly-Ser / C-terminal Tail	---	-	AAT,AGA,CAA,GAA	E,N,Q,R	True	0	3	0.01418	0.28005	0.0	0.0
+222	239	True	Poly-Ser / C-terminal Tail	---	-	GCA,GCG,GGT,GTG,TTC	A,F,G,V	True	1	3	0.11659	0.41082	0.0	0.0
+222	240	True	Poly-Ser / C-terminal Tail	---	-	TCC,TCT,TGC	C,S	True	1	1	0.09077	0.19792	0.0	0.0
+222	241	True	Poly-Ser / C-terminal Tail	---	-	TTA	L	False	0	0	0.0	0.0	0.0	0.0
+222	242	True	Poly-Ser / C-terminal Tail	---	-	GAG	E	False	0	0	0.0	0.0	0.0	0.0
+222	243	True	Poly-Ser / C-terminal Tail	---	-	CTT	L	False	0	0	0.0	0.0	0.0	0.0
+222	244	True	Poly-Ser / C-terminal Tail	---	-	CAT	H	False	0	0	0.0	0.0	0.0	0.0
+222	245	True	Poly-Ser / C-terminal Tail	---	-	CCG	P	False	0	0	0.0	0.0	0.0	0.0
+222	246	True	Poly-Ser / C-terminal Tail	---	-	AAT	N	False	0	0	0.0	0.0	0.0	0.0
+222	247	True	Poly-Ser / C-terminal Tail	---	-	TTC	F	False	0	0	0.0	0.0	0.0	0.0
+222	248	True	Poly-Ser / C-terminal Tail	---	-	TCT	S	False	0	0	0.0	0.0	0.0	0.0
+222	249	True	Poly-Ser / C-terminal Tail	---	-	TTA	L	False	0	0	0.0	0.0	0.0	0.0
